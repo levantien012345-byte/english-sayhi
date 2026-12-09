@@ -1,0 +1,384 @@
+{
+"L2": [
+{
+"vi": "Gia đình và họ hàng",
+"zh": "家庭和亲戚",
+"hi": "परिवार और रिश्तेदार",
+"id": "Keluarga dan kerabat"
+},
+{
+"vi": "Nhà cửa và đồ dùng",
+"zh": "房屋和用品",
+"hi": "घर और सामान",
+"id": "Rumah dan perlengkapan"
+},
+{
+"vi": "Nấu ăn và món ăn",
+"zh": "做饭和菜肴",
+"hi": "खाना बनाना और व्यंजन",
+"id": "Masakan dan hidangan"
+},
+{
+"vi": "Nhà hàng và quán cà phê",
+"zh": "餐馆和咖啡馆",
+"hi": "रेस्तरां और कैफे",
+"id": "Restoran dan kafe"
+},
+{
+"vi": "Đi chợ và siêu thị",
+"zh": "去市场和超市",
+"hi": "बाज़ार और सुपरमार्केट जाना",
+"id": "Pergi ke pasar dan supermarket"
+},
+{
+"vi": "Quần áo và thời trang",
+"zh": "服装和时尚",
+"hi": "कपड़े और फैशन",
+"id": "Pakaian dan mode"
+},
+{
+"vi": "Sức khỏe và bệnh viện",
+"zh": "医疗和医院",
+"hi": "स्वास्थ्य और अस्पताल",
+"id": "Kesehatan dan Rumah Sakit"
+},
+{
+"vi": "Thể thao",
+"zh": "运动",
+"hi": "खेल",
+"id": "Olahraga"
+},
+{
+"vi": "Du lịch và khách sạn",
+"zh": "旅游和酒店",
+"hi": "पर्यटन और होटल",
+"id": "Pariwisata dan hotel"
+},
+{
+"vi": "Sân bay và phương tiện",
+"zh": "机场和交通工具",
+"hi": "हवाई अड्डे और साधन",
+"id": "Bandara dan sarana"
+},
+{
+"vi": "Thời tiết và mùa",
+"zh": "天气和季节",
+"hi": "मौसम और मौसम",
+"id": "Cuaca dan musim"
+},
+{
+"vi": "Động vật",
+"zh": "动物",
+"hi": "जानवर",
+"id": "Hewan"
+},
+{
+"vi": "Cây cối và thiên nhiên",
+"zh": "树木和自然",
+"hi": "पेड़ और प्रकृति",
+"id": "Pohon dan Alam"
+},
+{
+"vi": "Trường học và môn học",
+"zh": "学校和课程",
+"hi": "स्कूल और विषय",
+"id": "Sekolah dan mata pelajaran"
+},
+{
+"vi": "Công việc và văn phòng",
+"zh": "工作和办公室",
+"hi": "कार्य और कार्यालय",
+"id": "Pekerjaan dan kantor"
+},
+{
+"vi": "Nghề nghiệp",
+"zh": "职业",
+"hi": "पेशा",
+"id": "Profesi"
+},
+{
+"vi": "Tiền và ngân hàng",
+"zh": "钱和银行",
+"hi": "पैसा और बैंकिंग",
+"id": "Uang dan Perbankan"
+},
+{
+"vi": "Mua bán và kinh doanh",
+"zh": "买卖和经营",
+"hi": "खरीद और बिक्री",
+"id": "Pembelian dan Bisnis"
+},
+{
+"vi": "Công nghệ",
+"zh": "技术",
+"hi": "प्रौद्योगिकी",
+"id": "Teknologi"
+},
+{
+"vi": "Mạng xã hội và tin tức",
+"zh": "社交网络和新闻",
+"hi": "सामाजिक नेटवर्क और समाचार",
+"id": "Media sosial dan berita"
+},
+{
+"vi": "Giải trí và nghệ thuật",
+"zh": "娱乐和艺术",
+"hi": "मनोरंजन और कला",
+"id": "Hiburan dan seni"
+},
+{
+"vi": "Tình bạn và tình yêu",
+"zh": "朋友和爱情",
+"hi": "दोस्ती और प्यार",
+"id": "Persahabatan dan Cinta"
+},
+{
+"vi": "Tính cách",
+"zh": "人格",
+"hi": "व्यक्तित्व",
+"id": "Kepribadian"
+},
+{
+"vi": "Cảm xúc và tâm trạng",
+"zh": "情绪和情绪",
+"hi": "भावनाएं और मनोदशा",
+"id": "Emosi dan Mood"
+},
+{
+"vi": "Thói quen hằng ngày",
+"zh": "每天的习惯",
+"hi": "रोजमर्रा की आदतें",
+"id": "Kebiasaan sehari-hari"
+},
+{
+"vi": "Thành phố và giao thông",
+"zh": "城市和交通",
+"hi": "शहर और यातायात",
+"id": "Kota dan transportasi"
+},
+{
+"vi": "Nhà nước và luật lệ",
+"zh": "国家和法律",
+"hi": "राज्य और कानून",
+"id": "Negara dan hukum"
+},
+{
+"vi": "Môi trường",
+"zh": "环境",
+"hi": "पर्यावरण",
+"id": "Lingkungan"
+},
+{
+"vi": "Lễ hội và sự kiện",
+"zh": "节日和活动",
+"hi": "त्यौहार और कार्यक्रम",
+"id": "Festival dan acara"
+},
+{
+"vi": "Liên lạc và thư từ",
+"zh": "联系和信件",
+"hi": "संपर्क और पत्राचार",
+"id": "Kontak dan Surat"
+},
+{
+"vi": "So sánh và mô tả",
+"zh": "比较和描述",
+"hi": "तुलना और वर्णन",
+"id": "Perbandingan dan deskripsi"
+},
+{
+"vi": "Thay đổi và phát triển",
+"zh": "变化和发展",
+"hi": "परिवर्तन और विकास",
+"id": "Perubahan dan Perkembangan"
+},
+{
+"vi": "Vấn đề và giải pháp",
+"zh": "问题和解决方案",
+"hi": "समस्या और समाधान",
+"id": "Masalah dan Solusinya"
+},
+{
+"vi": "Ý kiến và tranh luận",
+"zh": "意见和辩论",
+"hi": "राय और बहस",
+"id": "Opini dan perdebatan"
+},
+{
+"vi": "Kể chuyện quá khứ",
+"zh": "讲述过去",
+"hi": "अतीत की बात करो।",
+"id": "Ceritakan masa lalu."
+}
+],
+"L3": [
+{
+"vi": "Học tập và nghiên cứu",
+"zh": "学习和研究",
+"hi": "अध्ययन और अनुसंधान",
+"id": "Pembelajaran dan penelitian"
+},
+{
+"vi": "Khoa học",
+"zh": "科学",
+"hi": "विज्ञान",
+"id": "Ilmu pengetahuan"
+},
+{
+"vi": "Y tế",
+"zh": "医疗",
+"hi": "स्वास्थ्य",
+"id": "Kesehatan"
+},
+{
+"vi": "Kinh tế",
+"zh": "经济",
+"hi": "अर्थव्यवस्था",
+"id": "Ekonomi"
+},
+{
+"vi": "Kinh doanh và quản lý",
+"zh": "商业和管理",
+"hi": "व्यवसाय और प्रबंधन",
+"id": "Bisnis dan Manajemen"
+},
+{
+"vi": "Thị trường và sản phẩm",
+"zh": "市场和产品",
+"hi": "बाजार और उत्पाद",
+"id": "Pasar dan produk"
+},
+{
+"vi": "Pháp luật và công lý",
+"zh": "法律和正义",
+"hi": "कानून और न्याय",
+"id": "Hukum dan Keadilan"
+},
+{
+"vi": "Chính trị và xã hội",
+"zh": "政治和社会",
+"hi": "राजनीति और समाज",
+"id": "Politik dan Masyarakat"
+},
+{
+"vi": "Văn hóa và lịch sử",
+"zh": "文化和历史",
+"hi": "संस्कृति और इतिहास",
+"id": "Budaya dan sejarah"
+},
+{
+"vi": "Nghệ thuật và truyền thông",
+"zh": "艺术和媒体",
+"hi": "कला और संचार",
+"id": "Seni dan media"
+},
+{
+"vi": "Công nghệ và phát minh",
+"zh": "技术和发明",
+"hi": "प्रौद्योगिकी और आविष्कार",
+"id": "Teknologi dan Inovasi"
+},
+{
+"vi": "Môi trường và năng lượng",
+"zh": "环境和能源",
+"hi": "पर्यावरण और ऊर्जा",
+"id": "Lingkungan dan Energi"
+},
+{
+"vi": "Nông nghiệp và thực phẩm",
+"zh": "农业和食品",
+"hi": "कृषि और खाद्य",
+"id": "Pertanian dan makanan"
+},
+{
+"vi": "Thành phố và kiến trúc",
+"zh": "城市和建筑",
+"hi": "शहर और वास्तुकला",
+"id": "Kota dan arsitektur"
+},
+{
+"vi": "Giáo dục và nghề nghiệp",
+"zh": "教育和职业",
+"hi": "शिक्षा और करियर",
+"id": "Pendidikan dan karir"
+},
+{
+"vi": "Tâm lý và cảm xúc",
+"zh": "心理和情感",
+"hi": "मनोवैज्ञानिक और भावनात्मक",
+"id": "Psikologis dan Emosional"
+},
+{
+"vi": "Quan hệ con người",
+"zh": "人际关系",
+"hi": "मानव संबंध",
+"id": "Hubungan manusia"
+},
+{
+"vi": "Tranh luận và thuyết phục",
+"zh": "辩论和说服",
+"hi": "बहस और समझाना",
+"id": "Perdebatan dan Persuasif"
+},
+{
+"vi": "Báo cáo và số liệu",
+"zh": "报告和数据",
+"hi": "रिपोर्ट और आंकड़े",
+"id": "Laporan dan data"
+},
+{
+"vi": "Nguyên nhân và kết quả",
+"zh": "原因和结果",
+"hi": "कारण और परिणाम",
+"id": "Penyebab dan akibat"
+},
+{
+"vi": "Thời gian và tiến trình",
+"zh": "时间和进程",
+"hi": "समय और प्रक्रिया",
+"id": "Waktu dan Proses"
+},
+{
+"vi": "Khả năng và giới hạn",
+"zh": "能力和限制",
+"hi": "क्षमता और सीमाएँ",
+"id": "Kemampuan dan keterbatasan"
+},
+{
+"vi": "Rủi ro và an toàn",
+"zh": "风险和安全",
+"hi": "जोखिम और सुरक्षा",
+"id": "Risiko dan Keselamatan"
+},
+{
+"vi": "Thể thao và sức bền",
+"zh": "运动和耐力",
+"hi": "खेल और सहनशक्ति",
+"id": "Olahraga dan Ketahanan"
+},
+{
+"vi": "Du lịch và khám phá",
+"zh": "旅行和探索",
+"hi": "यात्रा और खोज",
+"id": "Perjalanan dan Penemuan"
+},
+{
+"vi": "Sáng tạo và thiết kế",
+"zh": "创意和设计",
+"hi": "रचनात्मकता और डिजाइन",
+"id": "Kreatifitas dan desain"
+},
+{
+"vi": "Thế giới hiện đại",
+"zh": "现代世界",
+"hi": "आधुनिक दुनिया",
+"id": "Dunia Modern"
+},
+{
+"vi": "Ôn tổng hợp và tự tin nói",
+"zh": "总结和自信的说话",
+"hi": "संक्षिप्त और आत्मविश्वास से बोलें",
+"id": "Berbicara secara komprehensif dan percaya diri"
+}
+]
+}
