@@ -6,10 +6,17 @@ Output 640x360 WebP, tuned to land between ~20 and ~40 KB. Existing outputs are 
 unless --force is given. Runs in prebuild before scripts/list-clips.mjs, which lists the stills in src/lib/clip-first.ts.
 """
 import glob, io, os, re, subprocess, sys
-from PIL import Image
+try:
+    from PIL import Image
+except ImportError:  # CI runners without Pillow: nothing to render there
+    Image = None
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BK = os.path.join(ROOT, "public/bai-khoa")
+# public/bai-khoa is not in git: on CI runners it (or Pillow) is absent, so leave the committed stills alone.
+if Image is None or not os.path.isdir(BK):
+    print("first stills: skipped (no Pillow or no public/bai-khoa)")
+    sys.exit(0)
 DATA = os.environ.get("SAYHI_DATA", "/workspace/english-sayhi-data")
 LO, HI = 20_000, 40_000
 FORCE = "--force" in sys.argv
