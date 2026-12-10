@@ -389,7 +389,7 @@ export function Providers({ children }: { children: ReactNode }) {
 
 function showTabs(pathname: string) {
   const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
-  return ["/", "/noi/", "/kham-pha/", "/tro-chuyen/", "/toi/", "/viet/", "/chu-de/", "/di-lam/", "/mua-goi/", "/nhiem-vu/", "/xep-hang/"].includes(path);
+  return ["/", "/noi/", "/kham-pha/", "/tro-chuyen/", "/toi/", "/chu-de/", "/di-lam/", "/mua-goi/", "/nhiem-vu/", "/xep-hang/"].includes(path);
 }
 
 const TABS = [

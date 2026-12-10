@@ -23,7 +23,7 @@ export function MomentsFeed() {
                 <ChatFace face={partner.face} size={40} label={partner.name} />
                 <p className="font-extrabold">{partner.name}</p>
               </div>
-              <p className="mt-2 text-xs font-bold text-jade">{post.pinyin}</p>
+              {post.pinyin ? <p className="mt-2 text-xs font-bold text-jade">{post.pinyin}</p> : null}
               <p className="hanzi mt-1 text-lg leading-8">{post.hanzi}</p>
               <p className="mt-1 text-sm text-soft">{text({ vi: post.vi, th: post.th })}</p>
               <button

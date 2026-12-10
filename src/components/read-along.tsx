@@ -132,7 +132,6 @@ export function ReadAlong() {
     setCursor((value) => (value + 1) % ready.length);
   }
 
-  const code = item.hanzi.codePointAt(0)?.toString(16) ?? "";
 
   return (
     <div className="min-h-dvh bg-[#fff6ea]">
@@ -163,10 +162,9 @@ export function ReadAlong() {
           {coin ? <p className="mt-2 text-xl font-extrabold text-[#c98412]">+{coin} xu</p> : null}
         </div>
         {note ? <p className="mt-3 text-sm leading-6 text-soft">{note}</p> : null}
-        <div className="mt-4 grid grid-cols-4 gap-2">
+        <div className="mt-4 grid grid-cols-3 gap-2">
           <button type="button" className="rounded-2xl bg-white py-3 text-sm font-extrabold" onClick={() => speakClip(item.hanzi, progress.muted)}>{text("Nghe")}</button>
           <button type="button" className="rounded-2xl bg-jade py-3 text-sm font-extrabold text-white" disabled={busy} onClick={() => void grade()}>{busy ? "..." : text("Mic")}</button>
-          <Link href={item.kind === "word" ? `/viet/luyen/?c=${code}` : `/viet/?bai=${lesson.id}`} className="rounded-2xl bg-white py-3 text-center text-sm font-extrabold">{text("Viết")}</Link>
           <button type="button" className="rounded-2xl bg-cinnabar py-3 text-sm font-extrabold text-white" onClick={next}>{text("Tiếp")}</button>
         </div>
         {/* In xu mode xu are earned by really reading: self-grading only appears on a device that cannot hear speech at all. */}

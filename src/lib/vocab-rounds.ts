@@ -41,12 +41,7 @@ export function usesMiniRounds(id: string) {
 const SIZE = 5;
 
 /** Pictures that actually depict the word. Everything else is hidden. */
-const RELEVANT: Record<string, string> = {
-  身高: "1f4cf",
-  体重: "2696",
-  机场: "1f6eb",
-  旅客: "1f9d1",
-};
+const RELEVANT: Record<string, string> = {};
 
 export function cardImage(word: RoundWord) {
   if (word.id.startsWith("l1-") || word.id.startsWith("l2-") || word.id.startsWith("l4-")) return word.image || undefined;
@@ -91,9 +86,9 @@ export function practiceLines(word: RoundWord) {
   return rest.length ? rest : exampleLines(word);
 }
 
-/** Longest lesson word wins, so 身高 stays one word inside a sentence. */
+/** Longest lesson word wins, so a multi-word entry like “production line” stays one word inside a sentence. */
 export function segmentByWords(sentence: string, words: string[]) {
-  return segmentWithExtra(sentence, words).map((part) => ({ text: part.text, tappable: /[\u3400-\u9fff]/.test(part.text) || (/[A-Za-z]/.test(part.text) && part.gloss != null) }));
+  return segmentWithExtra(sentence, words).map((part) => ({ text: part.text, tappable: (/[A-Za-z]/.test(part.text) && part.gloss != null) }));
 }
 
 /** A miss before the last strike is only a retry. Success after the first try does not score combo. */

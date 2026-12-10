@@ -72,14 +72,13 @@ export function useChatRooms() {
       const trimmed = topic.trim();
       if (!trimmed) return null;
       const script = customScript(trimmed);
-      const hasHan = /\p{Script=Han}/u.test(trimmed);
       const people = partnersFor(rooms.length).map((partner, seat) => ({ ...partner, rank: seat + 1 }));
       const room: ChatRoom = {
         id: `mine-${Date.now()}`,
-        hanzi: hasHan ? trimmed : "我们来聊聊这个话题吧。",
-        pinyin: hasHan ? "" : "Wǒmen lái liáoliao zhège huàtí ba.",
+        hanzi: "Let's talk about this topic.",
+        pinyin: "",
         vi: trimmed,
-        th: trimmed,
+        th: `${trimmed}\u241e${trimmed}\u241e${trimmed}`,
         count: 1,
         people,
         lines: script.lines,

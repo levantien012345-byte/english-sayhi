@@ -1,15 +1,9 @@
 type Line = { vi: string; th: string };
 
 /** Sentences whose word gloss does not sit inside the existing translation. */
-const FIXED: Record<string, Line> = {
-  "张老师是班主任。|老师": { vi: "Cô Trương ____ là giáo viên chủ nhiệm.", th: "คุณจาง ____ เป็นครูประจำชั้น" },
-  "我会游泳。|会": { vi: "Tôi ____ bơi.", th: "ฉัน____ว่ายน้ำ" },
-  "商店星期日也开着。|星期": { vi: "Cửa hàng ____ cũng mở.", th: "ร้าน____ก็เปิดอยู่" },
-};
+const FIXED: Record<string, Line> = {};
 
-const FULL: Record<string, Line> = {
-  "张老师是班主任。": { vi: "Cô Trương là giáo viên chủ nhiệm.", th: "ครูจางเป็นครูประจำชั้น" },
-};
+const FULL: Record<string, Line> = {};
 
 function stems(gloss: string) {
   const parts = gloss.replace(/\s*\([^)]*\)/g, "").split(/[,/]/).map((item) => item.trim()).filter((item) => item.length >= 2);

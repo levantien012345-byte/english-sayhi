@@ -130,7 +130,7 @@ export function RoomScreen({ id }: { id: string }) {
         ) : (
           <>
             <p className="text-xs font-extrabold text-[#7c5cbf]">{phase === "you" ? text("Đến lượt bạn") : text("Đang nói")}</p>
-            <p className="mt-2 text-xs font-bold text-jade">{line.pinyin}</p>
+            {line.pinyin ? <p className="mt-2 text-xs font-bold text-jade">{line.pinyin}</p> : null}
             <p className="hanzi mt-1 text-xl leading-8">{line.hanzi}</p>
             <button type="button" className="mt-2 text-sm font-extrabold text-cinnabar" onClick={() => setShowVi((value) => !value)}>
               {showVi ? text("Ẩn tiếng Việt") : text("Hiện tiếng Việt")}
@@ -143,7 +143,7 @@ export function RoomScreen({ id }: { id: string }) {
           <div className="mt-3 rounded-2xl bg-[#fff4d8] p-3">
             <p className="text-xs font-extrabold">{text("Câu mẫu")}</p>
             <p className="hanzi mt-1 text-lg">{hint.hanzi}</p>
-            <p className="text-xs font-bold text-jade">{hint.pinyin}</p>
+            {hint.pinyin ? <p className="text-xs font-bold text-jade">{hint.pinyin}</p> : null}
             <p className="mt-1 text-sm">{text({ vi: hint.vi, th: hint.th })}</p>
             <button type="button" className="mt-2 text-sm font-extrabold text-cinnabar" onClick={() => speakClip(hint.hanzi)}>{text("Nghe câu này")}</button>
           </div>

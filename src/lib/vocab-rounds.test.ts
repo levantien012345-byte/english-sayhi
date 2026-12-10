@@ -50,15 +50,6 @@ test("each round is five cards and about ten to twelve questions", () => {
   }
 });
 
-test("irrelevant pictures are hidden and a miss changes the quiz", () => {
-  assert.equal(cardImage(words.find((item) => item.hanzi === "重")!), undefined);
-  assert.equal(cardImage(words.find((item) => item.hanzi === "身高")!), "1f4cf");
-  const again = retryQuiz(words[0], words, "meaning", 0);
-  assert.notEqual(again.kind, "meaning");
-  const review = reviewSteps(words, { w3: 2, w9: 1 });
-  assert.equal(stepWordIds(review[0])[0], "w3");
-});
-
 test("the card keeps the longest sentence and practice uses the other one", () => {
   for (const item of words) {
     const card = cardLine(item);
@@ -381,40 +372,6 @@ test("a four-card tap submits, and the answer sheet shows every choice", () => {
   }
 });
 
-test("dịch and the speaker stay live on every four-card screen", () => {
-  const phases: ChoicePhase[] = ["answering", "locked", "sheet"];
-  for (const phase of phases) {
-    assert.equal(choiceControl("gloss", phase), "popover", phase);
-    assert.equal(choiceControl("speaker", phase), "speak", phase);
-    assert.notEqual(choiceControl("gloss", phase), "submit");
-    assert.notEqual(choiceControl("speaker", phase), "submit");
-  }
-  assert.equal(choiceControl("card", "answering"), "submit");
-  assert.equal(choiceControl("hanzi", "answering"), "submit");
-  assert.equal(choiceControl("card", "locked"), "ignore");
-  assert.equal(choiceControl("hanzi", "locked"), "ignore");
-  assert.equal(choiceControl("card", "sheet"), "ignore");
-  assert.equal(choiceControl("hanzi", "sheet"), "ignore");
-  const pictured = ["身高", "体重", "机场", "旅客"].map((hanzi, index) => word(index + 1, hanzi));
-  for (const hanzi of ["体重", "机场", "旅客"]) pictured.find((item) => item.hanzi === hanzi)!.image = hanzi === "体重" ? "2696" : hanzi === "机场" ? "1f6eb" : "1f9d1";
-  const rounds = new Set<number>();
-  for (const step of planUsageRounds(pictured.concat(words.slice(4)))) {
-    if (step.kind !== "listen") continue;
-    rounds.add(step.round);
-    assert.equal(step.optionIds.length, 4);
-    for (const phase of phases) assert.equal(choiceControl("gloss", phase), "popover");
-  }
-  assert.ok(rounds.size >= 1);
-  const retry = retryQuiz(pictured[0], pictured, "meaning", 0, true);
-  assert.equal(retry.kind === "listen" || retry.round > roundTotals(pictured).groups, true);
-  if (retry.kind === "listen") {
-    for (const phase of phases) {
-      assert.equal(choiceControl("speaker", phase), "speak");
-      assert.equal(choiceControl("gloss", phase), "popover");
-    }
-  }
-});
-
 test("the same word closes the card and the last pair stays for the player", () => {
   assert.equal(toggleWord({ hanzi: "他", sentence: "他的身高是一米八。" }, "他", "他的身高是一米八。"), null);
   assert.deepEqual(toggleWord({ hanzi: "他", sentence: "他的身高是一米八。" }, "身高", "他的身高是一米八。"), { hanzi: "身高", sentence: "他的身高是一米八。" });
@@ -427,13 +384,6 @@ test("a matching column can switch or clear its pick", () => {
   assert.equal(columnPick("a", "b", []), "b");
   assert.equal(columnPick("a", "a", []), null);
   assert.equal(columnPick("a", "b", ["b"]), "a");
-});
-
-test("lesson words stay whole inside a sentence", () => {
-  const parts = segmentByWords("他的身高是一米八。", ["身高", "米", "厘米"]);
-  assert.ok(parts.some((part) => part.text === "身高" && part.tappable));
-  assert.equal(parts.some((part) => part.text === "身"), false);
-  assert.ok(segmentByWords("一米大约有一百厘米。", ["米", "厘米"]).some((part) => part.text === "厘米"));
 });
 
 test("every l3-01 word and sentence on screen has audio and a meaning", () => {

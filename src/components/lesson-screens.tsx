@@ -49,12 +49,6 @@ function useGate(id: string | null) {
 function speakEntry(lesson: CourseLesson, href: string) {
   unlockLessonAudio();
   const url = new URL(href, "http://local");
-  const han = (value: string) => [...value].find((char) => /\p{Script=Han}/u.test(char));
-  if (url.pathname.startsWith("/viet")) {
-    const char = han(lesson.parts.flatMap((part) => part.words).map((word) => word.hanzi).join(""));
-    if (char) speakChinese(char);
-    return;
-  }
   if (!url.pathname.startsWith("/doc")) return;
   if (url.searchParams.get("phan") === "cau") {
     const line = lesson.parts.flatMap((part) => part.sentences)[0]?.hanzi;

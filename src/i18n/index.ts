@@ -1,4 +1,3 @@
-import workPack from "../../scripts/course-src/th/work-pack.json";
 import uiZh from "./ui-zh.json";
 import uiHi from "./ui-hi.json";
 import uiId from "./ui-id.json";
@@ -619,7 +618,6 @@ const thLegacy: Record<string, string> = {
 
 const UI: Record<Exclude<Locale, "vi">, Record<string, string>> = { zh: uiZh, hi: uiHi, id: uiId };
 void thLegacy;
-void workPack;
 
 export function format(template: string, vars?: Vars) {
   if (!vars) return template;

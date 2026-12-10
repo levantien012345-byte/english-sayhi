@@ -10,13 +10,13 @@ test("chat topics are scripted rooms with lines and hints", () => {
     assert.ok(topic.lines.length >= 4 && topic.lines.length <= 6, topic.id);
     assert.equal(topic.hints.length, 3, topic.id);
     for (const row of [topic, ...topic.lines, ...topic.hints]) {
-      assert.ok(row.hanzi.length > 0 && row.pinyin.length > 0 && row.vi.length > 0 && row.th.length > 0);
+      assert.ok(row.hanzi.length > 0 && row.vi.length > 0 && row.th.length > 0);
     }
   }
-  assert.ok(topicById("du-lich")?.hanzi.includes("旅行"));
+  assert.ok(topicById("du-lich")?.hanzi.includes("travel"));
   assert.ok(topicById("tien")?.vi.includes("Tiền"));
-  assert.ok(topicById("giao-thong")?.hanzi.includes("公共交通"));
-  assert.ok(topicById("loc-dep")?.hanzi.includes("滤镜"));
+  assert.ok(topicById("giao-thong")?.hanzi.includes("public transport"));
+  assert.ok(topicById("loc-dep")?.hanzi.includes("filter"));
 });
 
 test("guess words come from known vocabulary and can be matched from speech", () => {
@@ -26,11 +26,12 @@ test("guess words come from known vocabulary and can be matched from speech", ()
   for (const word of GUESS_WORDS) {
     assert.equal(word.options.length, 4);
     assert.ok(word.options.includes(word.hanzi));
-    assert.equal(guessHit(`我想喝${word.hanzi}`, word), true);
+    assert.equal(guessHit(`I think it is ${word.hanzi}.`, word), true);
     assert.equal(guessHit("", word), false);
   }
-  assert.equal(guessHit("kafei", GUESS_WORDS[0]), true);
-  assert.equal(guessHit("shu", GUESS_WORDS[0]), false);
+  assert.equal(guessHit("Coffee!", GUESS_WORDS[0]), true);
+  assert.equal(guessHit("tea", GUESS_WORDS[0]), false);
+  assert.equal(guessHit("thankyou", GUESS_WORDS[9]), true);
 });
 
 test("the simulated crowd stays between 400 and 500", () => {
@@ -50,4 +51,13 @@ test("each room has three distinct simulated partners", () => {
   const made = customScript("Cuối tuần");
   assert.equal(made.lines.length, 4);
   assert.equal(made.hints.length, 3);
+});
+
+test("no scripted chat text contains Chinese characters or pinyin lines", () => {
+  const han = /[\u3400-\u9fff]/;
+  const rows = [...CHAT_TOPICS.flatMap((t) => [t, ...t.lines, ...t.hints]), ...GUESS_WORDS.flatMap((w) => [w, w.clue]), ...MOMENT_POSTS];
+  for (const row of rows) {
+    assert.equal(han.test(row.hanzi), false, row.hanzi);
+    assert.equal(row.pinyin, "");
+  }
 });

@@ -130,7 +130,7 @@ export function GuessGame() {
         <p className="text-sm font-extrabold">{partner.name} · {text("Mô tả của đối tác")}</p>
       </div>
       <button type="button" className="card mt-3 w-full p-4 text-left" onClick={() => speakClip(word.clue.hanzi)}>
-        <p className="text-xs font-bold text-jade">{word.clue.pinyin}</p>
+        {word.clue.pinyin ? <p className="text-xs font-bold text-jade">{word.clue.pinyin}</p> : null}
         <p className="hanzi mt-1 text-lg leading-8">{word.clue.hanzi}</p>
         <p className="mt-2 text-sm text-soft">{text({ vi: word.clue.vi, th: word.clue.th })}</p>
       </button>

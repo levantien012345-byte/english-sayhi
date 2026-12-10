@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
-import { Mic, Pause, PenLine, Play, Star, Turtle, Volume2, VolumeX, X } from "lucide-react";
+import { Mic, Pause, Play, Star, Turtle, Volume2, VolumeX, X } from "lucide-react";
 import { Languages } from "lucide-react";
 import { useLesson, type CourseLine, type CourseWord, type RecycleTag } from "@/lib/level-store";
 import { useQueryParam } from "@/lib/query";
@@ -819,8 +819,6 @@ export function ModelButtons({ line, listening, onMic, slow, extra, clips = fals
 
 function WordCard({ word, showPinyin, showMeaning, marks, note, heard = null, thinWrite, hideSlow, feedback, listening, onSpeak, onMic, onSkip, clips = false }: { word: CourseWord; showPinyin: boolean; showMeaning: boolean; marks: CharMark[] | null; note: string; heard?: { transcript: string; marks: Array<"good" | "bad"> } | null; thinWrite: boolean; hideSlow: boolean; feedback: SpeakFeedback | null; listening: boolean; onSpeak: (rate?: number) => void; onMic: () => void; onSkip?: () => void; clips?: boolean }) {
   const text = useText();
-  const code = word.hanzi.codePointAt(0)?.toString(16) ?? "";
-  const writeHref = thinWrite ? `/viet/luyen/?c=${code}&net=mong` : `/viet/luyen/?c=${code}`;
   return (
     <div className="card relative px-4 py-6 text-center">
       {feedback && feedback.score >= 90 ? <Confetti burst={feedback.burst} /> : null}
@@ -831,13 +829,12 @@ function WordCard({ word, showPinyin, showMeaning, marks, note, heard = null, th
       {showPinyin ? <p className="mt-2 font-bold text-jade">{word.pinyin}</p> : null}
       {showMeaning ? <p className="mt-1 text-soft">{text(word.meaning)}</p> : null}
       {hideSlow ? (
-        <ModelButtons line={word.hanzi} clips={clips} listening={listening} onMic={onMic} extra={<Link href={writeHref} aria-label={text("Viết")} className="grid h-14 w-14 place-items-center rounded-full bg-white shadow-sm" onClick={() => { if (thinWrite) flushIntroScroll(); }}><PenLine className="h-7 w-7" /></Link>} />
+        <ModelButtons line={word.hanzi} clips={clips} listening={listening} onMic={onMic} />
       ) : (
         <div className="mt-4 flex justify-center gap-3">
           <button type="button" className="rounded-full bg-white px-3 py-2 text-sm font-extrabold" onClick={() => onSpeak(0.86)}>{text("Nghe")}</button>
           <button type="button" className="inline-flex items-center gap-1 rounded-full bg-white px-3 py-2 text-sm font-extrabold" onClick={() => onSpeak(0.55)} aria-label={text("Nghe chậm")}><Turtle className="h-4 w-4" />{text("Rùa")}</button>
           <button type="button" className="rounded-full bg-jade px-3 py-2 text-sm font-extrabold text-white" onClick={onMic}>{text("Mic")}</button>
-          <Link href={writeHref} className="rounded-full bg-white px-3 py-2 text-sm font-extrabold">{text("Viết")}</Link>
         </div>
       )}
       {listening ? <p className="mt-3 text-base font-extrabold text-cinnabar">{text("Đang nghe...")}</p> : null}

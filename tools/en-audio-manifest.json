@@ -316,13 +316,13 @@
 },
 "d34a569ab7aaa54d": {
 "text": "family",
-"voice": "en-US-AriaNeural",
-"topic": 2
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7dc6ee783d4452e5": {
 "text": "family.",
-"voice": "en-US-AriaNeural",
-"topic": 2
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "342cd6ad40ba5bb2": {
 "text": "I love my family.",
@@ -336,13 +336,13 @@
 },
 "cf0622ef2a661cd2": {
 "text": "mother",
-"voice": "en-US-AriaNeural",
-"topic": 2
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "99c2dd84e5fc74c0": {
 "text": "mother.",
-"voice": "en-US-AriaNeural",
-"topic": 2
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "c5df970de4d42e93": {
 "text": "My mother is a teacher.",
@@ -356,13 +356,13 @@
 },
 "88a1881f0025cf71": {
 "text": "father",
-"voice": "en-US-AriaNeural",
-"topic": 2
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "5d715252e2feceaf": {
 "text": "father.",
-"voice": "en-US-AriaNeural",
-"topic": 2
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "63d9a29af03e2b4e": {
 "text": "My father works in a bank.",
@@ -396,13 +396,13 @@
 },
 "ddc9e669194254ce": {
 "text": "child",
-"voice": "en-US-AriaNeural",
-"topic": 2
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1ec10b2fcbe5f29c": {
 "text": "child.",
-"voice": "en-US-AriaNeural",
-"topic": 2
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "44dd3a8bb11625f2": {
 "text": "The child is five years old.",
@@ -566,8 +566,8 @@
 },
 "8b743c0c24095652": {
 "text": "I live with my parents.",
-"voice": "en-US-AriaNeural",
-"topic": 2
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "8a38c81b46381d26": {
 "text": "Where do you live?",
@@ -721,13 +721,13 @@
 },
 "7692c3ad3540bb80": {
 "text": "one",
-"voice": "en-US-GuyNeural",
-"topic": 3
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "13ca7f875b2cf0b2": {
 "text": "one.",
-"voice": "en-US-GuyNeural",
-"topic": 3
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a386864742c52719": {
 "text": "I have one sister.",
@@ -861,13 +861,13 @@
 },
 "11239872d178729a": {
 "text": "total",
-"voice": "en-US-GuyNeural",
-"topic": 3
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "9356136443faa694": {
 "text": "total.",
-"voice": "en-US-GuyNeural",
-"topic": 3
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "163cc59e8ab5d2ee": {
 "text": "The total is twenty dollars.",
@@ -1061,13 +1061,13 @@
 },
 "37a680133bd09342": {
 "text": "part",
-"voice": "en-US-GuyNeural",
-"topic": 3
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "c80f6f433e603d1d": {
 "text": "part.",
-"voice": "en-US-GuyNeural",
-"topic": 3
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "ad69225888b409c4": {
 "text": "This is the best part of the film.",
@@ -1222,12 +1222,12 @@
 "ed5eb9a37e2d8231": {
 "text": "now",
 "voice": "en-US-JennyNeural",
-"topic": 4
+"topic": 1
 },
 "e33eda6ebf590bfb": {
 "text": "now.",
 "voice": "en-US-JennyNeural",
-"topic": 4
+"topic": 1
 },
 "6f7dd2bb7540eebf": {
 "text": "I am busy now.",
@@ -1282,12 +1282,12 @@
 "9ac0add475dd38e6": {
 "text": "hour",
 "voice": "en-US-JennyNeural",
-"topic": 4
+"topic": 1
 },
 "5c321cbedb47d892": {
 "text": "hour.",
 "voice": "en-US-JennyNeural",
-"topic": 4
+"topic": 1
 },
 "c7aec288bf3a351b": {
 "text": "The class is one hour long.",
@@ -1302,12 +1302,12 @@
 "28cdd20eaf134a05": {
 "text": "minute",
 "voice": "en-US-JennyNeural",
-"topic": 4
+"topic": 1
 },
 "302bbaf7977d79bf": {
 "text": "minute.",
 "voice": "en-US-JennyNeural",
-"topic": 4
+"topic": 1
 },
 "d86306c300900ad4": {
 "text": "The bus comes in five minutes.",
@@ -1362,12 +1362,12 @@
 "e0f4f767ac88a930": {
 "text": "today",
 "voice": "en-US-JennyNeural",
-"topic": 4
+"topic": 1
 },
 "d879ddfd19db1293": {
 "text": "today.",
 "voice": "en-US-JennyNeural",
-"topic": 4
+"topic": 1
 },
 "1c729b249b61a429": {
 "text": "Today is Monday.",
@@ -1601,13 +1601,13 @@
 },
 "6df37daaa46ce714": {
 "text": "week",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "924307382cd8364b": {
 "text": "week.",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "f54bf00aba572524": {
 "text": "There are seven days in a week.",
@@ -1621,13 +1621,13 @@
 },
 "a5c7d1719e284f2c": {
 "text": "month",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "00c71550052b9e5f": {
 "text": "month.",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1928f26ebb6e1475": {
 "text": "My birthday is next month.",
@@ -1641,13 +1641,13 @@
 },
 "4cb4ea25583c2564": {
 "text": "year",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7a0ced5004e33fe4": {
 "text": "year.",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "24728b9502b4e1fd": {
 "text": "Happy New Year!",
@@ -1661,18 +1661,18 @@
 },
 "0e87632cd46bd490": {
 "text": "date",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "4a669f174e035bd7": {
 "text": "date.",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "64e5a6cc26cad643": {
 "text": "What is the date today?",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "5f61d863e910ccc7": {
 "text": "Write the date on your paper.",
@@ -1861,13 +1861,13 @@
 },
 "4d4c7eee2e28d03c": {
 "text": "present",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b4d598d62b30f4b5": {
 "text": "present.",
-"voice": "en-US-AriaNeural",
-"topic": 5
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b747ff7fc1678816": {
 "text": "Live in the present.",
@@ -2041,8 +2041,8 @@
 },
 "1057a9604e04b274": {
 "text": "teacher",
-"voice": "en-US-GuyNeural",
-"topic": 6
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b246a7d2f9cfc637": {
 "text": "teacher.",
@@ -2181,13 +2181,13 @@
 },
 "1f5087db919ced5c": {
 "text": "question",
-"voice": "en-US-GuyNeural",
-"topic": 6
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "cf71600751132368": {
 "text": "question.",
-"voice": "en-US-GuyNeural",
-"topic": 6
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "8a5b9b3ceba36e48": {
 "text": "Can I ask a question?",
@@ -2261,13 +2261,13 @@
 },
 "a9491f4c1bf7b0cf": {
 "text": "subject",
-"voice": "en-US-GuyNeural",
-"topic": 6
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "087ad952f3351ea0": {
 "text": "subject.",
-"voice": "en-US-GuyNeural",
-"topic": 6
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "80b3f3bed98c62dc": {
 "text": "My favorite subject is science.",
@@ -3036,13 +3036,13 @@
 },
 "14ebe56a5008e7c2": {
 "text": "break",
-"voice": "en-US-AriaNeural",
-"topic": 8
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1a34bcd15ba78df0": {
 "text": "break.",
-"voice": "en-US-AriaNeural",
-"topic": 8
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "95f68135ed1672a6": {
 "text": "Don't break the glass.",
@@ -3211,13 +3211,13 @@
 },
 "e57bd924047ef39d": {
 "text": "eat",
-"voice": "en-US-GuyNeural",
-"topic": 9
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "530609a28b1bffdd": {
 "text": "eat.",
-"voice": "en-US-GuyNeural",
-"topic": 9
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "36e3c6cf9edcc2d5": {
 "text": "I eat rice every day.",
@@ -3231,13 +3231,13 @@
 },
 "0f4168490e38b844": {
 "text": "water",
-"voice": "en-US-GuyNeural",
-"topic": 9
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a1e90e671dd1eed7": {
 "text": "water.",
-"voice": "en-US-GuyNeural",
-"topic": 9
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1cd15130c500e7a9": {
 "text": "Can I have some water?",
@@ -3391,13 +3391,13 @@
 },
 "a18b869b2e81c0c5": {
 "text": "full",
-"voice": "en-US-GuyNeural",
-"topic": 9
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0589172fd8794e41": {
 "text": "full.",
-"voice": "en-US-GuyNeural",
-"topic": 9
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "dc8b96cee47a7cd2": {
 "text": "I'm full. Thank you.",
@@ -3642,12 +3642,12 @@
 "e8197b20f8e71e42": {
 "text": "buy",
 "voice": "en-US-JennyNeural",
-"topic": 10
+"topic": 1
 },
 "9d112b14c039ea99": {
 "text": "buy.",
 "voice": "en-US-JennyNeural",
-"topic": 10
+"topic": 1
 },
 "792a1145ea14f329": {
 "text": "I want to buy a new bag.",
@@ -3662,12 +3662,12 @@
 "c0f21d451463ec3e": {
 "text": "sell",
 "voice": "en-US-JennyNeural",
-"topic": 10
+"topic": 1
 },
 "24625c64a8c3109a": {
 "text": "sell.",
 "voice": "en-US-JennyNeural",
-"topic": 10
+"topic": 1
 },
 "2134f37f43816576": {
 "text": "They sell T-shirts and caps.",
@@ -3682,12 +3682,12 @@
 "9350872d712a127c": {
 "text": "pay",
 "voice": "en-US-JennyNeural",
-"topic": 10
+"topic": 1
 },
 "07425d41288ad7dc": {
 "text": "pay.",
 "voice": "en-US-JennyNeural",
-"topic": 10
+"topic": 1
 },
 "73a8c75d9fc0608c": {
 "text": "Can I pay by card?",
@@ -3762,12 +3762,12 @@
 "8d9001d32c6a703d": {
 "text": "shop",
 "voice": "en-US-JennyNeural",
-"topic": 10
+"topic": 1
 },
 "900b468d48c89071": {
 "text": "shop.",
 "voice": "en-US-JennyNeural",
-"topic": 10
+"topic": 1
 },
 "1b99e29659810efe": {
 "text": "The shop opens at eight.",
@@ -3957,7 +3957,7 @@
 "9ffa268ce89d667d": {
 "text": "How much is this bag?",
 "voice": "en-US-JennyNeural",
-"topic": 10
+"topic": 1
 },
 "055b017bf909aaec": {
 "text": "They cost five dollars each.",
@@ -4126,13 +4126,13 @@
 },
 "5cc3f82838ba7260": {
 "text": "office",
-"voice": "en-US-AriaNeural",
-"topic": 11
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "ef05ce48a47581a3": {
 "text": "office.",
-"voice": "en-US-AriaNeural",
-"topic": 11
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "cb2fd9b2c2b07033": {
 "text": "The office opens at nine.",
@@ -4286,13 +4286,13 @@
 },
 "845e91831319e89c": {
 "text": "report",
-"voice": "en-US-AriaNeural",
-"topic": 11
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "e9de1265b72ab03d": {
 "text": "report.",
-"voice": "en-US-AriaNeural",
-"topic": 11
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "252367fa76722c2e": {
 "text": "Please read this report.",
@@ -4496,13 +4496,13 @@
 },
 "116f54c41d0405db": {
 "text": "train",
-"voice": "en-US-GuyNeural",
-"topic": 12
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "030c259411d0d55b": {
 "text": "train.",
-"voice": "en-US-GuyNeural",
-"topic": 12
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "f0c6acae6af37d2e": {
 "text": "The train is late today.",
@@ -4596,13 +4596,13 @@
 },
 "6dc09a300747b82d": {
 "text": "arrive",
-"voice": "en-US-GuyNeural",
-"topic": 12
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "09a8f5fc5cc81895": {
 "text": "arrive.",
-"voice": "en-US-GuyNeural",
-"topic": 12
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "38bdeb29e7c6f127": {
 "text": "The train arrives at ten.",
@@ -4616,13 +4616,13 @@
 },
 "af193190b8d3cd14": {
 "text": "leave",
-"voice": "en-US-GuyNeural",
-"topic": 12
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b059a91c45c18804": {
 "text": "leave.",
-"voice": "en-US-GuyNeural",
-"topic": 12
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "e2a838cb921a432b": {
 "text": "The bus leaves at eight.",
@@ -5012,12 +5012,12 @@
 "fbae041b02c41ed0": {
 "text": "site",
 "voice": "en-US-JennyNeural",
-"topic": 13
+"topic": 1
 },
 "c63a0c3533d17ff3": {
 "text": "site.",
 "voice": "en-US-JennyNeural",
-"topic": 13
+"topic": 1
 },
 "5c2a0c5cb38b9ebc": {
 "text": "They are building a hotel on this site.",
@@ -5931,13 +5931,13 @@
 },
 "6a7ef1ed9f15c2f5": {
 "text": "cause",
-"voice": "en-US-GuyNeural",
-"topic": 15
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "48c85416ea70da85": {
 "text": "cause.",
-"voice": "en-US-GuyNeural",
-"topic": 15
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "3f8547fd5d11dd97": {
 "text": "Cold weather can cause a cough.",
@@ -5971,18 +5971,18 @@
 },
 "106a5842fc5fce6f": {
 "text": "help",
-"voice": "en-US-GuyNeural",
-"topic": 15
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a3fc180b273a026a": {
 "text": "help.",
-"voice": "en-US-GuyNeural",
-"topic": 15
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "8266f9d07e530dee": {
 "text": "Can you help me, please?",
-"voice": "en-US-GuyNeural",
-"topic": 15
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a4b1768c47fda5a5": {
 "text": "Water helps your body.",
@@ -6696,13 +6696,13 @@
 },
 "ae0a9ad3227c5420": {
 "text": "idea",
-"voice": "en-US-AriaNeural",
-"topic": 17
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1c36b752c79a1f0a": {
 "text": "idea.",
-"voice": "en-US-AriaNeural",
-"topic": 17
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "bfa5ea2339fecd70": {
 "text": "That's a good idea!",
@@ -6876,13 +6876,13 @@
 },
 "94d5c9d960257160": {
 "text": "agree",
-"voice": "en-US-AriaNeural",
-"topic": 17
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "fa28f4d31f7ebfdf": {
 "text": "agree.",
-"voice": "en-US-AriaNeural",
-"topic": 17
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "5afba10f4f125d97": {
 "text": "I agree with you.",
@@ -7387,7 +7387,7 @@
 "e31375d7603809d2": {
 "text": "I have two brothers.",
 "voice": "en-US-JennyNeural",
-"topic": 19
+"topic": 1
 },
 "81835aa82b69f8c2": {
 "text": "Do you have a pen?",
@@ -7597,12 +7597,12 @@
 "20f65c28671b4093": {
 "text": "check",
 "voice": "en-US-JennyNeural",
-"topic": 19
+"topic": 1
 },
 "587bdf529b19d147": {
 "text": "check.",
 "voice": "en-US-JennyNeural",
-"topic": 19
+"topic": 1
 },
 "0edd55fd7326faed": {
 "text": "Check the oven.",
@@ -7721,13 +7721,13 @@
 },
 "4cd0e21a9a0795a1": {
 "text": "go",
-"voice": "en-US-AriaNeural",
-"topic": 20
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "45fa8e4a2508ee22": {
 "text": "go.",
-"voice": "en-US-AriaNeural",
-"topic": 20
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1e572ca16b2d533f": {
 "text": "Let's go home.",
@@ -7791,13 +7791,13 @@
 },
 "7a6c4fac6c5cd720": {
 "text": "walk",
-"voice": "en-US-AriaNeural",
-"topic": 20
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "d26e8173e0d0ccdb": {
 "text": "walk.",
-"voice": "en-US-AriaNeural",
-"topic": 20
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "f00ebe556c1d9507": {
 "text": "I walk to school.",
@@ -8091,13 +8091,13 @@
 },
 "74284d9dcbcc0992": {
 "text": "color",
-"voice": "en-US-GuyNeural",
-"topic": 21
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a59cfd2088d6ceb6": {
 "text": "color.",
-"voice": "en-US-GuyNeural",
-"topic": 21
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b052b24a63025a19": {
 "text": "What color is it?",
@@ -8111,13 +8111,13 @@
 },
 "c006c7e3ab14d686": {
 "text": "black",
-"voice": "en-US-GuyNeural",
-"topic": 21
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "95446a568c99afd3": {
 "text": "black.",
-"voice": "en-US-GuyNeural",
-"topic": 21
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "79ae334740fa2d45": {
 "text": "I have a black cat.",
@@ -8131,13 +8131,13 @@
 },
 "018fa96a44715c90": {
 "text": "white",
-"voice": "en-US-GuyNeural",
-"topic": 21
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "cb812522e55fc5dd": {
 "text": "white.",
-"voice": "en-US-GuyNeural",
-"topic": 21
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "37f37de8b2c772f4": {
 "text": "The snow is white.",
@@ -8547,7 +8547,7 @@
 "22abe7814243a9b8": {
 "text": "How many people are in your family?",
 "voice": "en-US-JennyNeural",
-"topic": 22
+"topic": 1
 },
 "dbba921ce2051021": {
 "text": "young",
@@ -8712,12 +8712,12 @@
 "27042f4e6eca7d0b": {
 "text": "right",
 "voice": "en-US-JennyNeural",
-"topic": 22
+"topic": 1
 },
 "af5ed736db16d204": {
 "text": "right.",
 "voice": "en-US-JennyNeural",
-"topic": 22
+"topic": 1
 },
 "5a8d713905887b93": {
 "text": "That's right!",
@@ -8906,13 +8906,13 @@
 },
 "2a21fe6d592a19b7": {
 "text": "big",
-"voice": "en-US-AriaNeural",
-"topic": 23
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "acb7e830cd5df2db": {
 "text": "big.",
-"voice": "en-US-AriaNeural",
-"topic": 23
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "9d33544e89b83e68": {
 "text": "This is a big dog.",
@@ -8921,13 +8921,13 @@
 },
 "81db8ebbbbc69c6c": {
 "text": "small",
-"voice": "en-US-AriaNeural",
-"topic": 23
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "5342b09a776b2581": {
 "text": "small.",
-"voice": "en-US-AriaNeural",
-"topic": 23
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "ac6b3f7c9de81e03": {
 "text": "I live in a small town.",
@@ -9797,12 +9797,12 @@
 "ca8b22d0db83a22d": {
 "text": "team",
 "voice": "en-US-JennyNeural",
-"topic": 25
+"topic": 1
 },
 "ed06163bf0e083d0": {
 "text": "team.",
 "voice": "en-US-JennyNeural",
-"topic": 25
+"topic": 1
 },
 "780773406a67b69f": {
 "text": "Our team is very good.",
@@ -10057,12 +10057,12 @@
 "5a452459503be70d": {
 "text": "position",
 "voice": "en-US-JennyNeural",
-"topic": 25
+"topic": 1
 },
 "2eb37ad6a3ee54f3": {
 "text": "position.",
 "voice": "en-US-JennyNeural",
-"topic": 25
+"topic": 1
 },
 "b0d6d25c00051f25": {
 "text": "What position do you play?",
@@ -10496,8 +10496,8 @@
 },
 "45569da57f4b7bf4": {
 "text": "phone",
-"voice": "en-US-GuyNeural",
-"topic": 27
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "4c0f2936f864962b": {
 "text": "phone.",
@@ -10611,13 +10611,13 @@
 },
 "3a6eb0790f39ac87": {
 "text": "data",
-"voice": "en-US-GuyNeural",
-"topic": 27
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "979f4931ff6efe29": {
 "text": "data.",
-"voice": "en-US-GuyNeural",
-"topic": 27
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "8f78d869dcfe4c5b": {
 "text": "The computer saves the data.",
@@ -10631,13 +10631,13 @@
 },
 "27ce1d1bf4270020": {
 "text": "send",
-"voice": "en-US-GuyNeural",
-"topic": 27
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "e8412ae85f091cc6": {
 "text": "send.",
-"voice": "en-US-GuyNeural",
-"topic": 27
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "789f8639a5b7528f": {
 "text": "Please send me an email.",
@@ -10771,13 +10771,13 @@
 },
 "ddd9818abacfde7a": {
 "text": "available",
-"voice": "en-US-GuyNeural",
-"topic": 27
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1ec22de1446b40ef": {
 "text": "available.",
-"voice": "en-US-GuyNeural",
-"topic": 27
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "9bde75ca6a3299e4": {
 "text": "Is this room available?",
@@ -12866,13 +12866,13 @@
 },
 "b48111c10c65fc11": {
 "text": "where",
-"voice": "en-US-GuyNeural",
-"topic": 33
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "cee893f0d7065ae0": {
 "text": "where.",
-"voice": "en-US-GuyNeural",
-"topic": 33
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "143c343f0c548b3f": {
 "text": "Where is the station?",
@@ -14861,13 +14861,13 @@
 },
 "64879f7d6b960a01": {
 "text": "plan",
-"voice": "en-US-AriaNeural",
-"topic": 38
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "96e8840dc9cdb053": {
 "text": "plan.",
-"voice": "en-US-AriaNeural",
-"topic": 38
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "5eb47e8a514bffda": {
 "text": "What's your plan for the weekend?",
@@ -14881,13 +14881,13 @@
 },
 "5589aa5863c2d856": {
 "text": "decide",
-"voice": "en-US-AriaNeural",
-"topic": 38
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "362cf170ca2f5f8d": {
 "text": "decide.",
-"voice": "en-US-AriaNeural",
-"topic": 38
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "da1982096a579a95": {
 "text": "I can't decide what to eat.",
@@ -15241,13 +15241,13 @@
 },
 "cced28c6dc3f99c2": {
 "text": "start",
-"voice": "en-US-GuyNeural",
-"topic": 39
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "80b46d8685f7b788": {
 "text": "start.",
-"voice": "en-US-GuyNeural",
-"topic": 39
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "81db9ebce13c99c4": {
 "text": "The film starts at eight.",
@@ -15301,13 +15301,13 @@
 },
 "6c45cb72a36e63d5": {
 "text": "stop",
-"voice": "en-US-GuyNeural",
-"topic": 39
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7045df36dd048959": {
 "text": "stop.",
-"voice": "en-US-GuyNeural",
-"topic": 39
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "c3ebe54c0be6c7f9": {
 "text": "Please stop talking.",
@@ -15617,17 +15617,17 @@
 "089001a35679a33e": {
 "text": "late",
 "voice": "en-US-JennyNeural",
-"topic": 40
+"topic": 1
 },
 "78e0a5f63c4cc9b1": {
 "text": "late.",
 "voice": "en-US-JennyNeural",
-"topic": 40
+"topic": 1
 },
 "cf068eaeb9a2ce9c": {
 "text": "Sorry, I'm late.",
 "voice": "en-US-JennyNeural",
-"topic": 40
+"topic": 1
 },
 "dcb4a4d6b0ab8c80": {
 "text": "It's late. Let's go home.",
@@ -15757,12 +15757,12 @@
 "53e5e7c5a8848937": {
 "text": "experience",
 "voice": "en-US-JennyNeural",
-"topic": 40
+"topic": 1
 },
 "5fa5c759af2abc81": {
 "text": "experience.",
 "voice": "en-US-JennyNeural",
-"topic": 40
+"topic": 1
 },
 "741cbc065627e981": {
 "text": "It was a great experience.",
@@ -15881,13 +15881,13 @@
 },
 "9d52a3c8e4d6e27d": {
 "text": "wife",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "314db8050293bce1": {
 "text": "wife.",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "eec876b6b771c5ca": {
 "text": "My wife is a teacher.",
@@ -15901,13 +15901,13 @@
 },
 "98aa667548255288": {
 "text": "son",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7a7907148de0c346": {
 "text": "son.",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "5198d4ddbc9dcc2a": {
 "text": "Their son is five years old.",
@@ -15921,13 +15921,13 @@
 },
 "9fee8f88b93ae8b3": {
 "text": "husband",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "34365a50c0f04204": {
 "text": "husband.",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "216af1812bdf2e79": {
 "text": "Her husband cooks dinner every day.",
@@ -15941,13 +15941,13 @@
 },
 "0b4bd77cec705cf5": {
 "text": "brother",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "f0c0dab3ed5faa4e": {
 "text": "brother.",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0a9ae5455692cf72": {
 "text": "I have one brother.",
@@ -15961,13 +15961,13 @@
 },
 "4ed28f82ca96c334": {
 "text": "daughter",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "593efbc54f4cacbe": {
 "text": "daughter.",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "e13385875aa0837c": {
 "text": "Their daughter goes to school.",
@@ -15981,13 +15981,13 @@
 },
 "1980d3927f07fec9": {
 "text": "sister",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7eba375730dd415b": {
 "text": "sister.",
-"voice": "en-US-AriaNeural",
-"topic": 41
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "8e19bbf5bcd27a14": {
 "text": "My sister lives in London.",
@@ -16536,8 +16536,8 @@
 },
 "93a0a4df7a032eea": {
 "text": "Can I have a glass of water?",
-"voice": "en-US-GuyNeural",
-"topic": 42
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "d185e8ece890f1c8": {
 "text": "The table is made of glass.",
@@ -16566,13 +16566,13 @@
 },
 "1c6e6c4c02e55178": {
 "text": "fix",
-"voice": "en-US-GuyNeural",
-"topic": 42
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "20c0d3b61111c447": {
 "text": "fix.",
-"voice": "en-US-GuyNeural",
-"topic": 42
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1eea12ba22ee59bf": {
 "text": "Can you fix my bike?",
@@ -16992,12 +16992,12 @@
 "ab7902bcbd91137e": {
 "text": "oil",
 "voice": "en-US-JennyNeural",
-"topic": 43
+"topic": 1
 },
 "0854dc278d5e7dd2": {
 "text": "oil.",
 "voice": "en-US-JennyNeural",
-"topic": 43
+"topic": 1
 },
 "406074be3f6d161b": {
 "text": "Put a little oil in the pan.",
@@ -17012,12 +17012,12 @@
 "7f5d1618e7d28cc7": {
 "text": "hot",
 "voice": "en-US-JennyNeural",
-"topic": 43
+"topic": 1
 },
 "780db8b6176a6dec": {
 "text": "hot.",
 "voice": "en-US-JennyNeural",
-"topic": 43
+"topic": 1
 },
 "3fa62333bd41fe79": {
 "text": "Be careful, the pan is hot.",
@@ -17481,13 +17481,13 @@
 },
 "218ae6b44966c8a9": {
 "text": "drink",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "14f1dbaead01c6f0": {
 "text": "drink.",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0b75793a5b169f98": {
 "text": "Would you like a drink?",
@@ -17541,13 +17541,13 @@
 },
 "484aab2f2cd0f77b": {
 "text": "sorry",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "067f2b728be45cf8": {
 "text": "sorry.",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "60d2001a15e66f65": {
 "text": "I'm sorry, we're closed.",
@@ -17576,13 +17576,13 @@
 },
 "6a581ee901185606": {
 "text": "okay",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "955878338e2dae12": {
 "text": "okay.",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "56eb4b05ba2fc745": {
 "text": "Okay, see you at six.",
@@ -17596,13 +17596,13 @@
 },
 "280d44ab1e9f79b5": {
 "text": "welcome",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "9de3d7bff9f93f25": {
 "text": "welcome.",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "e649dc1884349a3d": {
 "text": "Welcome to our restaurant!",
@@ -17616,13 +17616,13 @@
 },
 "c6f556046e0c0046": {
 "text": "cheap",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "001ec2a7ee7cf02c": {
 "text": "cheap.",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "915d01eceae19508": {
 "text": "The food here is cheap and good.",
@@ -17636,13 +17636,13 @@
 },
 "f3cca575ff7e90bd": {
 "text": "expensive",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "8acf47ffb60da58b": {
 "text": "expensive.",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "37b38cdd220e33d8": {
 "text": "This wine is too expensive.",
@@ -17676,13 +17676,13 @@
 },
 "1f58b9145b24d108": {
 "text": "request",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b26ef895e314f94e": {
 "text": "request.",
-"voice": "en-US-AriaNeural",
-"topic": 44
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1b87d35ce40ec3f3": {
 "text": "I'd like to request a window table.",
@@ -18016,13 +18016,13 @@
 },
 "c018019b6a8b01ab": {
 "text": "bag",
-"voice": "en-US-GuyNeural",
-"topic": 45
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7f6494afc34f8f05": {
 "text": "bag.",
-"voice": "en-US-GuyNeural",
-"topic": 45
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "780c20aea46df747": {
 "text": "Do you need a bag?",
@@ -18497,12 +18497,12 @@
 "5c5f9b87778cfb10": {
 "text": "clothes",
 "voice": "en-US-JennyNeural",
-"topic": 46
+"topic": 1
 },
 "1f671235d855e0f4": {
 "text": "clothes.",
 "voice": "en-US-JennyNeural",
-"topic": 46
+"topic": 1
 },
 "66091e5e8cabf275": {
 "text": "I need some new clothes.",
@@ -18597,12 +18597,12 @@
 "b1f51a511f1da0cd": {
 "text": "red",
 "voice": "en-US-JennyNeural",
-"topic": 46
+"topic": 1
 },
 "d9c2dcf796417bf8": {
 "text": "red.",
 "voice": "en-US-JennyNeural",
-"topic": 46
+"topic": 1
 },
 "4d7015283ca8a7f1": {
 "text": "I like the red one.",
@@ -18617,12 +18617,12 @@
 "16477688c0e00699": {
 "text": "blue",
 "voice": "en-US-JennyNeural",
-"topic": 46
+"topic": 1
 },
 "2eefe3e7c62e7900": {
 "text": "blue.",
 "voice": "en-US-JennyNeural",
-"topic": 46
+"topic": 1
 },
 "bcf513d75a5a7319": {
 "text": "The sky is blue today.",
@@ -18637,12 +18637,12 @@
 "ba4788b226aa8dc2": {
 "text": "green",
 "voice": "en-US-JennyNeural",
-"topic": 46
+"topic": 1
 },
 "67fecfb522597a47": {
 "text": "green.",
 "voice": "en-US-JennyNeural",
-"topic": 46
+"topic": 1
 },
 "82996e77858c4333": {
 "text": "I want a green shirt.",
@@ -19036,8 +19036,8 @@
 },
 "8afe3c83decffdf6": {
 "text": "hospital",
-"voice": "en-US-AriaNeural",
-"topic": 47
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7930dbcc9ff96c04": {
 "text": "hospital.",
@@ -19811,13 +19811,13 @@
 },
 "bbccb9c002d5ed59": {
 "text": "speed",
-"voice": "en-US-GuyNeural",
-"topic": 48
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "07c783eed35bbb9a": {
 "text": "speed.",
-"voice": "en-US-GuyNeural",
-"topic": 48
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "d36722d894e25c4b": {
 "text": "He runs at great speed.",
@@ -20197,12 +20197,12 @@
 "60be9861750facbf": {
 "text": "map",
 "voice": "en-US-JennyNeural",
-"topic": 49
+"topic": 1
 },
 "06e914f501d55320": {
 "text": "map.",
 "voice": "en-US-JennyNeural",
-"topic": 49
+"topic": 1
 },
 "c868e612ffe9b02d": {
 "text": "Can you show me on the map?",
@@ -20237,12 +20237,12 @@
 "14069429150abcbf": {
 "text": "ticket",
 "voice": "en-US-JennyNeural",
-"topic": 49
+"topic": 1
 },
 "8b327b2dc3fca5c4": {
 "text": "ticket.",
 "voice": "en-US-JennyNeural",
-"topic": 49
+"topic": 1
 },
 "5be77aa26e7590b8": {
 "text": "I bought two tickets.",
@@ -20257,7 +20257,7 @@
 "1197a20df1b4c87b": {
 "text": "weekend",
 "voice": "en-US-JennyNeural",
-"topic": 49
+"topic": 1
 },
 "f3c02d265340349d": {
 "text": "weekend.",
@@ -20646,13 +20646,13 @@
 },
 "04e027e4990a203f": {
 "text": "bus",
-"voice": "en-US-AriaNeural",
-"topic": 50
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "f74a68cc610a1cc3": {
 "text": "bus.",
-"voice": "en-US-AriaNeural",
-"topic": 50
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "98d8243218e51b79": {
 "text": "I take the bus to work.",
@@ -20666,13 +20666,13 @@
 },
 "12796d3d5f4e1323": {
 "text": "taxi",
-"voice": "en-US-AriaNeural",
-"topic": 50
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "4708783393472147": {
 "text": "taxi.",
-"voice": "en-US-AriaNeural",
-"topic": 50
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "88c6242003fd4b7a": {
 "text": "Let's take a taxi.",
@@ -20806,13 +20806,13 @@
 },
 "5f72005e81c4ecbd": {
 "text": "schedule",
-"voice": "en-US-AriaNeural",
-"topic": 50
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "3f7f8b4f92402a51": {
 "text": "schedule.",
-"voice": "en-US-AriaNeural",
-"topic": 50
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "2a021fa1e16056e7": {
 "text": "Check the bus schedule.",
@@ -21111,18 +21111,18 @@
 },
 "e5e72beb4e3c6926": {
 "text": "weather",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "158eeaf6e9e761b5": {
 "text": "weather.",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "2c211dd1a074a950": {
 "text": "How's the weather today?",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "f8f27f4926937aab": {
 "text": "The weather is lovely.",
@@ -21131,13 +21131,13 @@
 },
 "319b44c570a417ff": {
 "text": "rain",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "76db93a047bb8eeb": {
 "text": "rain.",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7ab7ab282216f638": {
 "text": "Take an umbrella, it will rain.",
@@ -21231,13 +21231,13 @@
 },
 "e272deecde720ffc": {
 "text": "cold",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "e4aacaa6b4acf63b": {
 "text": "cold.",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "641b2098c690d421": {
 "text": "I'd like a cold drink.",
@@ -21286,13 +21286,13 @@
 },
 "c8e07c1ac268eae0": {
 "text": "afternoon",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "64ea16b8a5cbdec7": {
 "text": "afternoon.",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a2b319f1697f4d0f": {
 "text": "See you this afternoon.",
@@ -21306,13 +21306,13 @@
 },
 "e5bd0801d10e5965": {
 "text": "evening",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "4463d525df031eaa": {
 "text": "evening.",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a3e7e075ec488ec5": {
 "text": "It gets cool in the evening.",
@@ -21326,13 +21326,13 @@
 },
 "9523d9fbe79bcf3e": {
 "text": "yesterday",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7400ce91cef80da1": {
 "text": "yesterday.",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "7e0e72224be4415f": {
 "text": "It rained all day yesterday.",
@@ -21346,13 +21346,13 @@
 },
 "bafd151a86f9a573": {
 "text": "tomorrow",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0cf86ef417b8e19e": {
 "text": "tomorrow.",
-"voice": "en-US-GuyNeural",
-"topic": 51
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "039c7beae5ce41ff": {
 "text": "It will be sunny tomorrow.",
@@ -22461,13 +22461,13 @@
 },
 "dc9f28b12dd1818e": {
 "text": "fire",
-"voice": "en-US-AriaNeural",
-"topic": 53
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "ad78678d02ad7a7e": {
 "text": "fire.",
-"voice": "en-US-AriaNeural",
-"topic": 53
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b61737a8e242aa5f": {
 "text": "Don't make a fire in the forest.",
@@ -22951,13 +22951,13 @@
 },
 "9c53c074d7ac6a27": {
 "text": "skill",
-"voice": "en-US-GuyNeural",
-"topic": 54
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "78d5a2aee9e533ff": {
 "text": "skill.",
-"voice": "en-US-GuyNeural",
-"topic": 54
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "33f45e6d5153081a": {
 "text": "Reading is an important skill.",
@@ -23217,12 +23217,12 @@
 "6ee4a469cd4e9105": {
 "text": "manager",
 "voice": "en-US-JennyNeural",
-"topic": 55
+"topic": 1
 },
 "27b4a6b000220668": {
 "text": "manager.",
 "voice": "en-US-JennyNeural",
-"topic": 55
+"topic": 1
 },
 "39d9e08477691276": {
 "text": "She is the manager of this shop.",
@@ -23257,12 +23257,12 @@
 "7fdbbefdb4a4607c": {
 "text": "colleague",
 "voice": "en-US-JennyNeural",
-"topic": 55
+"topic": 1
 },
 "0e30e6ee6c022f27": {
 "text": "colleague.",
 "voice": "en-US-JennyNeural",
-"topic": 55
+"topic": 1
 },
 "69d396355fcf6e99": {
 "text": "My colleagues are very friendly.",
@@ -23477,12 +23477,12 @@
 "3b9c358f36f0a31b": {
 "text": "file",
 "voice": "en-US-JennyNeural",
-"topic": 55
+"topic": 1
 },
 "eb36be6c06717c3b": {
 "text": "file.",
 "voice": "en-US-JennyNeural",
-"topic": 55
+"topic": 1
 },
 "025029d046643f64": {
 "text": "Put the file on my desk.",
@@ -24106,13 +24106,13 @@
 },
 "02540942346fdfbf": {
 "text": "interview",
-"voice": "en-US-AriaNeural",
-"topic": 56
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "28923a564a381b6b": {
 "text": "interview.",
-"voice": "en-US-AriaNeural",
-"topic": 56
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0285d5d65ad2887b": {
 "text": "I have a job interview tomorrow.",
@@ -24356,13 +24356,13 @@
 },
 "1ffc0406b9891fcd": {
 "text": "tax",
-"voice": "en-US-GuyNeural",
-"topic": 57
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "677c8b70b73950d5": {
 "text": "tax.",
-"voice": "en-US-GuyNeural",
-"topic": 57
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a0763ddeac5172e9": {
 "text": "Everyone has to pay tax.",
@@ -24987,12 +24987,12 @@
 "cc8321d6375c494d": {
 "text": "contract",
 "voice": "en-US-JennyNeural",
-"topic": 58
+"topic": 1
 },
 "9f39446e501019f3": {
 "text": "contract.",
 "voice": "en-US-JennyNeural",
-"topic": 58
+"topic": 1
 },
 "904db2a6c6d9a1e8": {
 "text": "He signed a two-year contract.",
@@ -25336,13 +25336,13 @@
 },
 "bc020a35b7f9cb13": {
 "text": "machine",
-"voice": "en-US-AriaNeural",
-"topic": 59
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b52cd17366c913d1": {
 "text": "machine.",
-"voice": "en-US-AriaNeural",
-"topic": 59
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "07417d8582ae2416": {
 "text": "The coffee machine is broken.",
@@ -25496,13 +25496,13 @@
 },
 "82244417f956ac7c": {
 "text": "email",
-"voice": "en-US-AriaNeural",
-"topic": 59
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0010e1b7163fa9d3": {
 "text": "email.",
-"voice": "en-US-AriaNeural",
-"topic": 59
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "017efc11bccfd38b": {
 "text": "I got an email from my boss.",
@@ -28826,13 +28826,13 @@
 },
 "9b4ef3e5b7b4d175": {
 "text": "station",
-"voice": "en-US-AriaNeural",
-"topic": 65
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "4c735ced8207077e": {
 "text": "station.",
-"voice": "en-US-AriaNeural",
-"topic": 65
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "2102150da45802c3": {
 "text": "Where is the train station?",
@@ -29041,13 +29041,13 @@
 },
 "360f84035942243c": {
 "text": "left",
-"voice": "en-US-GuyNeural",
-"topic": 66
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "84f429ee18f99e21": {
 "text": "left.",
-"voice": "en-US-GuyNeural",
-"topic": 66
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1cb6bd72cdb14851": {
 "text": "The bank is on the left.",
@@ -30016,13 +30016,13 @@
 },
 "680dce633db1189e": {
 "text": "protect",
-"voice": "en-US-AriaNeural",
-"topic": 68
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "94a55fdb4b1c1e5a": {
 "text": "protect.",
-"voice": "en-US-AriaNeural",
-"topic": 68
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "e1c7c945546149de": {
 "text": "Sunglasses protect your eyes.",
@@ -30811,13 +30811,13 @@
 },
 "0fee7196f6817d6f": {
 "text": "introduce",
-"voice": "en-US-GuyNeural",
-"topic": 69
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "ac874409acc1487c": {
 "text": "introduce.",
-"voice": "en-US-GuyNeural",
-"topic": 69
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "61e516f202f5b982": {
 "text": "Let me introduce my friend Anna.",
@@ -30931,13 +30931,13 @@
 },
 "3f267c2ab422e502": {
 "text": "confirm",
-"voice": "en-US-GuyNeural",
-"topic": 69
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b992b550691d2ddf": {
 "text": "confirm.",
-"voice": "en-US-GuyNeural",
-"topic": 69
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "22d34e7dc02f43e3": {
 "text": "Please confirm your booking by email.",
@@ -31157,12 +31157,12 @@
 "5782b18687e6cf8a": {
 "text": "reply",
 "voice": "en-US-JennyNeural",
-"topic": 70
+"topic": 1
 },
 "6badc59831108062": {
 "text": "reply.",
 "voice": "en-US-JennyNeural",
-"topic": 70
+"topic": 1
 },
 "8df27c28bc44cdca": {
 "text": "Please reply to my email.",
@@ -31217,12 +31217,12 @@
 "ea07dcc807ffe0d6": {
 "text": "inform",
 "voice": "en-US-JennyNeural",
-"topic": 70
+"topic": 1
 },
 "bb5fa3d835347a78": {
 "text": "inform.",
 "voice": "en-US-JennyNeural",
-"topic": 70
+"topic": 1
 },
 "ef1abd4777140907": {
 "text": "Please inform us if you are late.",
@@ -32371,13 +32371,13 @@
 },
 "97a5e41b45ddd2b2": {
 "text": "apply",
-"voice": "en-US-GuyNeural",
-"topic": 72
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "39b943b71228f1d8": {
 "text": "apply.",
-"voice": "en-US-GuyNeural",
-"topic": 72
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "35469f34ca669c57": {
 "text": "I want to apply for this job.",
@@ -33641,8 +33641,8 @@
 },
 "79fec5415de91b0b": {
 "text": "I think so too.",
-"voice": "en-US-AriaNeural",
-"topic": 74
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "6bb2bf7045b54d83": {
 "text": "Although it's hard, it's worth it.",
@@ -35176,13 +35176,13 @@
 },
 "b314ae60cb741e69": {
 "text": "temperature",
-"voice": "en-US-AriaNeural",
-"topic": 77
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "93c932202bfe3486": {
 "text": "temperature.",
-"voice": "en-US-AriaNeural",
-"topic": 77
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "f9469d2979350853": {
 "text": "The temperature dropped at night.",
@@ -35691,13 +35691,13 @@
 },
 "a945a02a044c3286": {
 "text": "injury",
-"voice": "en-US-GuyNeural",
-"topic": 78
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "d4a6d5944fb19e3d": {
 "text": "injury.",
-"voice": "en-US-GuyNeural",
-"topic": 78
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "febb61f2cb9bf4b5": {
 "text": "He has a knee injury.",
@@ -35891,13 +35891,13 @@
 },
 "b955e6cd0808744c": {
 "text": "emergency",
-"voice": "en-US-GuyNeural",
-"topic": 78
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b6526addb596d089": {
 "text": "emergency.",
-"voice": "en-US-GuyNeural",
-"topic": 78
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "9667baf90531534f": {
 "text": "Call this number in an emergency.",
@@ -36447,12 +36447,12 @@
 "6384e43c02b1fbdf": {
 "text": "salary",
 "voice": "en-US-JennyNeural",
-"topic": 79
+"topic": 1
 },
 "0116c90ecca70ad4": {
 "text": "salary.",
 "voice": "en-US-JennyNeural",
-"topic": 79
+"topic": 1
 },
 "6bb1a150668b0111": {
 "text": "She has a good salary.",
@@ -36647,12 +36647,12 @@
 "64e8937abc6d71cf": {
 "text": "insurance",
 "voice": "en-US-JennyNeural",
-"topic": 79
+"topic": 1
 },
 "cf8fffabeda73258": {
 "text": "insurance.",
 "voice": "en-US-JennyNeural",
-"topic": 79
+"topic": 1
 },
 "8c5a219b0bbd1557": {
 "text": "Do you have travel insurance?",
@@ -37111,8 +37111,8 @@
 },
 "8a9fb31cb7111606": {
 "text": "My father works in a factory.",
-"voice": "en-US-AriaNeural",
-"topic": 80
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "aae8aee21008d95e": {
 "text": "The factory makes toys.",
@@ -37341,13 +37341,13 @@
 },
 "bf90ace460be6649": {
 "text": "hire",
-"voice": "en-US-AriaNeural",
-"topic": 80
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b581a0f5b567dbfb": {
 "text": "hire.",
-"voice": "en-US-AriaNeural",
-"topic": 80
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0b1597481573e027": {
 "text": "We need to hire two new workers.",
@@ -40826,13 +40826,13 @@
 },
 "ed9f6f25068608ef": {
 "text": "engine",
-"voice": "en-US-AriaNeural",
-"topic": 86
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "bdea173335283a35": {
 "text": "engine.",
-"voice": "en-US-AriaNeural",
-"topic": 86
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a9f760c985adade1": {
 "text": "The car engine is very quiet.",
@@ -40846,13 +40846,13 @@
 },
 "78b49fb2cc2d2ed6": {
 "text": "switch",
-"voice": "en-US-AriaNeural",
-"topic": 86
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "1566193cbf51d22e": {
 "text": "switch.",
-"voice": "en-US-AriaNeural",
-"topic": 86
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0476d3218f1771e8": {
 "text": "Where is the light switch?",
@@ -40926,13 +40926,13 @@
 },
 "2937013f21818106": {
 "text": "update",
-"voice": "en-US-AriaNeural",
-"topic": 86
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a07cbf150750898e": {
 "text": "update.",
-"voice": "en-US-AriaNeural",
-"topic": 86
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "6091e941462f5eef": {
 "text": "Please update your phone.",
@@ -41561,13 +41561,13 @@
 },
 "a746222f09d85605": {
 "text": "snow",
-"voice": "en-US-GuyNeural",
-"topic": 87
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a596ad5b6a8490a0": {
 "text": "snow.",
-"voice": "en-US-GuyNeural",
-"topic": 87
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "b4a18355d89fe77b": {
 "text": "The children played in the snow.",
@@ -42177,12 +42177,12 @@
 "9209526aaa61b070": {
 "text": "fruit",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "8cbf80bdd4ce1be6": {
 "text": "fruit.",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "f9157c832639c313": {
 "text": "I eat fruit every morning.",
@@ -42197,12 +42197,12 @@
 "34707c3f40dfa20c": {
 "text": "egg",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "d8e7ed9ab95142b3": {
 "text": "egg.",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "48afc8a29981f9e9": {
 "text": "I had two eggs for breakfast.",
@@ -42217,12 +42217,12 @@
 "59d6d61431fce7d9": {
 "text": "meat",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "717a320395471ffb": {
 "text": "meat.",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "6656f5a4d00b4e5e": {
 "text": "She doesn't eat meat.",
@@ -42237,12 +42237,12 @@
 "8825e76530f87ff5": {
 "text": "milk",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "0564a2916dd0172b": {
 "text": "milk.",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "6089fd681982ce2e": {
 "text": "Do you want milk in your tea?",
@@ -42257,12 +42257,12 @@
 "37290d74ac4d186e": {
 "text": "coffee",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "9c13da71d817b7fa": {
 "text": "coffee.",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "54a7b64d18015816": {
 "text": "Vietnam grows a lot of coffee.",
@@ -42272,12 +42272,12 @@
 "a9f74d1ec36ebdeb": {
 "text": "tea",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "df68ca865edc811c": {
 "text": "tea.",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "139ff1f824b2cf0a": {
 "text": "Would you like a cup of tea?",
@@ -42372,17 +42372,17 @@
 "f3bb79e48a7a8af1": {
 "text": "lunch",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "1e1dd1f99b004b36": {
 "text": "lunch.",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "ca6e46e67b7e7ef6": {
 "text": "Let's have lunch together.",
 "voice": "en-US-JennyNeural",
-"topic": 88
+"topic": 1
 },
 "76ec5a62d09b4222": {
 "text": "What did you eat for lunch?",
@@ -43676,13 +43676,13 @@
 },
 "49be417ad74080a0": {
 "text": "desk",
-"voice": "en-US-GuyNeural",
-"topic": 90
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "67ff7a64384a486d": {
 "text": "desk.",
-"voice": "en-US-GuyNeural",
-"topic": 90
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0f00e947841dd44d": {
 "text": "My books are on the desk.",
@@ -45076,8 +45076,8 @@
 },
 "7fa743afcb7e175f": {
 "text": "Excuse me, where is the station?",
-"voice": "en-US-AriaNeural",
-"topic": 92
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "56f065a2751aeff6": {
 "text": "That's not a good excuse.",
@@ -47346,13 +47346,13 @@
 },
 "6e16db102267e6e7": {
 "text": "delay",
-"voice": "en-US-GuyNeural",
-"topic": 96
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "edd313f4cb005a75": {
 "text": "delay.",
-"voice": "en-US-GuyNeural",
-"topic": 96
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "d236f1a3bbe3f34f": {
 "text": "The flight had a two-hour delay.",
@@ -48651,13 +48651,13 @@
 },
 "856e8bd358ece398": {
 "text": "safety",
-"voice": "en-US-AriaNeural",
-"topic": 98
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "37251632c563673e": {
 "text": "safety.",
-"voice": "en-US-AriaNeural",
-"topic": 98
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "9cbe1e0849c47b28": {
 "text": "Wear a helmet for your safety.",
@@ -48666,13 +48666,13 @@
 },
 "123fd666aa39d376": {
 "text": "danger",
-"voice": "en-US-AriaNeural",
-"topic": 98
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "f8bf0e2c7a53aebe": {
 "text": "danger.",
-"voice": "en-US-AriaNeural",
-"topic": 98
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "be2350d907771b5a": {
 "text": "The sign warns of danger.",
@@ -48846,13 +48846,13 @@
 },
 "191c415261817259": {
 "text": "careful",
-"voice": "en-US-AriaNeural",
-"topic": 98
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "ccf8e365a879cbe4": {
 "text": "careful.",
-"voice": "en-US-AriaNeural",
-"topic": 98
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "72fc7c75e08704c2": {
 "text": "Be careful on the stairs.",
@@ -50646,13 +50646,13 @@
 },
 "c685a2c9bab235cc": {
 "text": "yellow",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "0a87781ec14a6b8a": {
 "text": "yellow.",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "ba6e9a21ecd896ed": {
 "text": "She wore a yellow dress.",
@@ -50666,13 +50666,13 @@
 },
 "5eb67f9f8409b9c3": {
 "text": "brown",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "d7a34938aa78a860": {
 "text": "brown.",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "bd4ef233bab40451": {
 "text": "The leaves turn brown in autumn.",
@@ -50681,13 +50681,13 @@
 },
 "0e92d69f9b951b18": {
 "text": "gray",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "a9807f1a966ca3e0": {
 "text": "gray.",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "92815f3638b94660": {
 "text": "The sky is gray today.",
@@ -50921,13 +50921,13 @@
 },
 "a919007637abd504": {
 "text": "attach",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "80cee264cae0bb25": {
 "text": "attach.",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "22a9e148839045f4": {
 "text": "I attached the photo to the email.",
@@ -50981,13 +50981,13 @@
 },
 "a1a14ff4aab4f1d3": {
 "text": "repair",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "8b4e6b382b3344a1": {
 "text": "repair.",
-"voice": "en-US-AriaNeural",
-"topic": 101
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "5f1fb90b10cd18aa": {
 "text": "He repaired my bike for free.",
@@ -51536,13 +51536,13 @@
 },
 "74e21680eac7385c": {
 "text": "approve",
-"voice": "en-US-GuyNeural",
-"topic": 102
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "af34aa01e751a5d5": {
 "text": "approve.",
-"voice": "en-US-GuyNeural",
-"topic": 102
+"voice": "en-US-JennyNeural",
+"topic": 1
 },
 "247b882fda8a5eaa": {
 "text": "The boss approved my plan.",
@@ -52247,17 +52247,17 @@
 "8f434346648f6b96": {
 "text": "hi",
 "voice": "en-US-JennyNeural",
-"topic": 103
+"topic": 1
 },
 "0466d81a12520734": {
 "text": "hi.",
 "voice": "en-US-JennyNeural",
-"topic": 103
+"topic": 1
 },
 "81cdc51edd6df2fe": {
 "text": "Hi! How are you?",
 "voice": "en-US-JennyNeural",
-"topic": 103
+"topic": 1
 },
 "471ab4cc2111d992": {
 "text": "Say hi to your mum for me.",
@@ -57983,5 +57983,2905 @@
 "text": "This is fun isn't it",
 "voice": "en-US-JennyNeural",
 "topic": 103
+},
+"5f20588f224edd7c": {
+"text": "A big accident must be reported right away.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6262f74090bd856e": {
+"text": "A gray jacket doesn't get dirty easily.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a9404a6a0298aabd": {
+"text": "A new year has begun.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d18c34ed8643b8f8": {
+"text": "A white shirt looks very clean.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f1176be465937dd6": {
+"text": "After work I want to take a walk in the park.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a912a9289132e52b": {
+"text": "Are there any good movies out lately?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"174952dc8ff53a80": {
+"text": "Are you free this weekend?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"905f938297c5ccb4": {
+"text": "Are you free to chat today?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"99b239fb5f9ba67e": {
+"text": "Are you going out tomorrow?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8d65ae4748ef4a37": {
+"text": "Are you hungry?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f4f8042795d6416d": {
+"text": "Are you on the day shift or the night shift tomorrow?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c4a26982b6558002": {
+"text": "Be careful with the machine.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"63aa6f9318a31a1d": {
+"text": "Black shoes go with everything.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b80ae555527c0328": {
+"text": "Brown shoes hide the dirt.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1bddafac4081ebb3": {
+"text": "Call for help if there is a fire.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9c02abe7cbcbe7bf": {
+"text": "Can I swap shifts with you?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5e24e7c17e359889": {
+"text": "Can I take the bus there?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5349603b903ec13c": {
+"text": "Can we postpone the meeting?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"13c8913a87417239": {
+"text": "Can you be happy without money?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d8b196bf68987262": {
+"text": "Can you eat spicy food?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4089cfc6de9c1439": {
+"text": "Can you give an example?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e6baee8d8593b668": {
+"text": "Can you say it one more time?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a7f3f5c6e838c6a0": {
+"text": "Can you work night shifts?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a080cbced4490800": {
+"text": "Can your friends tell when you use a filter?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"bba5921cd3f78ce2": {
+"text": "Check the forecast before you go out.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5363f35d1ce43d14": {
+"text": "Check the oil and stop if you need to.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ec6fced149500ee6": {
+"text": "Check the oil every morning.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"df6d06e3f7e9d4df": {
+"text": "Check the schedule on the board.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ae85e58c41d4bce6": {
+"text": "Danger! Do not enter.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a26363f0e8e90683": {
+"text": "Did you check your payslip?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5d08d633080575d9": {
+"text": "Did you send the weekly report?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f9e9bce729309a21": {
+"text": "Do not press that button.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8487f767280ec788": {
+"text": "Do we have class this afternoon?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c7a91c2e3bdffe62": {
+"text": "Do you agree with the plan?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8fc603b390b510c8": {
+"text": "Do you check the price first?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"be36f157a5ae297a": {
+"text": "Do you exercise often?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"97aec2f780cd597a": {
+"text": "Do you have a bigger size?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"68ce6551dec6ba4d": {
+"text": "Do you have any brothers or sisters?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a6dcb7eb1d700ea3": {
+"text": "Do you have any travel plans?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4430e907ba586126": {
+"text": "Do you like Vietnamese food or Western food?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9f215b3c6cd72e4d": {
+"text": "Do you like going shopping?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cbd0633b46324600": {
+"text": "Do you like listening or speaking?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d3c66068ed55a146": {
+"text": "Do you like photos to look natural or a little prettier?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6fe4191c12a6be94": {
+"text": "Do you like rainy days?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2307f51c912ce583": {
+"text": "Do you like running or walking?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"be71c9e0a962a639": {
+"text": "Do you like staying home or going out?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4a99f49decfc4977": {
+"text": "Do you like talking to other people?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a4b62ea78025f02d": {
+"text": "Do you like watching movies?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dee42e03a7a1bb55": {
+"text": "Do you live with your family?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e3962fe0907677dd": {
+"text": "Do you often buy clothes?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"101a6cbafb8562c9": {
+"text": "Do you often call home?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b76d35cc13b07b9f": {
+"text": "Do you often play sports?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"772b9daeefdf500f": {
+"text": "Do you prefer shopping online or in a store?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1bb235ee9f9f1378": {
+"text": "Do you save money?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5a085390dbeb4c8f": {
+"text": "Do you sleep well?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"97a8191bc5d40136": {
+"text": "Do you think filters are necessary?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"aa138a48c9052ca4": {
+"text": "Do you think money is important?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f834617ad015ce27": {
+"text": "Do you use a filter when you take photos?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"568d413cf99f8636": {
+"text": "Do you use beauty filters?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"da93cf1a28787fc8": {
+"text": "Do you want rice or noodles?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d32295d7e7ae699f": {
+"text": "Do you want to change jobs in the future?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d12fd488bd9deffe": {
+"text": "Do you want to go by plane or by train?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b8375f5acdf1c216": {
+"text": "Do you watch at home or at the cinema?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f344fca1a4127432": {
+"text": "Does anyone have a question?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"412c539d3b852375": {
+"text": "Does the company pay my insurance?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3057bfba393dee5e": {
+"text": "Does your place have four seasons?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8d837d3608d0c5f1": {
+"text": "Don't forget to clock in.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"372ad9470af889ed": {
+"text": "Don't forget your umbrella.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0228959fb906486a": {
+"text": "Every month I save a little first, then I spend.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0b6b81f7cecf7e44": {
+"text": "Excuse me, where is the bus station?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"973cebdbc6f22f53": {
+"text": "Exercising a lot is good for your body.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dfec973530f4bbcc": {
+"text": "For breakfast I drink milk.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b5c9f41274b490a8": {
+"text": "For example, I ran into this yesterday.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"18c665db41f6582f": {
+"text": "Gloves protect your hands.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d73a1cb80f56e0b0": {
+"text": "Go left, then turn right.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cc3aad8d2b1332e7": {
+"text": "Good evening. Was today busy?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fa1387292adfa693": {
+"text": "Good morning! Did you eat breakfast?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5a6ab8200f9c0a66": {
+"text": "Good morning! You must be the new person.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"574de85cb8ecd86f": {
+"text": "Good. It may be a short circuit. Don't fix it yourself.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"19fff05d60b07c1d": {
+"text": "Goodbye, see you tomorrow.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6d4f5a978fe19fb8": {
+"text": "Green means you can go.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"03e87436d7afd299": {
+"text": "He has a small injury on his hand.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"185f8db32271fe25": {
+"text": "Hello",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"23454991f326c6f2": {
+"text": "Hello, I'm SayHi.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"93421a8ab5b242ba": {
+"text": "Here is a summary of the week.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3d77debbb1625269": {
+"text": "Here we only have a rainy season and a dry season.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a4b9e0197f97bfb9": {
+"text": "Hi! Where do you want to go soon?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"99f7ec08ef30639c": {
+"text": "Hi, I'm here to practice English.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3ddab5dae73d5308": {
+"text": "Hi, I'm new here.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3af0410e1949e443": {
+"text": "Hi, let's talk about your topic.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"863d4efa7b46673e": {
+"text": "How do you get to school or work every day?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"543ca5d529e29926": {
+"text": "How do you keep your body healthy?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c8e87a660dd933a9": {
+"text": "How do you study English?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6119d886b6462c72": {
+"text": "How do you use your money every month?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"33fc069a7581f9b7": {
+"text": "How important is money to us?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9b85a061429eb7d7": {
+"text": "How long do you study every day?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"939f1ff1dd426f36": {
+"text": "How long have you been studying English?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9d7189598e233258": {
+"text": "How many days will you go for?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"754761aa0808ce02": {
+"text": "How many do you need?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5d73392bfc799f64": {
+"text": "How many do you want?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b92650aecac9e243": {
+"text": "How much is this shirt?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"763a7b6ad3ba3e04": {
+"text": "I agree with your idea.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b121a5e245cf238e": {
+"text": "I always arrive on time.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d689248eb9b8e3f8": {
+"text": "I am applying for this position.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f5615fe813bb3943": {
+"text": "I am available from Monday.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b9ddf3a0a2753673": {
+"text": "I attached the file.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"37aedc1607d064b0": {
+"text": "I bought a book recently.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f3fe7fa7ff2e916c": {
+"text": "I call home once a week.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c54dd60e94929013": {
+"text": "I call my family in the evening.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"339fb0ca5b6d4fba": {
+"text": "I called the technician and informed the supervisor.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c60999308c40cf3d": {
+"text": "I can eat a little spicy food.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c2b55785dace1a25": {
+"text": "I disagree, because it costs too much.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a39484c548574df4": {
+"text": "I don't buy things that are too expensive.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"37a14da9dfb2a7de": {
+"text": "I don't eat much meat.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"35919fc1c98900bb": {
+"text": "I don't have a plan yet. I want to hear from everyone first.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b81c4e5d592352da": {
+"text": "I don't like rain because it's hard to go out.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"db83d6d5260485d8": {
+"text": "I don't think they're very necessary.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a4b8311e66daffef": {
+"text": "I don't want to change right now.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"46af6a51e9dff521": {
+"text": "I drink coffee in the morning.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5131fce6df10d45a": {
+"text": "I eat rice for lunch.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3a049b7bf7963e27": {
+"text": "I eat some fruit after dinner.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5ea21d4f4eebdbe0": {
+"text": "I forgot my umbrella.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"13fa6c76ae6f12cc": {
+"text": "I go home by airplane.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1fbfa981b4912e27": {
+"text": "I go to the bus station.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"78b7878ef0641f0a": {
+"text": "I have a day off tomorrow.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f69458291130505d": {
+"text": "I have a meeting in the morning.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"604e50167e9c96d0": {
+"text": "I have a new idea.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1c5ad11eda80d11c": {
+"text": "I have a request.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cfeebaa9d99b1b6d": {
+"text": "I have a short report on this week.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"692f94018d1cb17d": {
+"text": "I have an egg for breakfast.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f957312faf940f1d": {
+"text": "I have an interview at two this afternoon.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"759d4e6488b1dc8f": {
+"text": "I have good computer skills.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"80582a84ee8aae07": {
+"text": "I have them. Where is the exit?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dba82179e9b431fc": {
+"text": "I have two years of factory experience.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5e9b740368afe8fb": {
+"text": "I haven't watched a movie lately.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1cd78a280a56e592": {
+"text": "I informed my supervisor.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3a5b4fc6b5f660dc": {
+"text": "I like a quiet job.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"092784f1cedfb903": {
+"text": "I like blue.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"13bec2d592f31d9d": {
+"text": "I like comedies, and I watch them at home.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c6bfbac53fc03d45": {
+"text": "I like drinking tea.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2aeb16d467c14ee6": {
+"text": "I like going to stores to look around.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"81d719ae571f68d9": {
+"text": "I like rice and vegetables the most.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"90c78fd461753b1f": {
+"text": "I like speaking, but I don't like writing very much.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b7390e851d7f3f71": {
+"text": "I miss my family on weekends.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9f2fdaa337748765": {
+"text": "I often go out to meet my friends.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"59a6f27faf017fd2": {
+"text": "I often ride a bike.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5ee5d15df3d00165": {
+"text": "I pay by phone.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"57df4086a5233681": {
+"text": "I prefer photos that look natural.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"89d447744648f8a9": {
+"text": "I run twice a week.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8f2b60baf2449c45": {
+"text": "I see. What else do you want to say?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"7b0f286797bfc738": {
+"text": "I sleep okay.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"92bad13e769efe3d": {
+"text": "I take the subway to work. It's pretty fast.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"eca7eb7e63905d8c": {
+"text": "I think pronunciation is the hardest.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a6fe91ceb198eb08": {
+"text": "I use one sometimes, and sometimes I don't.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4a804f27236a020a": {
+"text": "I want to apply for the job.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"07c68299075050df": {
+"text": "I want to ask for leave.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ba84768b0fc50999": {
+"text": "I want to buy a shirt.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"04507909da3a63b8": {
+"text": "I want to go to the beach by plane, for about three days.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a076400714f5ff07": {
+"text": "I want to go with my friends.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f5f2bffbf8a8d1b1": {
+"text": "I want to talk about this because I'm interested in it.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b95eb9dc11be2827": {
+"text": "I want two, please.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3e3b5a53ae307317": {
+"text": "I will give a short report.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6768dae0960468ea": {
+"text": "I will send you an email.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0e64679fc5054008": {
+"text": "I will update the report tonight.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fc92ce3edc8af5cc": {
+"text": "I work six days a week.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a0661844444a410d": {
+"text": "I work the night shift this week.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c2b5408f8ff80a6a": {
+"text": "I worked in a factory for two years.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8fe7d5dda354835c": {
+"text": "I worked overtime on Saturday.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"55a9385b0f80028a": {
+"text": "I would like a day off on Friday.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"23f394b3cb56b899": {
+"text": "I would like one cup of tea.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"46d3c9577635bcd5": {
+"text": "I'd also like to hear your opinion.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0a97146e2f3176bc": {
+"text": "I'd like to go to the cinema.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"455ca30dda1275b0": {
+"text": "I'd like to try these shoes.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ef91df2c0dbaa196": {
+"text": "I'm free this weekend.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ab1bd075465ab4e1": {
+"text": "I'm full, thank you.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5d1f7edf2dc3eefc": {
+"text": "I'm hungry. Let's eat.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4c9b6fe519a284b9": {
+"text": "I'm not good at saving money.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4bcf0c737131c732": {
+"text": "I'm wearing a blue shirt.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8669322d70c1bae7": {
+"text": "I've studied for a few months, thirty minutes every day.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"7d5684090438beaf": {
+"text": "Income tax has been taken out.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5d10c68cf942b861": {
+"text": "Is it hot or cold today?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"52f27e7b5b074b3b": {
+"text": "Is the bus convenient?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c7efd1341620148b": {
+"text": "Is there a lot of traffic on the road?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e22255b008189ad9": {
+"text": "Is there a subway there?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f363008ecb196843": {
+"text": "Is there any rice left?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b5b4e82650978ce3": {
+"text": "Is your family in Vietnam?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e4cdc54c3560d4ff": {
+"text": "Is your job busy?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ec39725465f2fe05": {
+"text": "It is eight ten now.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b1984d511c559f37": {
+"text": "It is very hot in July, the seventh month.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"72aa4cde00b78c5e": {
+"text": "It rained yesterday evening.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6ad91df3320896ca": {
+"text": "It rarely snows here.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"94c46592eb2b0b3c": {
+"text": "It's a little cold in the morning.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cdef4450d8099c92": {
+"text": "It's a little hot today.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d7afd25e38e329c6": {
+"text": "It's a ten-minute walk.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"71f9637764cfa82e": {
+"text": "It's cloudy, and it may rain.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e864ea54a0d63638": {
+"text": "It's cloudy, but it isn't cold.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"daeba5854e3d5c37": {
+"text": "It's eighty dollars. That's expensive.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5de28e4e8b6bbb21": {
+"text": "It's nine in the morning.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"343bff4e7391d99e": {
+"text": "It's on the left. Be careful near the machine.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c638679defc38bb7": {
+"text": "It's raining outside. Take an umbrella.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c4a11052e566833f": {
+"text": "It's raining today, so I brought an umbrella.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"021d4be57f4a3059": {
+"text": "It's sunny, so let's dry the clothes.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"59ac9fd265581cdd": {
+"text": "It's too expensive. Can you lower the price?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8a03b9a077d7cf8b": {
+"text": "It's very hot in the workshop.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"766fd18631f4d4c0": {
+"text": "It's windy today. Close the window.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0bccc54e54e9f592": {
+"text": "Let me introduce myself.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cf3f45a91ec2056e": {
+"text": "Let's look at the agenda.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c4b42612a65a53e8": {
+"text": "Let's look at the map.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"512f073798860f9b": {
+"text": "Let's meet at three in the afternoon.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0dacb66c93223a77": {
+"text": "Let's practice together.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d55825a02b60efdf": {
+"text": "Let's start the meeting. First, the agenda.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9ab962c5ba1fb2ad": {
+"text": "Let's talk about this topic.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d1b43c6304e35399": {
+"text": "Money is important, but friends are more important.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"49e9ec96e52ae14f": {
+"text": "My attendance is perfect this month.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"82efef4177a5e1b6": {
+"text": "My brother is taller than me.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9fb3c60dd3552e6c": {
+"text": "My bus is number nine.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f5af1a378b99769d": {
+"text": "My grandfather drinks tea every day.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"46994329196284ca": {
+"text": "My grandmother cooks very well.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2b40f238c9821660": {
+"text": "My husband works the night shift.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"87fbae2af2c678ad": {
+"text": "My job is a little busy, but I like it.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"042a266f65b8ac52": {
+"text": "My monthly salary is in the contract.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"86edf4c434dec471": {
+"text": "My mother cooked noodles today.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"43324f18c1abce68": {
+"text": "My parents are at home.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f419f9b260dd0bbb": {
+"text": "My room number is three zero five.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b79176be7b4c7434": {
+"text": "My sister works in a shop.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d49a81a354858a60": {
+"text": "My wife has the day off today.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"efb42cd959f411b6": {
+"text": "Nice to meet you. I'm Lan.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"58438208f0916a2f": {
+"text": "No problem. Come earlier next time.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"363c741ab4d26845": {
+"text": "Not really, thank you.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"75228e5e9a2a4ac4": {
+"text": "Not yet. I'm attaching the data now.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6efc5de4bb64dac0": {
+"text": "Okay, I'll be there soon.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"837cd58535bcb134": {
+"text": "Okay, I'll buy the shoes.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a323aeafc9c6fd51": {
+"text": "Okay, here you are.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"46c922b6f095ad08": {
+"text": "Okay. If someone is hurt, I'll call for help.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e99a3cd0d92245ae": {
+"text": "Okay. The engine is a little loud.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"64e57582d420e638": {
+"text": "On weekends I like to stay home and read.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"25bfa8220229acc4": {
+"text": "One ticket costs fifty dollars.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"31fc2481c61203c7": {
+"text": "Only restart it after the repair.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ca73ab1495daf50b": {
+"text": "Our daughter loves to sing.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e99ea7414000e6b1": {
+"text": "Our son is still at school.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0e15c5995be9c8ab": {
+"text": "Payday is the tenth of every month.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ad64edc11ac8a020": {
+"text": "People ride this under the ground to go to work. It is fast and easy.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"09ac130297d5daee": {
+"text": "Please check the machine.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c01edb5c568f5ba2": {
+"text": "Please confirm by tomorrow.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9ee7191566b12e5b": {
+"text": "Please confirm when you send it.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"caeb53a7bf3daa0d": {
+"text": "Please don't be late.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4c82815cbe8c8503": {
+"text": "Please don't leave the site.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fc51e23c834bddac": {
+"text": "Please read the contract carefully.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dfd0b88a54db1e93": {
+"text": "Please read the warning sign.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3c285b5d10790424": {
+"text": "Please reduce the speed.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c77af91d683a041a": {
+"text": "Please reply as soon as you can.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9b85229a8007f1b6": {
+"text": "Please send it before five.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b2d19a43bb59b1c4": {
+"text": "Please tell me about your experience.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"07b98c33e810ecbe": {
+"text": "Please wait five more minutes.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"362fd92aa3bbfa0c": {
+"text": "Please wear your badge.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8f0062ea07d4d8a9": {
+"text": "Please write a clear subject.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2f96f6322f20487d": {
+"text": "Press the green button to start.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ae2f22e57ecd541a": {
+"text": "Press the red button to stop.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c1c118883de76ab5": {
+"text": "Put on your helmet.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"22f2f7924fa5f4ff": {
+"text": "Red is nice too.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0f082b6cd998f0bb": {
+"text": "Remember to clock out after work.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"36ab1de74314642a": {
+"text": "Rice, and a cup of tea.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dfc3a1ad112966df": {
+"text": "Safety comes first.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9ba3d298df71d141": {
+"text": "Saturday and Sunday. Many people do not work.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"87384bc9f1a8aa1c": {
+"text": "She bought a purple bag.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e3416ec8e57c0208": {
+"text": "She will present the results.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9d8415062d3a29d7": {
+"text": "Start the line, but keep the speed low.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0dac5b55ef0b64c0": {
+"text": "Sure, let's go slowly.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b1d6fc6c4022d1d6": {
+"text": "Sure. There is a small delay, so I'll update you.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e01d38002301eb1f": {
+"text": "Take a ten-minute break.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c4cfebaa8379fa57": {
+"text": "Tell me about public transport where you live.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c29500524e07ff4c": {
+"text": "Tell your supervisor before you swap shifts.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4abfc4cd385b1685": {
+"text": "Thank you for helping me.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"277f0e2403d1337b": {
+"text": "Thank you. Can we have lunch together?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"585f7f9998bb7469": {
+"text": "Thank you. I'll clock out on time.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ec0b40705b67de68": {
+"text": "Thanks, I have it in my bag.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c24e8729ad158e9d": {
+"text": "That sounds nice. I want to go too.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e7a48fe740796846": {
+"text": "That's a good way to say it. I'll write it down.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"397e19be5fb039b9": {
+"text": "That's income tax. The overtime pay is below.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fa06b0e33ba0d965": {
+"text": "That's ten dollars in total.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"db30ef96def0cc9d": {
+"text": "The baby wants some milk.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f950c222616308f4": {
+"text": "The bank is on the right.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"22044a8ca6881da9": {
+"text": "The break starts at ten.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"396382bc6dd35859": {
+"text": "The breeze feels pleasant.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fa3d9ec4f5a39f1f": {
+"text": "The bus is very convenient, but sometimes it's slow.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"064066dec2650ff5": {
+"text": "The child is waiting for me at home.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cd5a4630a3cad08c": {
+"text": "The coffee was a little bitter today, but I finished it.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2a9bb3a206a265fe": {
+"text": "The control box may have a short circuit.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e43a49ca31d15bc7": {
+"text": "The data is in the table.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fb01f6971258a38d": {
+"text": "The day shift. I'd like Friday afternoon off.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"078d631bb691438c": {
+"text": "The deadline is Friday.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"91788b175896364b": {
+"text": "The engine makes a loud noise.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b22ae9de329f56af": {
+"text": "The engine makes a strange noise.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9ee683be29ca0c32": {
+"text": "The exit is on the left.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d6157682a77a0656": {
+"text": "The file is too big to send.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"01fd10856b272a50": {
+"text": "The first English sentence I want to say is “thank you”.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f813d5d34b66e65b": {
+"text": "The first aid box is by the door.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"54718bd2f8acf341": {
+"text": "The fruit here is cheap.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2810236cb3b6f5b9": {
+"text": "The manager approved my leave.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6158e68e05cd31e6": {
+"text": "The manager will see you now.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2786e4b4f60f2ef4": {
+"text": "The meeting starts at four o'clock.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"bacd3104ed27bb21": {
+"text": "The meeting starts at nine.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"69866b7b833a3be0": {
+"text": "The night shift has an allowance.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dc30b5c6122d3dc9": {
+"text": "The office opens at eight.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1a6210efe27432db": {
+"text": "The pay is good here.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"7bda8949ff063ad3": {
+"text": "The pink cup is mine.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"bec080aebefba8dc": {
+"text": "The production line is running slowly.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e1139f2eec5ae882": {
+"text": "The red button means stop.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"73d69b9226cd923c": {
+"text": "The shop closes at nine in the evening.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"adc19eaf36195a93": {
+"text": "The small size fits me.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"78203c2e39450736": {
+"text": "The station is not far from here.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0fb2acf04f902e46": {
+"text": "The taxi is waiting at the door.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a3b9eedb06ef68ca": {
+"text": "The technician will repair it.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"661d953353fd661f": {
+"text": "The temperature is 28 degrees.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e6724b52f4e2046e": {
+"text": "The train leaves at eight.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b6b1239160148d87": {
+"text": "The weather is pretty good today.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"20139c116c88bda0": {
+"text": "The workers wear orange vests.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"09a2cbbacab5ce37": {
+"text": "The yellow flowers are beautiful.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"912b04e581e14da6": {
+"text": "There are four people in my family.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4a374f2b5735ba0e": {
+"text": "There are three of us in the group.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"767d4d4369050217": {
+"text": "There is a breakdown on line three.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a6b3ff7e80bd4115": {
+"text": "There is a deduction for being late.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2448238f778b88bf": {
+"text": "There is a delay with the order.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e73b6a90a321bc4f": {
+"text": "There is a water leak in the pipe.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6e624bf90b934b74": {
+"text": "There is an oil leak under the machine.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8210eccf262bad93": {
+"text": "There was a strange noise and an oil leak, so I pressed stop.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0db1dd1fbccd850d": {
+"text": "These clothes are a little small.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"687b241a8904c3a0": {
+"text": "These noodles are very hot.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"76878c4c1a2a7493": {
+"text": "This bag holds a lot of things.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"389364ec4bb0ed83": {
+"text": "This dish is really delicious.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d79e3f0e26fb40bd": {
+"text": "This is a fruit. It is red or green and very sweet.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"7d5e5be9461cd360": {
+"text": "This is a hot drink. Many people drink it in the morning.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1d7111ea593c7759": {
+"text": "This is an emergency.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"61b999a1b29f25f2": {
+"text": "This is my new colleague.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a9c1e2c003ce4a33": {
+"text": "This is my resume.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9781a4e513ea04b4": {
+"text": "This is our plan for next week.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f475fd5ec3d33ae4": {
+"text": "This is urgent. Stop the machine first.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e079921199c3b8c4": {
+"text": "This machine is very old.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"eec88f2ecbc0018f": {
+"text": "This month has thirty days.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e374290a1154e4d0": {
+"text": "This notebook costs five dollars.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"04a96ddd7e65537f": {
+"text": "This one hundred dollars is for lunch.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4d32dbb2526c2a13": {
+"text": "This person teaches us English at school.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e1f2a492849e8727": {
+"text": "This shop sells shoes.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f373ebc30c185f17": {
+"text": "This small thing can make calls and take photos.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9734d6fe82502246": {
+"text": "This week is very busy.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4c8c502fbbbbb6a8": {
+"text": "Those shoes are cheap.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4404140b59eba6e0": {
+"text": "Today is Friday.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b55e716ae56571c3": {
+"text": "Today is my first day.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d8921ec601bb5407": {
+"text": "Turn left here.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c29626851553a1c0": {
+"text": "Turn off the power first, then fix it.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"11fe324048a6121c": {
+"text": "Turn off the switch first.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b3006ad756b903cd": {
+"text": "We can go and watch one together.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9147c9b5bbd9de9e": {
+"text": "We could have coffee together this weekend.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"551817ddd107c1ae": {
+"text": "We don't know the cause yet.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a284f61edc919244": {
+"text": "We have lunch in one hour.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"460efcf997a2f68e": {
+"text": "We need a new part.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d13bf18e461a3ac0": {
+"text": "We need to decide today.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1b9656584d8e7045": {
+"text": "We take the bus.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c4987ca3e1cf9c9d": {
+"text": "We talk about this when we say hot or cold, rain or sun.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0c145df30da2fac9": {
+"text": "We want to hire two new workers.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5aaa0f106451cdb4": {
+"text": "Wear gloves when you work.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f9cd4c1a0b07b44b": {
+"text": "Wear your helmet and gloves.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f08e44bf9a61a748": {
+"text": "Weekend overtime pay is higher.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cb7ca63f9f93ea63": {
+"text": "Welcome to our team.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e0990de35ee4db67": {
+"text": "Welcome! Are you busy today?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"09a776f2acbda6d5": {
+"text": "Welcome! Please come in.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d65f645d90a7e0ea": {
+"text": "What about this red one?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f7bcab5d7f4dedf3": {
+"text": "What are the working hours?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f454aecd3d4e30b2": {
+"text": "What color do you like?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b5831a4da19d806e": {
+"text": "What did you buy recently?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"27fb6550697ceca4": {
+"text": "What do you do now?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"06ffe32b3a3b1882": {
+"text": "What do you do when you are sick?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"15d0d087dfbaeb94": {
+"text": "What do you eat for breakfast?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ac043c17cce6f99e": {
+"text": "What do you find the hardest?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3f5c8126827cf637": {
+"text": "What do you think about when you spend money?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"456a93d529ea1cd1": {
+"text": "What do you usually do on weekends?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0245a75fcd4fbd6f": {
+"text": "What do your parents do?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2b2d3afe07d6a50e": {
+"text": "What is the monthly salary?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"7423e4adb7b7ad34": {
+"text": "What is the total this month?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f63fe055e057eafc": {
+"text": "What is the weather like there?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2d8624bfc16ccc8a": {
+"text": "What is your favorite food?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"da2471fa47ea64ec": {
+"text": "What kind of job do you like?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9fe4dcc1b2d36154": {
+"text": "What kind of movies do you like?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3f379d7d5f925e24": {
+"text": "What movies have you watched lately?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4c28b650bc97fe7b": {
+"text": "What time do you usually go to bed?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"93b5933e96d40edd": {
+"text": "What would you like to drink?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dd9831134c31a751": {
+"text": "What's the weather like where you are?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"397b0be0f3db9547": {
+"text": "When I'm sick, I go to the hospital.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e20a0445105a863d": {
+"text": "When does the bonus reach my bank card?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cb455c3634b02910": {
+"text": "When someone helps you, you say these two words.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6b5c8d15b4fe34f4": {
+"text": "When will you arrive?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"42f83031d565fa12": {
+"text": "When you are sick, you go to this place to see a doctor.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"693d2b9bb5d07953": {
+"text": "Where is the restroom?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"eacb9a03505b5542": {
+"text": "Which way do you think is best?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"da500945a643d158": {
+"text": "Who do you want to go with?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b33a7db2f1760e51": {
+"text": "Why did the machine stop? What happened?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2f867e6660c8de1b": {
+"text": "Why do you want to talk about this?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ff16455ca762b34a": {
+"text": "Would you like to recommend a dish?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"52f9061d60e64d50": {
+"text": "Write the reason and wait for approval.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"36e8eb68baa4fb0f": {
+"text": "Yes, I have one sister.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d39e4f8318b80186": {
+"text": "Yes, I'm available from Monday.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"615b6f063f9fa495": {
+"text": "Yes, and tomorrow too.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c7364b2f3c1fbd81": {
+"text": "Yes, but can we postpone the deadline?",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"79ddaa6faea0a30d": {
+"text": "Yes, but it's only a ten-minute walk.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a82af11d563f1488": {
+"text": "Yes, let's go eat.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fc25419fbfaf8f6a": {
+"text": "Yes, nice to meet you.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6e0c28770a65c36a": {
+"text": "Yes. I'll call the technician for a repair.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6bfeb739d7369b21": {
+"text": "Yes. The salary is right, but there is a deduction.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2d494bfbb17b483a": {
+"text": "You get a bonus for full attendance.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"bf2350781539ecb8": {
+"text": "You must bring this when you travel to another country.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"49e274406263ad8e": {
+"text": "You're welcome. It's no big deal.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"28c489f319e785c8": {
+"text": "Your desk is here. Don't forget to clock in.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3ec4a92e1897bab6": {
+"text": "Your desk is next to the window.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f43acb45c0fdbdd8": {
+"text": "Your pay goes to this bank card.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5f236969ccd787e8": {
+"text": "Your payslip shows the details.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"df71fb0bd94cb727": {
+"text": "agenda",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9257df81b3392c8b": {
+"text": "agenda.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0f48868342614a8b": {
+"text": "airplane",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"74988b50fda3104e": {
+"text": "airplane.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"32f09fa1e0d7bc30": {
+"text": "allowance",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2577226942737c9c": {
+"text": "allowance.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3a7bd3e2360a3d29": {
+"text": "apple",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5a3bcbcef5b4e4d0": {
+"text": "attendance",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b2982d6a23493c3d": {
+"text": "attendance.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8805cdea2b197df5": {
+"text": "badge",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"843cd355f710afef": {
+"text": "badge.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"795e59c11ac38804": {
+"text": "bank card",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"73463f7489db7c17": {
+"text": "bank card.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5f220b4a45832c07": {
+"text": "bonus",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"48fad2a4b1d6cf37": {
+"text": "bonus.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"aefd8e134c3a939c": {
+"text": "breakdown",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"eebb855638059d89": {
+"text": "breakdown.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c3e2d78f3ff33572": {
+"text": "button",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5924a8de1dbc18a3": {
+"text": "button.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1f41475531ceeda0": {
+"text": "clock in",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6d54193a8d404cfb": {
+"text": "clock in.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"7a01ec70407baf94": {
+"text": "clock out",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d3f241f3d4dc33b7": {
+"text": "clock out.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5e9562c786d9ca04": {
+"text": "cloudy",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4c7f96fd19b9bcbb": {
+"text": "cloudy.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"745258937ad03cc2": {
+"text": "day off",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e64dfd2b5a307631": {
+"text": "day off.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dfc8aeb39828e31c": {
+"text": "deadline",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2a5701003fa617c7": {
+"text": "deadline.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2aaf9a112578b075": {
+"text": "deduction",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8dec6e3bf83687cd": {
+"text": "deduction.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3c29fc3464377a28": {
+"text": "delicious",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"11f2c6cd91f0a492": {
+"text": "delicious.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"67656def000fb9af": {
+"text": "disagree",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d047af5ec6de32e1": {
+"text": "disagree.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c195d2d875623436": {
+"text": "eight",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cdf8091f56c738ed": {
+"text": "eight.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e3b4b8e99bda3a71": {
+"text": "excuse me",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9562d69e07607a42": {
+"text": "excuse me.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e596899f114b5162": {
+"text": "exit",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"54cbff0c7b4dc119": {
+"text": "exit.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a232163263c32f90": {
+"text": "first aid",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1770d17727e0ff7b": {
+"text": "first aid.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"bc5f9c01d1445b9f": {
+"text": "first day",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0c95444136b9ec12": {
+"text": "first day.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"222b0bd51fcef7e6": {
+"text": "five",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"eaeb5e04beced2bc": {
+"text": "five.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"59f0db478528b4c4": {
+"text": "forecast",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f1bbaf47cddabf4d": {
+"text": "forecast.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"04efaf080f5a3e74": {
+"text": "four",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"835b9963d7d01450": {
+"text": "four.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0e376c13c26b9a46": {
+"text": "gloves",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"60543a5922918df1": {
+"text": "gloves.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1b2393b1cd37a2e9": {
+"text": "good evening",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dcb8815102deec3d": {
+"text": "good evening.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cdf71dea7d7741a2": {
+"text": "good morning",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"777913a06d26e970": {
+"text": "good morning.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"82e35a63ceba37e9": {
+"text": "goodbye",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"51e690c51839632c": {
+"text": "goodbye.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"7ab7049973595a7f": {
+"text": "grandfather",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"46715a81c2a4980c": {
+"text": "grandfather.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c04d87aa70a7d165": {
+"text": "grandmother",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f36f32ddea92f14a": {
+"text": "grandmother.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2cf24dba5fb0a30e": {
+"text": "hello",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1589999b0ca6ef88": {
+"text": "hello.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"115584860cd5620e": {
+"text": "helmet",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"159ae62aa3653793": {
+"text": "helmet.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3f7d495c691725b0": {
+"text": "how many",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"37b0009072fd4694": {
+"text": "how many.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"6b6d33f066acb212": {
+"text": "how much",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e4867365dfdbc858": {
+"text": "how much.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"97fe8a3749069931": {
+"text": "hundred",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fa8a5d82c06385ab": {
+"text": "hundred.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ca4176138ea4086f": {
+"text": "hungry",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cf9340a804033943": {
+"text": "hungry.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0fd924362117d036": {
+"text": "meeting",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ccd273fa00b34d1e": {
+"text": "meeting.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c0e6315135f34167": {
+"text": "monthly salary",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fd700a7237d46fbd": {
+"text": "monthly salary.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0eaa523b08690250": {
+"text": "nice to meet you",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"18c3a14d2159f955": {
+"text": "nice to meet you.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d225ac8deddee5ce": {
+"text": "night shift",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cdf4dd409820f866": {
+"text": "night shift.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"edcd8e701a2df0cd": {
+"text": "nine",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"93447279c849405e": {
+"text": "nine.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"570bbec9e4b6bfc5": {
+"text": "no problem",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1a4d56d0d7bdb17e": {
+"text": "no problem.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"838f8d9acc45bd36": {
+"text": "noodles",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c90dadb7b69d7f69": {
+"text": "noodles.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1290904649e8a437": {
+"text": "oil leak",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"15478b1498f31748": {
+"text": "oil leak.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"16f9e9094529150d": {
+"text": "on time",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"19870fbf10a4fe01": {
+"text": "on time.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1b4c9133da73a711": {
+"text": "orange",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"dee8509d19347936": {
+"text": "orange.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d998262a26d6842c": {
+"text": "overtime",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5f40df341ed278af": {
+"text": "overtime pay",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"facd5a7e089e7976": {
+"text": "overtime pay.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4193f4897e8c5a54": {
+"text": "overtime.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"cbc471ca60092bbe": {
+"text": "passport",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"04b2b4ea2f66b8e3": {
+"text": "payday",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e81a147b087da7ff": {
+"text": "payday.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1f336ef65e2a7a09": {
+"text": "payslip",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e36dc5eb9a54a3fe": {
+"text": "payslip.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a67a41c8bc79d5da": {
+"text": "pink",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d8432ed642a3352b": {
+"text": "pink.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"54c0bcab0e733437": {
+"text": "pleasant",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fbe68d2fe7b174c6": {
+"text": "pleasant.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"b301304355429e53": {
+"text": "postpone",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"93b84b9243a87c1e": {
+"text": "postpone.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"24bd3869e316e26c": {
+"text": "production line",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e2c1dd0358080b0a": {
+"text": "production line.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8e0a1b0ada421728": {
+"text": "purple",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"921a9b4d5458cb20": {
+"text": "purple.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f0264c693c9d6c3f": {
+"text": "report to",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"d109c2eaba61bfb1": {
+"text": "report to.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3ace60b0a0c1b6c9": {
+"text": "restart",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2428f3e6cc976809": {
+"text": "restart.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a83a31320d921b88": {
+"text": "resume",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"511d1156b49db1de": {
+"text": "resume.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"209f76418ece7c93": {
+"text": "rice",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8ca1b32a420ac41c": {
+"text": "rice.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3ba8d02b16fd2a01": {
+"text": "seven",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"35f7ceb7f5a57797": {
+"text": "seven.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"01ea5ddd3be5477a": {
+"text": "shoes",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"862c1bba266d9b26": {
+"text": "shoes.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e374f6434368fdcd": {
+"text": "short circuit",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"484e00c388e7f039": {
+"text": "short circuit.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"44778d82365e4af6": {
+"text": "six",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1c2b2d381366aefb": {
+"text": "six.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"a8d8915e8a52726e": {
+"text": "strange noise",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4639e75ab1ec0692": {
+"text": "strange noise.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"9f3a4329d8325465": {
+"text": "subway",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"761b7ad8ad439b28": {
+"text": "summary",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f520edc29f1274dd": {
+"text": "summary.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c2333a7e3a607935": {
+"text": "sunny",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"86a4deaadbc61682": {
+"text": "sunny.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0834c2d60725ac59": {
+"text": "supervisor",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0eacfb0fde686b3c": {
+"text": "supervisor.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"da47c2f450a4f9d5": {
+"text": "swap",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"77386adc80a931d5": {
+"text": "swap.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"e4432baa90819aae": {
+"text": "ten",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"36840fe8a24e0018": {
+"text": "ten.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"844347e54f00c4b9": {
+"text": "thank you",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"7a1e87fcbd79fe3d": {
+"text": "thank you.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"8b5b9db0c13db242": {
+"text": "three",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"0bc1476135eb5e67": {
+"text": "three.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"3fc4ccfe745870e2": {
+"text": "two",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"931fa19a1ce83d82": {
+"text": "two.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"2974744982f08b20": {
+"text": "umbrella",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"1fb7455d67541e6b": {
+"text": "umbrella.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f9d37c23fcc0f03c": {
+"text": "urgent",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"67f2a906b7b3b8c3": {
+"text": "urgent.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4bd9354bb6522334": {
+"text": "warning",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"7ca07983ecdd1c2f": {
+"text": "warning.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"5e43388fef21101c": {
+"text": "water leak",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"db3903e896a4b1fa": {
+"text": "water leak.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"87480c5a4819536e": {
+"text": "windy",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f0c547020f2e5523": {
+"text": "windy.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"ebc6b8b0e2726c42": {
+"text": "working hours",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"c07461fa7b2ccf2b": {
+"text": "working hours.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"4933f131272eb7d2": {
+"text": "you're welcome",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f3930db1f0a2a177": {
+"text": "you're welcome.",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"f9194e73f9e9459e": {
+"text": "zero",
+"voice": "en-US-JennyNeural",
+"topic": 1
+},
+"fbc0d96513de3257": {
+"text": "zero.",
+"voice": "en-US-JennyNeural",
+"topic": 1
 }
 }

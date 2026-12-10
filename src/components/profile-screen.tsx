@@ -36,7 +36,7 @@ export function ProfileScreen() {
   const totalMinutes = studyMinutesTotal(progress);
   const avatar = AVATARS.find((item) => item.id === progress.avatar) ?? AVATARS[0];
   const known = Object.values(progress.words).filter((word) => word.known).length;
-  const chars = Object.keys(progress.chars).length;
+  const lessonsDone = Object.keys(progress.lessons).length;
   const speaks = Object.keys(progress.speakingBest).length;
 
   return (
@@ -106,7 +106,7 @@ export function ProfileScreen() {
       </label>
       <div className="mt-4 grid grid-cols-3 gap-2">
         <Stat label={text("Từ thuộc")} value={String(known)} />
-        <Stat label={text("Chữ đã viết")} value={String(chars)} />
+        <Stat label={text("Bài đã học")} value={String(lessonsDone)} />
         <Stat label={text("Lần nói")} value={String(speaks)} />
       </div>
       <div className="card mt-4 p-4">

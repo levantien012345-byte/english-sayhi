@@ -33,7 +33,7 @@ export function TopicCard({ topic }: { topic: Topic }) {
   return (
     <Link href={href} className="card flex items-start gap-3 p-3 active:scale-[0.99]">
       <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl text-2xl" style={{ background: `${topic.accent}22` }}>
-        {TOPIC_ICONS[topic.slug] ?? "汉"}
+        {TOPIC_ICONS[topic.slug] ?? "📘"}
       </span>
       <span className="min-w-0 flex-1">
         <span className="flex items-center gap-1 font-extrabold">
@@ -91,9 +91,6 @@ function TopicBody({ topic }: { topic: Topic }) {
           <Button asChild variant="outline"><Link href={`/noi/luyen/?bai=${topic.slug}`}>Luyện nói</Link></Button>
           <Button asChild variant="outline"><Link href={`/noi/hoi-thoai/?bai=${topic.slug}`}>Hội thoại</Link></Button>
         </div>
-        <Link href={`/viet/?bai=${topic.slug}`} className="mt-2 block text-center text-sm font-extrabold text-cinnabar">
-          Luyện viết chữ trong bài này
-        </Link>
         <ul className="mt-4 space-y-2">
           {topic.words.map((word) => (
             <li key={word.id} className="card flex items-center gap-3 p-3">
@@ -479,7 +476,7 @@ export function DailyLesson() {
       <div>
         <ScreenHeader title="Bài học hôm nay" back="/" />
         <div className="px-4">
-          <div className="card bg-cinnabar p-5 text-white">
+          <div className="card !bg-cinnabar p-5 text-white">
             <Mascot mood="cheer" className="h-20 w-20" />
             <p className="mt-2 text-sm font-bold text-white/80">Chủ đề</p>
             <h2 className="text-3xl font-extrabold">{lesson.topic.title}</h2>

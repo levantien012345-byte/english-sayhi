@@ -6,6 +6,7 @@ which rotates per topic (see plan.narrator_voice):
 A narrator text shared by several topics keeps the voice of the earliest topic.
 Usage: python3 scripts/course-en/record-audio.py [--force] [extra texts...]
   --force  re-record every clip even if the mp3 already exists (use after changing voices).
+  --texts-file F.json  add every string in the JSON list.
   extra texts are recorded with the narrator voice of topic 1."""
 import asyncio, hashlib, json, os, re, subprocess, sys, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -19,7 +20,12 @@ FILTER = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0,ar
 def cid(text): return hashlib.sha256(text.encode()).hexdigest()[:16]
 
 FORCE = "--force" in sys.argv[1:]
-extra_texts = [a for a in sys.argv[1:] if a != "--force"]
+args = [a for a in sys.argv[1:] if a != "--force"]
+extra_texts = []
+while args:
+    a = args.pop(0)
+    if a == "--texts-file": extra_texts += json.load(open(args.pop(0)))
+    else: extra_texts.append(a)
 
 texts = {}   # text -> (priority, topic_number, voice); lower priority wins
 def add(text, voice, topic, priority=1):

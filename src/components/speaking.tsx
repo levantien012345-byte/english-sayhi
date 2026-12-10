@@ -118,7 +118,7 @@ function AskTeacher() {
   const [text, setText] = useState("");
   const [answer, setAnswer] = useState("");
   return (
-    <form className="card mt-4 p-3" onSubmit={(event) => { event.preventDefault(); setAnswer(text.trim() ? `Mình chưa nối mô hình giáo viên. Bạn thử đọc chậm câu 你好 trong bài Chào hỏi. Câu bạn gửi: “${text.trim()}”.` : ""); }}>
+    <form className="card mt-4 p-3" onSubmit={(event) => { event.preventDefault(); setAnswer(text.trim() ? `Mình chưa nối mô hình giáo viên. Bạn thử đọc chậm câu “Hello” trong bài Chào hỏi. Câu bạn gửi: “${text.trim()}”.` : ""); }}>
       <label className="text-sm font-extrabold" htmlFor="hoi-ai">Hỏi giáo viên AI</label>
       <div className="mt-2 flex gap-2">
         <input id="hoi-ai" value={text} onChange={(event) => setText(event.target.value)} placeholder="Mình nói câu này được không?" className="h-12 min-w-0 flex-1 rounded-2xl border border-line px-3 text-base" />
