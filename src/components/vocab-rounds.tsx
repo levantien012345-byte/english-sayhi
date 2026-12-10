@@ -64,7 +64,8 @@ export function VocabRounds() {
   const { progress, grantXu, markWord, recordSpeak } = useLearning();
   const score = useLessonScore();
   const planKey = planned.map((item) => item.id).join("|");
-  const [planSeen, setPlanSeen] = useState(planKey);
+  // null = saved-run check not done yet (also covers data ready on the very first render, as in the bundled iOS app).
+  const [planSeen, setPlanSeen] = useState<string | null>(null);
   const [entryAsk, setEntryAsk] = useState<{ kind: "resume" | "completed"; saved: VocabRun | null } | null>(null);
   const [steps, setSteps] = useState<VocabStep[]>(planned);
   const [cursor, setCursor] = useState(0);
@@ -82,7 +83,7 @@ export function VocabRounds() {
   const [misses, setMisses] = useState<Record<string, number>>({});
   const audio = useRef<(() => void) | null>(null);
   const stepLock = useRef(-1);
-  if (planKey !== planSeen) {
+  if (lesson && planned.length > 0 && planKey !== planSeen) {
     setPlanSeen(planKey);
     const saved = lesson ? loadLessonRun<VocabRun>(lesson.id) : null;
     if (saved && saved.planKey === planKey && saved.steps.length > 0 && (saved.cursor > 0 || saved.sheet) && saved.cursor < saved.steps.length) {
@@ -285,7 +286,7 @@ export function VocabRounds() {
 
   const lessonId = lesson?.id ?? null;
   const saveRun = () => {
-    if (entryAsk) return;
+    if (entryAsk || planSeen === null) return;
     if (!lessonId || steps.length === 0) return;
     if (cursor >= steps.length) markLessonDone(lessonId);
     if (cursor >= steps.length) {
