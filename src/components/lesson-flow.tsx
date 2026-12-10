@@ -19,7 +19,8 @@ import { scheduleReview, toggleStar, useStars, type MemoryCard } from "@/lib/mem
 import { ScoreHud, ScoreSummary, useLessonScore } from "./lesson-score";
 import { EmptyState, useLearning } from "./providers";
 import { lookupGloss, lookupIntro, posGloss, segmentIntro, type IntroGloss } from "@/lib/intro-lexicon";
-import { clearLessonRun, loadLessonRun, saveLessonRun } from "@/lib/lesson-run";
+import { clearLessonRun, isLessonDone, loadLessonRun, markLessonDone, saveLessonRun } from "@/lib/lesson-run";
+import { EntryChoiceDialog } from "./entry-choice";
 import { ExitButton } from "./exit-button";
 import { clearIntroRun, flushIntroScroll, loadIntroRun, publishIntroRun, setIntroReturn, useIntroDrill, type IntroRead } from "@/lib/intro-session";
 import { addPractice, clearPractice, loadPractice, removePractice, type PracticeItem } from "@/lib/intro-practice";
@@ -229,6 +230,7 @@ export function LessonFlow() {
   const [rewarded, setRewarded] = useState(false);
   const [listening, setListening] = useState(false);
   const [bootFor, setBootFor] = useState<string | null>(null);
+  const [flowAsk, setFlowAsk] = useState<{ kind: "resume" | "completed"; saved: FlowRun | null } | null>(null);
   const pendingScroll = useRef<number | null>(null);
   const seenCard = useRef<string | null>(null);
 
@@ -237,21 +239,10 @@ export function LessonFlow() {
     const step = new URLSearchParams(window.location.search).get("buoc");
     const stored = step == null ? loadLessonRun<FlowRun>(id) : null;
     if (stored && stored.phase !== "summary" && (stored.cursor > 0 || stored.phase !== "learn" || stored.sheet)) {
-      setCursor(stored.cursor);
-      setQueue(stored.queue);
-      setSheet(stored.sheet);
-      setPicked(stored.picked);
-      setMatched(stored.matched);
-      setLeftPick(stored.leftPick);
-      setNote(stored.note);
-      setWeak(stored.weak);
-      setHint(stored.hint);
-      setReads(stored.reads ?? {});
-      setPhase(stored.phase ?? "learn");
-      setReviewCursor(stored.reviewCursor ?? 0);
-      setPracticeCursor(stored.practiceCursor ?? 0);
-      setRewarded(stored.rewarded ?? false);
-      pendingScroll.current = null;
+      // Saved progress: start fresh underneath and ask "Học tiếp" / "Học lại từ đầu".
+      setFlowAsk({ kind: "resume", saved: stored });
+    } else if (step == null && isLessonDone(id)) {
+      setFlowAsk({ kind: "completed", saved: null });
     } else if (step == null) {
       clearLessonRun(id);
       clearIntroRun();
@@ -371,8 +362,10 @@ export function LessonFlow() {
 
   const saveFlow = () => {
     if (!intro || !id || bootFor !== id) return;
+    if (flowAsk) return;
     if (phase === "summary") {
       clearLessonRun(id);
+      markLessonDone(id);
       return;
     }
     if (cursor === 0 && phase === "learn" && reviewCursor === 0 && !sheet) {
@@ -742,6 +735,53 @@ export function LessonFlow() {
           {sheet.ok ? null : (intro && /[\u3400-\u9fff]/.test(sheet.answer) ? <DictSentence text={sheet.answer} className="hanzi mt-1 text-2xl text-white" /> : <p className="mt-1 text-xl font-extrabold">{sheet.answer}</p>)}
           <button type="button" className="mt-3 h-12 w-full rounded-full bg-white font-extrabold text-ink" onClick={next}>{text("Tiếp tục")}</button>
         </div>
+      ) : null}
+      {flowAsk && lesson ? (
+        <EntryChoiceDialog
+          kind={flowAsk.kind}
+          hint={flowAsk.saved ? text("Bạn đang học tới câu {x}/{y}", { x: flowAsk.saved.cursor + 1, y: Math.max(flowAsk.saved.queue.length, steps.length, flowAsk.saved.cursor + 1) }) : undefined}
+          backHref={`/bai/hoc/?id=${lesson.id}`}
+          onContinue={() => {
+            const saved = flowAsk.saved;
+            if (saved) {
+              setCursor(saved.cursor);
+              setQueue(saved.queue);
+              setSheet(saved.sheet);
+              setPicked(saved.picked);
+              setMatched(saved.matched);
+              setLeftPick(saved.leftPick);
+              setNote(saved.note);
+              setWeak(saved.weak);
+              setHint(saved.hint);
+              setReads(saved.reads ?? {});
+              setPhase(saved.phase ?? "learn");
+              setReviewCursor(saved.reviewCursor ?? 0);
+              setPracticeCursor(saved.practiceCursor ?? 0);
+              setRewarded(saved.rewarded ?? false);
+            }
+            setFlowAsk(null);
+          }}
+          onRestart={() => {
+            if (id) clearLessonRun(id);
+            clearIntroRun();
+            clearPractice();
+            setPractice([]);
+            setCursor(0);
+            setQueue([]);
+            setSheet(null);
+            setPicked(null);
+            setMatched([]);
+            setLeftPick(null);
+            setNote("");
+            setWeak([]);
+            setHint("");
+            setReads({});
+            setPhase("learn");
+            setReviewCursor(0);
+            setPracticeCursor(0);
+            setFlowAsk(null);
+          }}
+        />
       ) : null}
       {paused ? (
         <div className="fixed inset-0 z-50 grid place-items-center bg-ink/75 px-6">

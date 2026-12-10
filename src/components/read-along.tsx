@@ -1,5 +1,7 @@
 "use client";
 import { ExitButton } from "./exit-button";
+import { isLessonDone, markLessonDone } from "@/lib/lesson-run";
+import { EntryChoiceDialog } from "./entry-choice";
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
@@ -249,18 +251,32 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
   const pointHint = usePointHint();
   useEffect(() => bindMicWarmup(lessonId), [lessonId]);
   const deckKey = lessonId === "l1-00" ? DECK_KEY : `${DECK_KEY}:${lessonId}`;
+  const [deckAsk, setDeckAsk] = useState<{ kind: "resume" | "completed"; saved: { cursor: number; reads: Record<string, DeckRead> } | null } | null>(null);
   const line = sentences[cursor];
 
   useEffect(() => {
     const saved = loadDeck(deckKey);
-    const step = Number(new URLSearchParams(window.location.search).get("buoc"));
-    setCursor(Number.isFinite(step) && step >= 0 ? Math.min(step, Math.max(0, sentences.length - 1)) : saved.cursor);
-    setReads(saved.reads ?? {});
+    const rawStep = new URLSearchParams(window.location.search).get("buoc");
+    const step = Number(rawStep);
+    const urlStep = rawStep !== null && Number.isFinite(step) && step >= 0;
+    if (!urlStep && saved.cursor > 0 && saved.cursor < sentences.length) {
+      // Saved position: start at 0 underneath and ask "Học tiếp" / "Học lại từ đầu".
+      setDeckAsk({ kind: "resume", saved });
+      setCursor(0);
+      setReads({});
+    } else if (!urlStep && isLessonDone(`${lessonId}:cau`)) {
+      setDeckAsk({ kind: "completed", saved: null });
+      setCursor(0);
+      setReads({});
+    } else {
+      setCursor(urlStep ? Math.min(step, Math.max(0, sentences.length - 1)) : saved.cursor);
+      setReads(saved.reads ?? {});
+    }
     setBooted(true);
   }, [sentences.length, deckKey]);
 
   useEffect(() => {
-    if (!booted) return;
+    if (!booted || deckAsk) return;
     sessionStorage.setItem(deckKey, JSON.stringify({ cursor, reads }));
     localStorage.setItem(deckKey, JSON.stringify({ cursor, reads }));
     setIntroReturn(`/doc/?id=${lessonId}&phan=cau&buoc=${cursor}`);
@@ -325,6 +341,8 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
     else unlockLessonAudio();
     if (cursor + 1 >= sentences.length) {
       points.finish();
+      markLessonDone(`${lessonId}:cau`);
+      try { sessionStorage.removeItem(deckKey); localStorage.removeItem(deckKey); } catch { /* ignore */ }
       window.location.assign(withBase(`/bai/hoc/?id=${lessonId}`));
       return;
     }
@@ -350,6 +368,26 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
 
   return (
     <div className="intro-large min-h-dvh bg-[#fff6ea] pb-28">
+      {deckAsk ? (
+        <EntryChoiceDialog
+          kind={deckAsk.kind}
+          hint={deckAsk.saved ? text("Bạn đang học tới câu {x}/{y}", { x: deckAsk.saved.cursor + 1, y: sentences.length }) : undefined}
+          backHref={`/bai/hoc/?id=${lessonId}`}
+          onContinue={() => {
+            if (deckAsk.saved) {
+              setCursor(Math.min(deckAsk.saved.cursor, Math.max(0, sentences.length - 1)));
+              setReads(deckAsk.saved.reads ?? {});
+            }
+            setDeckAsk(null);
+          }}
+          onRestart={() => {
+            try { sessionStorage.removeItem(deckKey); localStorage.removeItem(deckKey); } catch { /* ignore */ }
+            setCursor(0);
+            setReads({});
+            setDeckAsk(null);
+          }}
+        />
+      ) : null}
       <header className="sticky top-0 z-20 flex items-center gap-2 bg-paper/95 px-3 pt-[max(0.6rem,env(safe-area-inset-top))] pb-2 backdrop-blur">
         <ExitButton href={`/bai/hoc/?id=${lessonId}`} />
         <div className="h-2 flex-1 overflow-hidden rounded-full bg-[#f3e0d0]"><div className="h-full bg-cinnabar" style={{ width: `${((cursor + 1) / sentences.length) * 100}%` }} /></div>

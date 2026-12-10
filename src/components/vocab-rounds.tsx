@@ -26,7 +26,8 @@ import { L4_NOTES } from "@/lib/l4-notes";
 import { toggleStar, useStars } from "@/lib/memory";
 import { blankParts, bubbleVisible, cardImage, cardLine, choiceControl, choiceStrikes, columnPick, gradeTry, listenPinyinVisible, locksLastPairAutomatically, pairReveal, placePopover, planLaterLevels, planUsageRounds, planVocabRounds, revealedChoiceFaces, retryQuiz, reviewSteps, roundTotals, segmentByWords, toggleWord, usesMiniRounds, type VocabStep } from "@/lib/vocab-rounds";
 import { EmptyState, useLearning } from "./providers";
-import { clearLessonRun, loadLessonRun, saveLessonRun } from "@/lib/lesson-run";
+import { clearLessonRun, isLessonDone, loadLessonRun, markLessonDone, saveLessonRun } from "@/lib/lesson-run";
+import { EntryChoiceDialog } from "./entry-choice";
 import { ExitButton } from "./exit-button";
 import { Twemoji } from "./lesson-flow";
 import { ScoreHud, ScoreSummary, useLessonScore } from "./lesson-score";
@@ -64,6 +65,7 @@ export function VocabRounds() {
   const score = useLessonScore();
   const planKey = planned.map((item) => item.id).join("|");
   const [planSeen, setPlanSeen] = useState(planKey);
+  const [entryAsk, setEntryAsk] = useState<{ kind: "resume" | "completed"; saved: VocabRun | null } | null>(null);
   const [steps, setSteps] = useState<VocabStep[]>(planned);
   const [cursor, setCursor] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -84,12 +86,20 @@ export function VocabRounds() {
     setPlanSeen(planKey);
     const saved = lesson ? loadLessonRun<VocabRun>(lesson.id) : null;
     if (saved && saved.planKey === planKey && saved.steps.length > 0 && (saved.cursor > 0 || saved.sheet) && saved.cursor < saved.steps.length) {
-      setSteps(saved.steps);
-      setCursor(saved.cursor);
-      setReviewDone(saved.reviewDone);
-      setSheet(saved.sheet);
-      setMisses(saved.misses);
-      setCombo(saved.combo);
+      // Saved progress: start fresh underneath and ask "Học tiếp" / "Học lại từ đầu".
+      setEntryAsk({ kind: "resume", saved });
+      setSteps(planned);
+      setCursor(0);
+      setReviewDone(false);
+      setSheet(null);
+      setMisses({});
+    } else if (lesson && isLessonDone(lesson.id)) {
+      setEntryAsk({ kind: "completed", saved: null });
+      setSteps(planned);
+      setCursor(0);
+      setReviewDone(false);
+      setSheet(null);
+      setMisses({});
     } else {
       setSteps(planned);
       setCursor(0);
@@ -275,7 +285,9 @@ export function VocabRounds() {
 
   const lessonId = lesson?.id ?? null;
   const saveRun = () => {
+    if (entryAsk) return;
     if (!lessonId || steps.length === 0) return;
+    if (cursor >= steps.length) markLessonDone(lessonId);
     if (cursor >= steps.length) {
       clearLessonRun(lessonId);
       return;
@@ -285,6 +297,28 @@ export function VocabRounds() {
       return;
     }
     saveLessonRun(lessonId, { planKey, cursor, steps, reviewDone, sheet, misses, combo });
+  };
+  const resumeSaved = () => {
+    const saved = entryAsk?.saved;
+    if (saved) {
+      setSteps(saved.steps);
+      setCursor(saved.cursor);
+      setReviewDone(saved.reviewDone);
+      setSheet(saved.sheet);
+      setMisses(saved.misses);
+      setCombo(saved.combo);
+    }
+    setEntryAsk(null);
+  };
+  const restartFresh = () => {
+    if (lessonId) clearLessonRun(lessonId);
+    setSteps(planned);
+    setCursor(0);
+    setReviewDone(false);
+    setSheet(null);
+    setMisses({});
+    setCombo(0);
+    setEntryAsk(null);
   };
   const saveRunRef = useRef(saveRun);
   useEffect(() => {
@@ -440,6 +474,15 @@ export function VocabRounds() {
         </div>
       ) : null}
       {pop && guided ? <WordPop pop={pop} words={words} explain={explain} allowExplain={bare || level4 || shaped} level1={shaped} level2={level2} starCode={bare ? "L3-1" : level4 ? `L4-${Number(lesson?.id.split("-")[1] ?? 1)}` : level2 ? `L2-${Number(lesson?.id.split("-")[1] ?? 1)}` : `L1-${Number(lesson?.id.split("-")[1] ?? 0)}`} onPlay={play} onWord={openWord} onExplain={() => setExplain(true)} onClose={() => { setPop(null); setExplain(false); }} /> : null}
+      {entryAsk ? (
+        <EntryChoiceDialog
+          kind={entryAsk.kind}
+          hint={entryAsk.saved ? text("Bạn đang học tới câu {x}/{y}", { x: entryAsk.saved.cursor + 1, y: entryAsk.saved.steps.length }) : undefined}
+          backHref={`/bai/hoc/?id=${lesson.id}`}
+          onContinue={resumeSaved}
+          onRestart={restartFresh}
+        />
+      ) : null}
       {paused ? (
         <div className="fixed inset-0 z-40 grid place-items-center bg-ink/45 px-6">
           <div className="flex w-full max-w-xs flex-col gap-3">

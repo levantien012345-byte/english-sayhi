@@ -34,3 +34,24 @@ export function clearLessonRun(lessonId: string) {
     /* ignore */
   }
 }
+
+/** Completed marker: set when a lesson/deck is finished, so re-entering a finished topic can offer "Ôn lại từ đầu". */
+const DONE_PREFIX = "englishsayhi.lesson-done.v1:";
+
+export function markLessonDone(lessonId: string) {
+  if (typeof window === "undefined") return;
+  try {
+    localStorage.setItem(DONE_PREFIX + lessonId, "1");
+  } catch {
+    /* optional */
+  }
+}
+
+export function isLessonDone(lessonId: string) {
+  if (typeof window === "undefined") return false;
+  try {
+    return localStorage.getItem(DONE_PREFIX + lessonId) === "1";
+  } catch {
+    return false;
+  }
+}
