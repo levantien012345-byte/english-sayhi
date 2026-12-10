@@ -9,10 +9,9 @@
 @import "@fontsource/noto-sans/latin-600.css";
 @import "@fontsource/noto-sans/latin-ext-600.css";
 
-/* @font-face for "Noto Sans SC Subset" is injected in layout.tsx so its URL honours the base path. */
 
 @theme inline {
-  --font-sans: "Be Vietnam Pro", "Noto Sans", "PingFang SC", "Noto Sans SC Subset", sans-serif;
+  --font-sans: "Be Vietnam Pro", "Noto Sans", "PingFang SC", "Noto Sans SC", sans-serif;
   --color-paper: #fff3e4;
   --color-ink: #2a1b14;
   --color-soft: #6f5648;

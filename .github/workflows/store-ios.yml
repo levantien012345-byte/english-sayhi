@@ -19,6 +19,8 @@ jobs:
       HAS_SIGNING: ${{ secrets.IOS_CERTIFICATE_P12_BASE64 != '' }}
       HAS_ASC_KEY: ${{ secrets.ASC_PRIVATE_KEY != '' }}
       BUNDLE_ID: com.levantien.englishsayhi
+      # Lesson audio and Bài khóa pictures/videos stay on GitHub Pages so the app stays small (same as Chinese SayHi).
+      MEDIA_ORIGIN: ${{ vars.MEDIA_ORIGIN || 'https://levantien012345-byte.github.io/english-sayhi' }}
       BUILD_NUMBER: ${{ inputs.build_number || '1' }}
     steps:
       - uses: actions/checkout@v4
@@ -38,7 +40,6 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Static web build
-        # English SayHi bundles its lesson audio and pictures inside the app.
         # Build exactly the committed course data (the same files GitHub Pages publishes), not a regenerated copy:
         # `npm run build` would re-run prebuild/build-course and change some lesson text. Then pack as the postbuild step does.
         run: |
@@ -51,6 +52,22 @@ jobs:
           NEXT_PUBLIC_REWARD_SHARES: "false"
           NEXT_PUBLIC_MOCK_ADS: "false"
           NEXT_PUBLIC_PURCHASE_PROVIDER: unavailable
+          NEXT_PUBLIC_AUDIO_ORIGIN: ${{ env.MEDIA_ORIGIN }}
+          # Course index/levels/glosses also come from the website (bundled L1-3 is the offline fallback): new levels need no new build.
+          NEXT_PUBLIC_COURSE_ORIGIN: ${{ env.MEDIA_ORIGIN }}
+          NEXT_PUBLIC_CLIP_L1: ${{ env.MEDIA_ORIGIN }}
+          NEXT_PUBLIC_CLIP_L2: ${{ env.MEDIA_ORIGIN }}
+          NEXT_PUBLIC_CLIP_L3: ${{ env.MEDIA_ORIGIN }}
+          NEXT_PUBLIC_CLIP_L4: ${{ env.MEDIA_ORIGIN }}
+      - name: Leave lesson media on the website
+        # Keep the Bài khóa page itself (out/bai-khoa/index.html, index.txt, __next.*); drop the per-topic bundles (.bin),
+        # first-line stills and any art folders. Audio mp3s stay on the website too.
+        run: |
+          rm -rf out/audio
+          find out/bai-khoa -mindepth 1 -maxdepth 1 \( -type d -o -name '*.bin' -o -name '*.webp' -o -name '*.mp4' -o -name '*.png' -o -name '*.jpg' \) -exec rm -rf {} +
+          test -f out/bai-khoa/index.html
+          ls out/bai-khoa
+          du -sh out
       - run: npx cap sync ios
       - name: Import signing
         if: ${{ env.HAS_SIGNING == 'true' }}

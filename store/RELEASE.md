@@ -1,78 +1,38 @@
-# Chinese SayHi — what you do yourself
+# English SayHi — App Store release (iPhone)
 
-The web app, icons, splash, privacy page (`/privacy/`), listing copy (`store/LISTING.md`), and screenshots (`store/screenshots/`) are in this repo. Nothing has been submitted to Apple or Google. No paid account was created.
+Same pipeline as Chinese SayHi: GitHub Actions on a macOS runner builds, signs and uploads to TestFlight; App Store Connect
+metadata is filled through the API; Tiên creates the app record, publishes App Privacy and approves the submission himself.
+Android/Google Play is postponed.
 
-Reuse the Apple Developer account and the Google Play Console account you already used for Cóc Nhảy. Chinese SayHi needs its **own** bundle id. This repo uses `com.levantien.chinesesayhi`. Do not reuse the Cóc Nhảy application id.
+## Identity
+- Bundle id `com.levantien.englishsayhi`, name `English SayHi`, SKU `englishsayhi001`, version 1.0, iPhone only.
+- Apple team: the Cóc Nhảy / Chinese SayHi developer account (Lê Văn Tiên). The Apple Distribution certificate is reused; the
+  App Store provisioning profile is per bundle id.
+- Copyright `© 2026 Lê Văn Tiên`. Category Education. Age 4+. Free, no in-app purchase, no ads.
 
-## 1. Signing keys (you create these; do not commit them)
+## Build (`.github/workflows/store-ios.yml`, manual "Run workflow")
+- Web build with `NEXT_PUBLIC_UNLOCK_MODE=xu` (topics open with xu earned by studying), `PURCHASE_PROVIDER=unavailable`,
+  `MOCK_ADS=false`, `REWARD_SHARES=false`.
+- `MEDIA_ORIGIN` (default `https://levantien012345-byte.github.io/english-sayhi`) is used for lesson audio, Bài khóa media
+  and `NEXT_PUBLIC_COURSE_ORIGIN`. The `out/audio` folder and the Bài khóa `.bin`/`.webp` files are removed from the app.
+- Secrets needed on this repo: `IOS_CERTIFICATE_P12_BASE64`, `IOS_CERTIFICATE_PASSWORD`, `IOS_DEVELOPMENT_TEAM`,
+  `IOS_PROVISIONING_PROFILE_BASE64`, `IOS_PROVISIONING_PROFILE_NAME`, `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_PRIVATE_KEY`.
+- Raise `build_number` for every upload.
 
-Android:
+## New levels without a new build
+The app ships Levels 1–3. At launch it fetches `course/remote-v1.json` from the website (written by
+`scripts/remote-course/build.mjs` in `prebuild`), which holds the course index plus every clip id, gloss and Bài khóa pack that
+the store build does not have (compared with `scripts/remote-course/baseline-v1.json`). Level JSON is fetched from the website
+first, with the bundled copy as the offline fallback. So adding L4–L7 = build the content, deploy the website. No App Review.
+- Re-freeze the baseline right before each store build:
+  `node --import ./scripts/remote-course/register.mjs scripts/remote-course/build.mjs --freeze`
+- New features or code changes (not only content) still need a new build.
 
-1. On your computer: `keytool -genkeypair -v -keystore sayhi-upload.jks -alias sayhi -keyalg RSA -keysize 2048 -validity 10000`
-2. Keep the keystore and passwords offline. Play App Signing can hold the app key; you still need this upload key.
-3. Copy `store/keystore.properties.example` to `android/keystore.properties`. `storeFile` is read from the app module, so `../sayhi-upload.jks` means the file `android/sayhi-upload.jks`. That properties file is gitignored.
-
-iOS:
-
-1. In the Apple Developer site (the Cóc Nhảy team), register the App ID `com.levantien.chinesesayhi`.
-2. Create an iOS Distribution certificate and an App Store provisioning profile for that id.
-3. Put the certificate `.p12` and the profile where the CI secrets tell you (below). Do not commit them.
-
-## 2. Build the native projects
-
-From the repo root, with Node 22:
-
-```bash
-npm ci
-npm run build
-npx cap add android
-npx cap add ios
-npx cap sync
-python3 scripts/make-panda-icons.py   # only if you change resources/icon-source-panda.jpg; icons and splash are already committed
-```
-
-`npm run build` is the store web build: onboarding is on, lessons unlock in order, no paid speech service. `resources/icon-source-panda.jpg` is the source for every icon and splash (`scripts/make-panda-icons.py`). Ready-to-upload store icons are in `store/icons/` (`play-store-512.png`, `app-store-1024.png`).
-
-Android App Bundle, on a machine with the Android SDK:
-
-```bash
-cd android && ./gradlew bundleRelease
-```
-
-The `.aab` is under `android/app/build/outputs/bundle/release/`. Upload that in Play Console. The first upload must be done by you in the console; this repo does not upload it.
-
-## 3. Cloud CI
-
-`.github/workflows/store-android.yml` builds a release bundle when `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD` are set as GitHub Actions secrets. Without those secrets the workflow only checks that the project syncs.
-
-`.github/workflows/store-ios.yml` runs on `macos-latest`. With `IOS_CERTIFICATE_P12_BASE64`, `IOS_CERTIFICATE_PASSWORD`, `IOS_PROVISIONING_PROFILE_BASE64`, `IOS_DEVELOPMENT_TEAM`, and `IOS_PROVISIONING_PROFILE_NAME` it signs an archive. Without them it compiles with code signing off so you can see that the project builds. GitHub-hosted macOS minutes are billed on private repos; a free Codemagic tier can run the same `xcodebuild` from `ios/App`.
-
-Codemagic, if you prefer it: add this repo, pick the iOS workflow, and set the same three secrets. Do not start an Apple or Google paid plan from here.
-
-The Android and iOS workflows read GitHub **variables** `AUDIO_PACKS`, `SLOW_PACKS`, `CLIP_L1`, `CLIP_L2`, `CLIP_L3`, and `CLIP_L4`. Point them at hosts you control. The ShipStatic media links used for review expire after a few days.
-
-## 4. Hosting the privacy URL
-
-The page is part of the static app at `/privacy/` in Vietnamese, English, and Thai. The store forms need a public `https` URL.
-
-The free host that fits is GitHub Pages. `.github/workflows/pages.yml` builds the app and the audio and pictures into one site. It is not turned on yet. The phone steps are in `store/HOSTING.md`.
-
-The permanent privacy address will be `https://levantien012345-byte.github.io/privacy/` after the steps in `store/HOSTING.md`. The repository must be named `levantien012345-byte.github.io` so the app is served from the start of that address.
-
-A ShipStatic preview is only for review. It expires in about three days. Do not paste that link into the stores.
-
-## 5. Listing and screenshots
-
-Copy the name, subtitles, descriptions, and keywords from `store/LISTING.md`. Respect the character counts written there.
-
-Screenshots already captured from this app:
-
-- `store/screenshots/iphone-6.7/` — 1290×2796
-- `store/screenshots/iphone-6.5/` — 1284×2778
-- `store/screenshots/android-phone/` — 1080×1920
-
-Upload those sets yourself. You can replace any frame after you sign in on a device.
-
-## 6. Submit
-
-You submit. Create the app records in App Store Connect and Play Console, answer the age questionnaire with the notes in `store/LISTING.md` (Education, 4+ / Everyone), set the privacy URL, upload the bundle and screenshots, and send them for review when you are ready.
+## Order
+1. Pick the icon (`store/icons/`, `resources/`), regenerate icons + splash, capture screenshots (6.9", 6.7", 6.5").
+2. Register App ID + App Store profile, set the GitHub secrets.
+3. Tiên: App Store Connect > Apps > + New App (iOS, `English SayHi`, Vietnamese, bundle id above, SKU `englishsayhi001`).
+4. Run the workflow, wait for TestFlight "Valid", install through TestFlight and test.
+5. Fill metadata (`store/LISTING.md`), review notes, contact (same as Cóc Nhảy), screenshots.
+6. Tiên: App Privacy "No, we do not collect data" > Publish; record a 1–2 min iPhone screen video for App Review.
+7. Submit only after Tiên says so.

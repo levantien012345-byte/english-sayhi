@@ -8,6 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 PUB = os.path.join(ROOT, "public/bai-khoa")
 ORIG = "/workspace/english-sayhi-data/bai-khoa-webp-orig"
 VIDS = "/workspace/english-sayhi-data/l1build/vids.tsv"
+VIDS_BY_LEVEL = {"l1": VIDS, "l2": "/workspace/english-sayhi-data/l1build/vids-l2.tsv", "l3": "/workspace/english-sayhi-data/l1build/vids-l3.tsv"}   # same format; topic column = NN within the level
 FORCE = "--force" in sys.argv
 only = {a for a in sys.argv[1:] if a != "--force"}
 X264 = ["-an", "-c:v", "libx264", "-profile:v", "main", "-pix_fmt", "yuv420p", "-crf", "30", "-preset", "veryslow", "-movflags", "+faststart"]
@@ -16,9 +17,12 @@ SCALE = "scale=480:270:flags=lanczos"
 def run(*a): subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", *a], check=True)
 
 src = {}
-for line in open(VIDS):
-    t, l, v = line.rstrip("\n").split("\t")
-    src[(t, l)] = v
+for lv, path in VIDS_BY_LEVEL.items():
+    if not os.path.exists(path): continue
+    for line in open(path):
+        if not line.strip(): continue
+        t, l, v = line.rstrip("\n").split("\t")
+        src[(t, l) if lv == "l1" else (lv + "-" + t, l)] = v
 
 def backup(folder):
     d = os.path.join(PUB, folder); o = os.path.join(ORIG, folder); os.makedirs(o, exist_ok=True)
@@ -37,9 +41,12 @@ def from_webp(webp, out_mp4):
     shutil.rmtree(tmp)
 
 for folder in sorted(os.listdir(PUB)):
-    if not folder.startswith("l1-") or (only and folder[3:] not in only): continue
+    lv = folder[:2]
+    if lv not in ("l1", "l2", "l3") or not folder[2:3] == "-": continue
+    if lv == "l1" and only and folder[3:] not in only: continue       # L1: pass NN (unchanged)
+    if lv in ("l2", "l3") and (not only or folder not in only): continue       # L2/L3: pass l2-NN / l3-NN explicitly
     backup(folder)
-    d = os.path.join(PUB, folder); t = folder[3:]
+    d = os.path.join(PUB, folder); t = folder[3:] if lv == "l1" else folder
     for n in range(1, 9):
         l = f"{n:02d}"; mp4 = os.path.join(d, f"line-{l}.mp4"); still = os.path.join(d, f"line-{l}-still.webp")
         if os.path.exists(mp4) and not FORCE: continue

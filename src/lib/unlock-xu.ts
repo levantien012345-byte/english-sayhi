@@ -1,7 +1,7 @@
 import indexJson from "@/data/course-index.json";
 import { workTopics } from "@/lib/content/work";
 import { isTopicComplete, type Progress } from "./learn";
-import { UNLOCK_ALL, XU_UNLOCK } from "./unlock";
+import { OPEN_READY, UNLOCK_ALL, XU_UNLOCK } from "./unlock";
 
 /**
  * Unlock rules for the iPhone build (NEXT_PUBLIC_UNLOCK_MODE=xu). Everything here is pure so it can be tested.
@@ -75,6 +75,7 @@ export function isLevelFinished(progress: Progress, level: number) {
 }
 
 export function levelOpen(progress: Progress, level: number) {
+  if (OPEN_READY || UNLOCK_ALL) return true;
   return level <= 1 || Boolean(progress.levelsUnlocked?.[String(level)]) || (level === 2 && progress.level2Unlocked);
 }
 
@@ -97,6 +98,8 @@ export function topicAccess(progress: Progress, slug: string): Access {
   // English SayHi review build: topics not built yet stay locked.
   if ((hit.lesson as { ready?: boolean }).ready === false) return { state: "need-previous", previous: slug, cost: 0 };
   if (FREE_TOPIC_IDS.includes(slug)) return { state: "open" };
+  // Preview (GitHub Pages) builds open every built topic, also when they use the xu rules to hide the paywall.
+  if (OPEN_READY || UNLOCK_ALL) return { state: "open" };
   const level = hit.level.level;
   if (!levelOpen(progress, level)) {
     return { state: "need-level", level, cost: levelCost(level), previousLevelDone: isLevelFinished(progress, level - 1), levelBelowOpen: levelOpen(progress, level - 1) };
@@ -214,6 +217,7 @@ export function migrateUnlocks(progress: Progress): Progress {
 /** Whether a course lesson's screens (vocabulary, grammar, reading, quiz, speaking) are open. */
 export function lessonUnlocked(progress: Progress, premium: boolean, level: number, slug: string) {
   if (UNLOCK_ALL) return true;
+  if (OPEN_READY) return true; // preview (GitHub Pages) builds: every built topic opens, same as the map
   if (XU_UNLOCK) return courseTopicOpen(progress, slug);
   return level === 1 || premium || (level === 2 && progress.level2Unlocked);
 }

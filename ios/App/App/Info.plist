@@ -7,9 +7,9 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>English SayHi dùng micro để bạn luyện nói tiếng Trung; bản ghi chỉ ở trên máy. / English SayHi uses the microphone so you can practice speaking Mandarin. The recording stays on this device.</string>
+	<string>English SayHi dùng micro để bạn luyện nói tiếng Anh; bản ghi chỉ ở trên máy. / English SayHi uses the microphone so you can practice speaking English. The recording stays on this device.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>English SayHi dùng nhận dạng giọng nói để chấm phát âm tiếng Trung của bạn. / English SayHi uses speech recognition to score your Mandarin pronunciation.</string>
+	<string>English SayHi dùng nhận dạng giọng nói để chấm phát âm tiếng Anh của bạn. / English SayHi uses speech recognition to score your English pronunciation.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>CFBundleDisplayName</key>

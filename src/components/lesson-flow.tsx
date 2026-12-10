@@ -623,7 +623,7 @@ export function LessonFlow() {
         <button type="button" className="grid h-10 w-10 place-items-center rounded-full bg-white" aria-label={text("Tạm dừng")} onClick={() => setPaused(true)}><Pause className="h-4 w-4" /></button>
         <button type="button" className="grid h-10 w-10 place-items-center rounded-full bg-white" aria-pressed={saved} aria-label={text("Lưu từ")} onClick={() => currentWord && toggleStar(cardOf(currentWord, code))}><Star className={`h-4 w-4 ${saved ? "fill-gold text-gold-deep" : ""}`} /></button>
         <button type="button" className={`grid h-10 w-10 place-items-center rounded-full text-xs font-extrabold ${showMeaning ? "bg-ink text-white" : "bg-white"}`} aria-pressed={showMeaning} aria-label={showMeaning ? text("Ẩn nghĩa") : text("Hiện nghĩa")} onClick={() => setShowMeaning((value) => !value)}><Languages className="h-4 w-4" /></button>
-        <button type="button" className={`grid h-10 w-10 place-items-center rounded-full text-xs font-extrabold ${showPinyin ? "bg-ink text-white" : "bg-white"}`} aria-pressed={showPinyin} aria-label={showPinyin ? text("Ẩn phiên âm") : text("Hiện phiên âm")} onClick={() => setShowPinyin((value) => !value)}>pī</button>
+        <button type="button" className={`grid h-10 w-10 place-items-center rounded-full text-xs font-extrabold ${showPinyin ? "bg-ink text-white" : "bg-white"}`} aria-pressed={showPinyin} aria-label={showPinyin ? text("Ẩn phiên âm") : text("Hiện phiên âm")} onClick={() => setShowPinyin((value) => !value)}>/ə/</button>
       </header>
       <div className="px-4 pt-3">
         {practicing ? <p className="mb-3 text-center text-lg font-extrabold text-cinnabar">{text("Luyện lại")}</p> : null}

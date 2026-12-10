@@ -352,7 +352,7 @@
 "Nói cho rõ": "让我们看看.",
 "Nói trực tiếp với một người, bản giả lập.": "给一个人说话，是模拟.",
 "Nói từ đó": "这句话.",
-"Nói với Tiểu Long": "告诉小龙",
+"Nói với Tiểu Long": "告诉SayHi",
 "Nói với bạn cùng phòng": "告诉你的室友",
 "Nói với em": "告诉我",
 "Nói với em họ": "让他们告诉我.",
@@ -463,7 +463,7 @@
 "Tạm dừng": "停下来",
 "Tạm thời": "暂时",
 "Tạm được": "我们可以.",
-"Tạo mã phòng và đóng vai cùng Tiểu Long.": "创建室内密码，和小龙一起扮演角色.",
+"Tạo mã phòng và đóng vai cùng Tiểu Long.": "创建室内密码，和SayHi一起扮演角色.",
 "Tạo phòng": "创造一个房间",
 "Tất cả": "所有的",
 "Tất cả chữ": "所有的字母",
@@ -652,5 +652,6 @@
 "Vòng {n}/{total}": "第 {n}/{total} 轮",
 "Lưu từ": "收藏单词",
 "Nghe chậm": "慢速听",
-"Thẻ câu": "句子卡"
+"Thẻ câu": "句子卡",
+"Một số biểu tượng là Twemoji (Twitter và những người đóng góp, giấy phép CC-BY 4.0). Danh sách từ dựa trên NGSL (New General Service List, CC BY-SA 4.0). Nghĩa, câu ví dụ, hình minh họa, bài khóa và quiz là nội dung riêng của English SayHi.": "部分图标来自 Twemoji（Twitter 及贡献者，CC-BY 4.0 许可）。词表基于 NGSL（New General Service List，CC BY-SA 4.0）。释义、例句、插图、课文对话和测验均为 English SayHi 原创内容。"
 }

@@ -583,4 +583,1900 @@ export const EN_PACKS: Record<string, StudioPack> = {
   arrangeMid: { tokens: ["to", "I'd", "Yes", "love"], answer: "Yes I'd love to", pinyin: "", vi: "Có, mình rất muốn." },
   arrangeEnd: { tokens: ["someone", "Ask", "else"], answer: "Ask someone else", pinyin: "", vi: "Hỏi người khác đi." },
   },
+  "l1-25": {
+  lines: [
+    line("Coach Natasha", "Welcome to practice, team! Today we play a game.", "", "Chào mừng cả đội đến buổi tập! Hôm nay chúng ta đá một trận.", "欢迎来训练，队员们！今天我们打一场比赛。␞अभ्यास के लिए आपका स्वागत है, टीम! आज हम एक खेल खेलते हैं.␞Selamat datang di latihan, tim! Hari ini kita main pertandingan."),
+    line("Leo", "Who do we play against?", "", "Chúng em đá với đội nào ạ?", "我们和谁比赛？␞हम किसके खिलाफ खेलते हैं?␞Kita main melawan siapa?"),
+    line("Coach Natasha", "The red team. Let's focus and work as a team.", "", "Đội đỏ. Hãy tập trung và chơi như một đội.", "红队。我们要专心，团结合作。␞लाल टीम. चलो ध्यान केंद्रित और एक टीम के रूप में काम करते हैं.␞Tim merah. Ayo fokus dan bekerja sama sebagai tim."),
+    line("Leo", "What's my position, Coach?", "", "Vị trí của em là gì ạ, thưa cô?", "教练，我踢什么位置？␞मेरी स्थिति क्या है, कोच?␞Apa posisiku, Pelatih?"),
+    line("Coach Natasha", "You're in front. Control the ball and look for a chance.", "", "Em đá phía trên. Kiểm soát bóng và tìm cơ hội.", "你踢前面。控制好球，寻找机会。␞तुम आगे हो, गेंद को नियंत्रित करो और एक मौका देखो।␞Kamu di depan. Kendalikan bola dan cari peluang."),
+    line("Leo", "What if we lose?", "", "Nếu chúng em thua thì sao ạ?", "如果我们输了怎么办？␞क्या होगा अगर हम हार जाते हैं?␞Bagaimana kalau kita kalah?"),
+    line("Coach Natasha", "Don't worry. Give your best effort and follow the rules.", "", "Đừng lo. Hãy cố gắng hết sức và tuân theo luật.", "别担心。尽最大努力，遵守规则。␞चिंता मत करो. अपना सर्वश्रेष्ठ प्रयास करो और नियमों का पालन करो.␞Jangan khawatir. Berusahalah sebaik mungkin dan ikuti aturan."),
+    line("Leo", "OK! Let's play and win!", "", "Vâng! Cùng chơi và giành chiến thắng nào!", "好的！我们去比赛，去赢！␞चलो खेलते हैं और जीतते हैं!␞Oke! Ayo main dan menang!")
+  ],
+  chips: [
+    chip("Let's play!", { vi: "Cùng chơi nào!", th: "我们玩吧！␞चलो खेलते हैं!␞Ayo main!" }, 0),
+    chip("Don't worry.", { vi: "Đừng lo.", th: "别担心。␞चिंता मत करो।␞Jangan khawatir." }, 1),
+    chip("Who won the game?", { vi: "Ai thắng vậy?", th: "谁赢了比赛？␞मैच कौन जीता?␞Siapa yang menang?" }, 2),
+    chip("Good effort!", { vi: "Cố gắng tốt lắm!", th: "很努力！␞बहुत अच्छी कोशिश!␞Usaha yang bagus!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Let's play football.", vi: "Chúng ta chơi bóng đá đi.", th: "我们踢足球吧。␞चलो फुटबॉल खेलते हैं।␞Ayo main sepak bola.", image: "" },
+    { hanzi: "Don't be late.", vi: "Đừng đến muộn.", th: "别迟到。␞देर मत करो.␞Jangan terlambat.", image: "" }
+  ],
+  arrangeMid: { tokens: ["ball", "on", "Focus", "the"], answer: "Focus on the ball", pinyin: "", vi: "Tập trung vào quả bóng." },
+  arrangeEnd: { tokens: ["game", "won", "We", "the"], answer: "We won the game", pinyin: "", vi: "Chúng ta thắng rồi!" },
+  },
+  "l1-26": {
+  lines: [
+    line("Emma", "Hi! Welcome to the music and film event!", "", "Chào bạn! Chào mừng đến sự kiện âm nhạc và phim ảnh!", "你好！欢迎来到音乐电影节！␞संगीत और फिल्म कार्यक्रम में आपका स्वागत है!␞Hai! Selamat datang di acara musik dan film!"),
+    line("Connor", "Thanks! I play in a band. When do we appear on stage?", "", "Cảm ơn! Mình chơi trong một ban nhạc. Khi nào bọn mình lên sân khấu?", "谢谢！我在乐队里演奏。我们什么时候上台？␞धन्यवाद. मैं एक बैंड में खेलता हूँ. हम मंच पर कब दिखाई देते हैं?␞Terima kasih! Aku main di sebuah band. Kapan kami tampil di panggung?"),
+    line("Emma", "At seven. Do you like the sound here?", "", "Lúc bảy giờ. Bạn thấy âm thanh ở đây thế nào?", "七点。你觉得这里的音响怎么样？␞सात बजे. क्या आपको यहाँ की आवाज़ पसंद है?␞Jam tujuh. Kamu suka suaranya di sini?"),
+    line("Connor", "It's great! We create our own music.", "", "Tuyệt lắm! Bọn mình tự sáng tác nhạc.", "很棒！我们自己创作音乐。␞यह बहुत अच्छा है! हम अपना संगीत बनाते हैं।␞Bagus sekali! Kami membuat musik sendiri."),
+    line("Emma", "Cool! Can I record your songs for our film?", "", "Hay quá! Mình quay các bài hát của bạn cho phim của bọn mình được không?", "酷！我可以为我们的电影录下你们的歌吗？␞क्या मैं हमारी फिल्म के लिए आपके गानों को रिकॉर्ड कर सकता हूँ?␞Keren! Boleh aku rekam lagu kalian untuk film kami?"),
+    line("Connor", "Sure! Who produces the film?", "", "Được chứ! Ai sản xuất bộ phim vậy?", "当然！谁制作这部电影？␞निश्चित रूप से! फिल्म का निर्माता कौन है?␞Tentu! Siapa yang memproduksi filmnya?"),
+    line("Emma", "Our club. It's about music and culture in our town.", "", "Câu lạc bộ của bọn mình. Phim nói về âm nhạc và văn hóa ở thị trấn.", "我们的社团。它讲的是我们小镇的音乐和文化。␞यह हमारे शहर में संगीत और संस्कृति के बारे में है।␞Klub kami. Filmnya tentang musik dan budaya di kota kami."),
+    line("Connor", "I love it! I'll act in it too!", "", "Mình thích lắm! Mình cũng sẽ đóng phim nữa!", "我太喜欢了！我也要演！␞मुझे यह बहुत पसंद है! मैं भी इसमें अभिनय करूँगा!␞Aku suka! Aku juga akan berakting!")
+  ],
+  chips: [
+    chip("Do you like watching films?", { vi: "Bạn có thích xem phim không?", th: "你喜欢看电影吗？␞क्या तुम्हें फ़िल्में देखना पसंद है?␞Kamu suka menonton film?" }, 0),
+    chip("I love playing music.", { vi: "Mình rất thích chơi nhạc.", th: "我喜欢演奏音乐。␞मुझे संगीत बजाना बहुत पसंद है।␞Aku suka bermain musik." }, 1),
+    chip("That sounds great!", { vi: "Nghe tuyệt đấy!", th: "听起来很棒！␞यह बहुत बढ़िया लगता है!␞Kedengarannya bagus!" }, 2),
+    chip("When does it start?", { vi: "Khi nào bắt đầu?", th: "什么时候开始？␞यह कब शुरू होता है?␞Kapan mulainya?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "I like watching films.", vi: "Tôi thích xem phim.", th: "我喜欢看电影。␞मुझे फ़िल्में देखना पसंद है।␞Aku suka menonton film.", image: "" },
+    { hanzi: "She loves singing.", vi: "Cô ấy rất thích hát.", th: "她很喜欢唱歌。␞उसे गाना बहुत पसंद है।␞Dia suka sekali bernyanyi.", image: "" }
+  ],
+  arrangeMid: { tokens: ["music", "love", "I", "playing"], answer: "I love playing music", pinyin: "", vi: "Tôi rất thích chơi nhạc." },
+  arrangeEnd: { tokens: ["event", "does", "When", "the", "start"], answer: "When does the event start", pinyin: "", vi: "Sự kiện bắt đầu khi nào?" },
+  },
+  "l1-27": {
+  lines: [
+    line("Ms. Asilia", "Good morning! Today we use the new computer system.", "", "Chào buổi sáng! Hôm nay chúng ta dùng hệ thống máy tính mới.", "早上好！今天我们用新的电脑系统。␞सुप्रभात! आज हम नई कंप्यूटर प्रणाली का उपयोग करते हैं।␞Selamat pagi! Hari ini kita pakai sistem komputer baru."),
+    line("Wayne", "How do I open an account?", "", "Làm sao để em mở tài khoản ạ?", "我怎么开账户？␞मैं खाता कैसे खोलूं?␞Bagaimana cara membuat akun?"),
+    line("Ms. Asilia", "First, open this program. Then, type your details.", "", "Đầu tiên, mở chương trình này. Sau đó, nhập thông tin của em.", "首先，打开这个程序。然后，输入你的详细信息。␞पहले यह प्रोग्राम खोलो। फिर अपना विवरण टाइप करो।␞Pertama, buka program ini. Lalu, ketik datamu."),
+    line("Wayne", "Done! Can I send my project from my phone?", "", "Xong rồi ạ! Em gửi bài dự án từ điện thoại được không?", "好了！我可以用手机发送我的作业吗？␞क्या मैं अपना प्रोजेक्ट अपने फोन से भेज सकता हूँ?␞Selesai! Boleh aku kirim proyekku dari ponsel?"),
+    line("Ms. Asilia", "Yes, that's available now. You'll receive a message.", "", "Được, giờ đã có rồi. Em sẽ nhận được một tin nhắn.", "可以，现在已经能用了。你会收到一条消息。␞हाँ, यह अब उपलब्ध है. आप एक संदेश प्राप्त करेंगे.␞Ya, sekarang sudah tersedia. Kamu akan menerima pesan."),
+    line("Wayne", "How does the system process all the data?", "", "Hệ thống xử lý tất cả dữ liệu như thế nào ạ?", "系统怎么处理所有的数据？␞यह सिस्टम इन सभी आंकड़ों को कैसे संसाधित करता है?␞Bagaimana sistem memproses semua data itu?"),
+    line("Ms. Asilia", "Good question! Technology develops fast. Let's find more information.", "", "Câu hỏi hay! Công nghệ phát triển rất nhanh. Cùng tìm thêm thông tin nhé.", "好问题！科技发展得很快。我们来找更多信息吧。␞अच्छा प्रश्न! प्रौद्योगिकी तेजी से विकसित होती है. चलो अधिक जानकारी खोजें।␞Pertanyaan bagus! Teknologi berkembang cepat. Ayo cari informasi lebih banyak."),
+    line("Wayne", "Cool! I want to work in software development!", "", "Tuyệt! Em muốn làm về phát triển phần mềm!", "太酷了！我想做软件开发！␞मैं सॉफ्टवेयर विकास में काम करना चाहता हूँ!␞Keren! Aku mau bekerja di bidang pengembangan perangkat lunak!")
+  ],
+  chips: [
+    chip("How do I do this?", { vi: "Làm cái này thế nào?", th: "这个怎么做？␞मैं यह कैसे करूँ?␞Bagaimana cara melakukannya?" }, 0),
+    chip("First, open the program.", { vi: "Đầu tiên, mở chương trình.", th: "首先，打开程序。␞सबसे पहले, प्रोग्राम खोलो।␞Pertama, buka programnya." }, 1),
+    chip("Then, send it.", { vi: "Sau đó, gửi đi.", th: "然后，发送。␞फिर, इसे भेजो।␞Lalu, kirim." }, 2),
+    chip("Did you receive it?", { vi: "Bạn nhận được chưa?", th: "你收到了吗？␞क्या तुम्हें यह मिल गया?␞Kamu sudah menerimanya?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "How do I send a photo?", vi: "Làm sao để gửi ảnh?", th: "我怎么发照片？␞मैं एक फोटो कैसे भेजूं?␞Bagaimana cara mengirim foto?", image: "" },
+    { hanzi: "First, open the app.", vi: "Đầu tiên, mở ứng dụng.", th: "首先，打开应用。␞सबसे पहले, ऐप खोलो।␞Pertama, buka aplikasinya.", image: "" }
+  ],
+  arrangeMid: { tokens: ["program", "open", "First", "the"], answer: "First open the program", pinyin: "", vi: "Đầu tiên, mở chương trình." },
+  arrangeEnd: { tokens: ["it", "you", "Did", "receive"], answer: "Did you receive it", pinyin: "", vi: "Bạn nhận được chưa?" },
+  },
+  "l1-28": {
+  lines: [
+    line("Ranger William", "Welcome to the national park! Breathe the fresh air.", "", "Chào mừng cháu đến vườn quốc gia! Hít thở không khí trong lành nào.", "欢迎来到国家公园！呼吸一下新鲜空气吧。␞राष्ट्रीय उद्यान में आपका स्वागत है! ताजा हवा श्वास!␞Selamat datang di taman nasional! Hirup udara segarnya."),
+    line("Emily", "Wow! Are there many animals here?", "", "Ồ! Ở đây có nhiều động vật không ạ?", "哇！这里有很多动物吗？␞वाह! क्या यहाँ बहुत से जानवर हैं?␞Wah! Apa ada banyak hewan di sini?"),
+    line("Ranger William", "Yes. There are deer in that field and birds in the trees.", "", "Có chứ. Có hươu trên cánh đồng kia và chim trên cây.", "有。那片田野里有鹿，树上有鸟。␞हाँ। उस मैदान में हिरण हैं और पेड़ों पर पक्षी हैं।␞Ya. Ada rusa di padang itu dan burung di pohon."),
+    line("Emily", "Is there a bear in the park?", "", "Trong vườn có gấu không ạ?", "公园里有熊吗？␞क्या पार्क में एक भालू है?␞Apakah ada beruang di taman ini?"),
+    line("Ranger William", "Yes, but it lives far away. Look, there are bear tracks on the ground.", "", "Có, nhưng nó sống ở xa. Nhìn này, có dấu chân gấu trên mặt đất.", "有，但它住得很远。看，地上有熊的脚印。␞हाँ, लेकिन यह दूर रहता है. देखो, जमीन पर भालू के निशान हैं.␞Ya, tapi tinggalnya jauh. Lihat, ada jejak beruang di tanah."),
+    line("Emily", "Amazing! Why do the plants grow so tall here?", "", "Tuyệt quá! Sao cây cối ở đây mọc cao thế ạ?", "太神奇了！为什么这里的植物长得这么高？␞आश्चर्यजनक! पौधे यहाँ इतने ऊंचे क्यों बढ़ते हैं?␞Luar biasa! Kenapa tanamannya tumbuh setinggi ini?"),
+    line("Ranger William", "The land is rich, and there's lots of light and rain.", "", "Đất đai màu mỡ, và có nhiều ánh sáng và mưa.", "这里土地肥沃，阳光和雨水都很多。␞भूमि समृद्ध है, और बहुत प्रकाश और बारिश है।␞Tanahnya subur, dan ada banyak cahaya dan hujan."),
+    line("Emily", "There's so much life here! I love it!", "", "Ở đây có thật nhiều sự sống! Cháu thích lắm!", "这里到处都是生命！我太喜欢了！␞यहाँ बहुत जीवन है! मुझे यह पसंद है!␞Ada begitu banyak kehidupan di sini! Aku suka sekali!")
+  ],
+  chips: [
+    chip("Is there a bear here?", { vi: "Ở đây có gấu không?", th: "这里有熊吗？␞क्या यहाँ भालू है?␞Apa ada beruang di sini?" }, 0),
+    chip("Yes, there is.", { vi: "Có.", th: "有。␞हाँ, है।␞Ya, ada." }, 1),
+    chip("There are many animals.", { vi: "Có nhiều động vật.", th: "有很多动物。␞बहुत सारे जानवर हैं।␞Ada banyak hewan." }, 2),
+    chip("The air is fresh.", { vi: "Không khí trong lành.", th: "空气很新鲜。␞हवा ताज़ी है।␞Udaranya segar." }, 3)
+  ],
+  grammar: [
+    { hanzi: "There is a bear in the forest.", vi: "Có một con gấu trong rừng.", th: "森林里有一只熊。␞जंगल में एक भालू है।␞Ada seekor beruang di hutan.", image: "" },
+    { hanzi: "Are there any fish in the lake?", vi: "Trong hồ có cá không?", th: "湖里有鱼吗？␞क्या झील में कोई मछलियाँ हैं?␞Apa ada ikan di danau?", image: "" }
+  ],
+  arrangeMid: { tokens: ["the", "bear", "is", "There", "a", "in", "forest"], answer: "There is a bear in the forest", pinyin: "", vi: "Có một con gấu trong rừng." },
+  arrangeEnd: { tokens: ["fresh", "air", "The", "is"], answer: "The air is fresh", pinyin: "", vi: "Không khí trong lành." },
+  },
+  "l1-29": {
+  lines: [
+    line("Ms. Imani", "Welcome to the history museum! This room is about the world.", "", "Chào mừng các em đến bảo tàng lịch sử! Phòng này nói về thế giới.", "欢迎来到历史博物馆！这个展厅讲的是世界。␞इतिहास संग्रहालय में आपका स्वागत है! यह कमरा दुनिया के बारे में है।␞Selamat datang di museum sejarah! Ruangan ini tentang dunia."),
+    line("Sam", "Wow! How many countries are there in the world?", "", "Ồ! Trên thế giới có bao nhiêu quốc gia ạ?", "哇！世界上有多少个国家？␞वाह! दुनिया में कितने देश हैं?␞Wah! Ada berapa negara di dunia?"),
+    line("Ms. Imani", "Almost two hundred. Each one has its own national flag.", "", "Gần hai trăm. Mỗi nước có quốc kỳ riêng.", "将近两百个。每个国家都有自己的国旗。␞लगभग दो सौ। प्रत्येक का अपना राष्ट्रीय ध्वज है।␞Hampir dua ratus. Setiap negara punya bendera nasionalnya sendiri."),
+    line("Sam", "What was this old map for?", "", "Tấm bản đồ cũ này dùng để làm gì ạ?", "这张旧地图是做什么用的？␞यह पुराना नक्शा क्या था?␞Peta tua ini dulu untuk apa?"),
+    line("Ms. Imani", "It was from a big war, a long time ago.", "", "Nó có từ một cuộc chiến lớn, cách đây rất lâu.", "它来自很久以前的一场大战争。␞यह एक बड़े युद्ध से था, बहुत समय पहले.␞Peta itu dari sebuah perang besar, dulu sekali."),
+    line("Sam", "That's sad. Why was there a war?", "", "Buồn quá. Tại sao lại có chiến tranh ạ?", "真难过。为什么会有战争？␞यह दुखद है. क्यों वहाँ एक युद्ध था?␞Sedih sekali. Kenapa ada perang?"),
+    line("Ms. Imani", "There were many political problems. Now most countries work together.", "", "Hồi đó có nhiều vấn đề chính trị. Bây giờ hầu hết các nước hợp tác với nhau.", "当时有很多政治问题。现在大多数国家都互相合作。␞कई राजनीतिक समस्याएं थीं। अब ज्यादातर देश एक साथ काम करते हैं।␞Dulu ada banyak masalah politik. Sekarang sebagian besar negara bekerja sama."),
+    line("Sam", "I love history! It's my favourite subject.", "", "Em thích lịch sử lắm! Đó là môn em thích nhất.", "我喜欢历史！这是我最喜欢的科目。␞मुझे इतिहास बहुत पसंद है! यह मेरा पसंदीदा विषय है।␞Aku suka sejarah! Itu pelajaran favoritku.")
+  ],
+  chips: [
+    chip("It was a long time ago.", { vi: "Đó là chuyện từ lâu rồi.", th: "那是很久以前的事了。␞यह बहुत समय पहले की बात है।␞Itu sudah lama sekali." }, 0),
+    chip("There was a big war.", { vi: "Đã có một cuộc chiến lớn.", th: "那时有一场大战争。␞एक बड़ा युद्ध हुआ था।␞Dulu ada perang besar." }, 1),
+    chip("Where were you?", { vi: "Bạn đã ở đâu?", th: "你刚才在哪里？␞तुम कहाँ थे?␞Kamu tadi di mana?" }, 2),
+    chip("I was at home.", { vi: "Tôi ở nhà.", th: "我在家。␞मैं घर पर था।␞Aku di rumah." }, 3)
+  ],
+  grammar: [
+    { hanzi: "It was a long time ago.", vi: "Đó là chuyện từ lâu rồi.", th: "那是很久以前的事了。␞यह बहुत समय पहले था।␞Itu sudah lama sekali.", image: "" },
+    { hanzi: "There were many people.", vi: "Có rất nhiều người.", th: "有很多人。␞बहुत से लोग थे।␞Ada banyak orang.", image: "" }
+  ],
+  arrangeMid: { tokens: ["big", "was", "There", "a", "war"], answer: "There was a big war", pinyin: "", vi: "Đã có một cuộc chiến lớn." },
+  arrangeEnd: { tokens: ["love", "I", "history"], answer: "I love history", pinyin: "", vi: "Tôi rất thích lịch sử!" },
+  },
+  "l1-30": {
+  lines: [
+    line("Clara", "Ezinne, do you have any news for the school paper?", "", "Ezinne, cậu có tin gì cho báo trường không?", "埃津妮，你有校报的新闻吗？␞Ezinne, क्या आपके पास स्कूल के अखबार के लिए कोई खबर है?␞Ezinne, kamu punya berita untuk koran sekolah?"),
+    line("Ezinne", "Yes! Something happened in the garden this morning.", "", "Có! Sáng nay có chuyện xảy ra ở vườn trường.", "有！今天早上花园里发生了一件事。␞हाँ! आज सुबह बगीचे में कुछ हुआ।␞Ya! Sesuatu terjadi di kebun pagi ini."),
+    line("Clara", "What happened? Tell me the story.", "", "Chuyện gì đã xảy ra? Kể tớ nghe đi.", "发生了什么？给我讲讲。␞क्या हुआ? कहानी बताओ.␞Apa yang terjadi? Ceritakan padaku."),
+    line("Ezinne", "All the tomatoes were gone! Some students claim a fox took them.", "", "Tất cả cà chua đều biến mất! Vài bạn khẳng định một con cáo đã lấy chúng.", "所有的西红柿都不见了！一些学生说是狐狸拿走的。␞सभी टमाटर गायब थे! कुछ छात्रों का दावा है कि एक लोमड़ी ने उन्हें ले लिया था।␞Semua tomat hilang! Beberapa murid mengklaim seekor rubah mengambilnya."),
+    line("Clara", "Did you find any evidence?", "", "Cậu có tìm thấy bằng chứng nào không?", "你找到证据了吗？␞क्या आपको कोई सबूत मिला?␞Kamu menemukan bukti?"),
+    line("Ezinne", "Yes, I did. I did some research. Look at my notes!", "", "Có chứ. Tớ đã tìm hiểu rồi. Xem ghi chép của tớ này!", "找到了。我做了一些调查。看我的笔记！␞हाँ, मैंने कुछ शोध किया है. मेरे नोट्स को देखो!␞Ya, ada. Aku sudah melakukan riset. Lihat catatanku!"),
+    line("Clara", "These prints are from a bird, actually!", "", "Những dấu chân này thật ra là của chim!", "这些脚印其实是鸟的！␞ये छापें एक पक्षी से हैं, वास्तव में!␞Jejak ini sebenarnya dari burung!"),
+    line("Ezinne", "Case closed! That's our top story!", "", "Vụ án khép lại! Đó là tin chính của chúng ta!", "结案了！这就是我们的头条新闻！␞मामला बंद है, यह हमारी शीर्ष कहानी है!␞Kasus selesai! Itu berita utama kita!")
+  ],
+  chips: [
+    chip("What happened?", { vi: "Chuyện gì đã xảy ra?", th: "发生了什么？␞क्या हुआ?␞Apa yang terjadi?" }, 0),
+    chip("Did you see it?", { vi: "Bạn có thấy không?", th: "你看到了吗？␞क्या तुमने इसे देखा?␞Kamu melihatnya?" }, 1),
+    chip("Yes, I did.", { vi: "Có.", th: "是的，看到了。␞हाँ, देखा।␞Ya, aku lihat." }, 2),
+    chip("No, I didn't.", { vi: "Không.", th: "没有。␞नहीं, मैंने नहीं देखा।␞Tidak." }, 3)
+  ],
+  grammar: [
+    { hanzi: "What happened yesterday?", vi: "Hôm qua đã xảy ra chuyện gì?", th: "昨天发生了什么？␞कल क्या हुआ था?␞Apa yang terjadi kemarin?", image: "" },
+    { hanzi: "Did you see the news?", vi: "Bạn đã xem tin tức chưa?", th: "你看新闻了吗？␞क्या तुमने समाचार देखा?␞Kamu sudah lihat beritanya?", image: "" }
+  ],
+  arrangeMid: { tokens: ["any", "you", "Did", "find", "evidence"], answer: "Did you find any evidence", pinyin: "", vi: "Bạn có tìm thấy bằng chứng nào không?" },
+  arrangeEnd: { tokens: ["story", "me", "Tell", "the"], answer: "Tell me the story", pinyin: "", vi: "Kể tôi nghe đi." },
+  },
+  "l1-31": {
+  lines: [
+    line("Molly", "Welcome, everyone! Tonight our community will vote on a new park.", "", "Chào mừng mọi người! Tối nay cộng đồng chúng ta sẽ bỏ phiếu về một công viên mới.", "欢迎大家！今晚我们社区要投票决定新公园的事。␞स्वागत है, सभी! आज रात हमारा समुदाय एक नए पार्क पर मतदान करेगा।␞Selamat datang, semuanya! Malam ini komunitas kita akan memberi suara soal taman baru."),
+    line("Elimu", "Great idea! Will the government help us?", "", "Ý tưởng hay! Chính phủ có giúp chúng ta không?", "好主意！政府会帮助我们吗？␞क्या सरकार हमारी मदद करेगी?␞Ide bagus! Apakah pemerintah akan membantu kita?"),
+    line("Molly", "Yes, they will fund half of it. The law requires a safe design.", "", "Có, họ sẽ tài trợ một nửa. Luật yêu cầu thiết kế phải an toàn.", "会的，他们会资助一半。法律要求设计必须安全。␞हाँ, वे आधे का वित्तपोषण करेंगे। कानून एक सुरक्षित डिजाइन की आवश्यकता है।␞Ya, mereka akan mendanai setengahnya. Hukum mengharuskan desain yang aman."),
+    line("Elimu", "Do we have to follow any special standards?", "", "Chúng ta có phải tuân theo tiêu chuẩn đặc biệt nào không?", "我们必须遵守什么特别的标准吗？␞क्या हमें कोई खास मानक मानने होंगे?␞Apakah kita harus mengikuti standar khusus?"),
+    line("Molly", "Yes. We must build a fence. Dogs are not allowed in the playground.", "", "Có. Chúng ta phải xây hàng rào. Chó không được vào sân chơi.", "是的。我们必须建围栏。游乐场里不允许带狗。␞हाँ. हमें एक बाड़ लगानी होगी. कुत्तों को खेल के मैदान में जाने की अनुमति नहीं है.␞Ya. Kita harus membangun pagar. Anjing tidak diizinkan masuk taman bermain."),
+    line("Elimu", "That's fair. A park will benefit everyone.", "", "Hợp lý. Công viên sẽ có lợi cho mọi người.", "很公平。公园会让每个人受益。␞यह उचित है. एक पार्क सभी को लाभ होगा.␞Itu adil. Taman akan bermanfaat bagi semua orang."),
+    line("Molly", "Right. We value families here. Now, please vote!", "", "Đúng vậy. Ở đây chúng ta coi trọng các gia đình. Giờ mời mọi người bỏ phiếu!", "没错。我们这里重视家庭。现在请投票！␞सही। हम यहाँ परिवारों को महत्व देते हैं। अब कृपया वोट दीजिए!␞Benar. Kami menghargai keluarga di sini. Sekarang, silakan memberi suara!"),
+    line("Elimu", "I vote yes! This is good for our society.", "", "Tôi bỏ phiếu đồng ý! Điều này tốt cho xã hội của chúng ta.", "我投赞成票！这对我们的社会有好处。␞मैं हां में वोट करता हूँ! यह हमारे समाज के लिए अच्छा है।␞Aku memilih ya! Ini baik untuk masyarakat kita.")
+  ],
+  chips: [
+    chip("We must do it.", { vi: "Chúng ta phải làm việc đó.", th: "我们必须做。␞हमें यह करना ही होगा।␞Kita harus melakukannya." }, 0),
+    chip("Do we have to pay?", { vi: "Chúng ta có phải trả tiền không?", th: "我们必须付钱吗？␞क्या हमें पैसे देने होंगे?␞Apakah kita harus membayar?" }, 1),
+    chip("It's not allowed.", { vi: "Điều đó không được phép.", th: "这是不允许的。␞इसकी अनुमति नहीं है।␞Itu tidak diizinkan." }, 2),
+    chip("I vote yes!", { vi: "Tôi bỏ phiếu đồng ý!", th: "我投赞成票！␞मैं हाँ में वोट देता हूँ!␞Aku memilih ya!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "We have to follow the rules.", vi: "Chúng ta phải tuân theo quy định.", th: "我们必须遵守规则。␞हमें नियमों का पालन करना है।␞Kita harus mengikuti aturan.", image: "" },
+    { hanzi: "You must wear a helmet.", vi: "Bạn phải đội mũ bảo hiểm.", th: "你必须戴头盔。␞आपको हेलमेट पहनना होगा।␞Kamu harus memakai helm.", image: "" }
+  ],
+  arrangeMid: { tokens: ["to", "we", "Do", "have", "pay"], answer: "Do we have to pay", pinyin: "", vi: "Chúng ta có phải trả tiền không?" },
+  arrangeEnd: { tokens: ["vote", "Please"], answer: "Please vote", pinyin: "", vi: "Mời mọi người bỏ phiếu!" },
+  },
+  "l1-32": {
+  lines: [
+    line("Yan", "Luke, help! My kitten isn't in her bed.", "", "Luke ơi, giúp với! Mèo con của mình không có trong ổ.", "卢克，帮帮我！我的小猫不在它的窝里。␞ल्यूक, मदद! मेरी बिल्ली उसके बिस्तर में नहीं है.␞Luke, tolong! Anak kucingku tidak ada di tempat tidurnya."),
+    line("Luke", "Don't worry. Is she under the table?", "", "Đừng lo. Nó có ở dưới bàn không?", "别担心。它在桌子下面吗？␞चिंता मत करो. क्या वह मेज के नीचे है?␞Jangan khawatir. Apakah dia di bawah meja?"),
+    line("Yan", "No. And she's not behind the flowers.", "", "Không. Và nó cũng không ở sau mấy chậu hoa.", "没有。它也不在花后面。␞नहीं. और वह फूलों के पीछे नहीं है.␞Tidak. Dan dia tidak ada di balik bunga."),
+    line("Luke", "Look! There are paw prints near the fence.", "", "Nhìn kìa! Có dấu chân ở gần hàng rào.", "看！篱笆附近有脚印。␞देखो, बाड़ के पास पांव के निशान हैं।␞Lihat! Ada jejak kaki di dekat pagar."),
+    line("Yan", "They go across the grass, toward the tree.", "", "Chúng đi băng qua bãi cỏ, về phía cái cây.", "它们穿过草地，朝那棵树去了。␞वे घास के पार पेड़ की ओर जाते हैं।␞Jejaknya melintasi rumput, menuju pohon."),
+    line("Luke", "There she is! She's on a branch, above our heads!", "", "Nó kia rồi! Nó ở trên cành cây, phía trên đầu chúng ta!", "它在那儿！它在树枝上，在我们头顶上！␞वह वहाँ है, वह हमारे सिर के ऊपर एक शाखा पर है!␞Itu dia! Dia di dahan, di atas kepala kita!"),
+    line("Yan", "Come down, little one! Jump into my arms!", "", "Xuống đây nào, bé con! Nhảy vào lòng chị đi!", "下来吧，小家伙！跳到我怀里来！␞नीचे आओ, छोटे! मेरी बाहों में कूदो!␞Turun, si kecil! Lompat ke pelukanku!"),
+    line("Luke", "She jumped off the branch! Good catch!", "", "Nó nhảy khỏi cành rồi! Bắt giỏi lắm!", "它从树枝上跳下来了！接得好！␞वह शाखा से कूद गया! अच्छा पकड़!␞Dia melompat dari dahan! Tangkapan bagus!")
+  ],
+  chips: [
+    chip("Where is it?", { vi: "Nó ở đâu?", th: "它在哪里？␞यह कहाँ है?␞Di mana itu?" }, 0),
+    chip("It's on the table.", { vi: "Nó ở trên bàn.", th: "它在桌子上。␞यह मेज़ पर है।␞Ada di atas meja." }, 1),
+    chip("It's under the bed.", { vi: "Nó ở dưới giường.", th: "它在床底下。␞यह बिस्तर के नीचे है।␞Ada di bawah tempat tidur." }, 2),
+    chip("It's behind you!", { vi: "Nó ở sau lưng bạn kìa!", th: "它在你后面！␞यह तुम्हारे पीछे है!␞Ada di belakangmu!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "The cat is under the table.", vi: "Con mèo ở dưới bàn.", th: "猫在桌子下面。␞- बिल्ली मेज के नीचे है।␞Kucing itu di bawah meja.", image: "" },
+    { hanzi: "The school is next to the park.", vi: "Trường học ở bên cạnh công viên.", th: "学校在公园旁边。␞स्कूल पार्क के बगल में है।␞Sekolah itu di samping taman.", image: "" }
+  ],
+  arrangeMid: { tokens: ["table", "under", "It's", "the"], answer: "It's under the table", pinyin: "", vi: "Nó ở dưới bàn." },
+  arrangeEnd: { tokens: ["street", "across", "Walk", "the"], answer: "Walk across the street", pinyin: "", vi: "Đi bộ băng qua đường." },
+  },
+  "l1-33": {
+  lines: [
+    line("Rosa", "Good morning! What can I do for you?", "", "Chào buổi sáng! Tôi có thể giúp gì cho cháu?", "早上好！我能为你做什么？␞गुड मॉर्निंग! मैं आपके लिए क्या कर सकता हूँ?␞Selamat pagi! Ada yang bisa saya bantu?"),
+    line("Thomas", "I lost my blue backpack, but I'm not certain where.", "", "Cháu làm mất ba lô màu xanh, nhưng cháu không chắc mất ở đâu.", "我丢了蓝色背包，但我不确定丢在哪里。␞मैंने अपना नीला बैकपैक खो दिया, लेकिन मुझे यकीन नहीं है कि कहाँ।␞Saya kehilangan ransel biru, tapi saya tidak yakin di mana."),
+    line("Rosa", "Don't worry. When did you last have it?", "", "Đừng lo. Lần cuối cháu thấy nó là khi nào?", "别担心。你最后一次拿着它是什么时候？␞चिंता मत करो. जब आप इसे आखिरी बार किया था?␞Jangan khawatir. Kapan terakhir kamu membawanya?"),
+    line("Thomas", "Maybe on the train. Perhaps it's still there.", "", "Có lẽ là trên tàu. Có thể nó vẫn còn ở đó.", "也许在火车上。或许它还在那里。␞शायद ट्रेन में. शायद यह अभी भी वहाँ है.␞Mungkin di kereta. Barangkali masih di sana."),
+    line("Rosa", "Which train? And how did you lose it?", "", "Chuyến tàu nào? Và cháu làm mất nó thế nào?", "哪趟火车？你是怎么丢的？␞किस ट्रेन और आप इसे कैसे खो दिया?␞Kereta yang mana? Dan bagaimana kamu kehilangannya?"),
+    line("Thomas", "The ten o'clock train. I probably left it on my seat.", "", "Chuyến tàu mười giờ. Có lẽ cháu để quên trên ghế.", "十点的火车。我很可能把它落在座位上了。␞दस बजे की ट्रेन. मैं शायद यह मेरी सीट पर छोड़ दिया.␞Kereta jam sepuluh. Mungkin sekali saya meninggalkannya di kursi."),
+    line("Rosa", "Let me check whether someone found it. Is this yours?", "", "Để cô kiểm tra xem có ai tìm thấy không. Cái này của cháu phải không?", "我查一下是否有人捡到了。这是你的吗？␞मैं देखती हूँ कि क्या किसी को यह मिला है। क्या यह तुम्हारा है?␞Saya periksa apakah ada yang menemukannya. Apakah ini punyamu?"),
+    line("Thomas", "Really? Yes, that's certainly mine! Thank you!", "", "Thật ạ? Vâng, đúng là của cháu rồi! Cảm ơn cô!", "真的吗？是的，那肯定是我的！谢谢！␞सच में? हाँ, यह पक्का मेरा ही है! धन्यवाद!␞Benarkah? Ya, itu pasti punya saya! Terima kasih!")
+  ],
+  chips: [
+    chip("What's this?", { vi: "Cái này là gì?", th: "这是什么？␞यह क्या है?␞Ini apa?" }, 0),
+    chip("Where are you?", { vi: "Bạn đang ở đâu?", th: "你在哪里？␞तुम कहाँ हो?␞Kamu di mana?" }, 1),
+    chip("Why not?", { vi: "Sao lại không?", th: "为什么不呢？␞क्यों नहीं?␞Kenapa tidak?" }, 2),
+    chip("Really?", { vi: "Thật sao?", th: "真的吗？␞सच में?␞Benarkah?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "What time is it?", vi: "Mấy giờ rồi?", th: "现在几点？␞क्या समय है?␞Jam berapa sekarang?", image: "" },
+    { hanzi: "Which way is the station?", vi: "Đường nào đến nhà ga?", th: "去车站走哪条路？␞स्टेशन किस तरफ है?␞Ke stasiun lewat jalan yang mana?", image: "" }
+  ],
+  arrangeMid: { tokens: ["lose", "did", "When", "you", "it"], answer: "When did you lose it", pinyin: "", vi: "Bạn làm mất nó khi nào?" },
+  arrangeEnd: { tokens: ["help", "can", "How", "I", "you"], answer: "How can I help you", pinyin: "", vi: "Tôi có thể giúp gì cho bạn?" },
+  },
+  "l1-34": {
+  lines: [
+    line("Neerja", "Welcome, Liam! We have a big job today: cookies for the school fair.", "", "Chào Liam! Hôm nay chúng ta có một việc lớn: làm bánh quy cho hội chợ trường.", "欢迎你，利亚姆！我们今天有个大任务：为学校义卖做饼干。␞स्वागत है, लियम! हम आज एक बड़ा काम है: स्कूल मेला के लिए कुकीज़.␞Selamat datang, Liam! Hari ini kita punya tugas besar: kue untuk bazar sekolah."),
+    line("Liam", "Great! Is this the recipe? Do we have any chocolate?", "", "Tuyệt! Đây là công thức phải không ạ? Mình có sô-cô-la không ạ?", "太好了！这是食谱吗？我们有巧克力吗？␞महान! क्या यह नुस्खा है? क्या हमारे पास कोई चॉकलेट है?␞Bagus! Apakah ini resepnya? Apa kita punya cokelat?"),
+    line("Neerja", "Yes, we have some. Put a spoon of it in each bowl.", "", "Có, chúng ta có một ít. Cho một thìa vào mỗi tô nhé.", "有，我们有一些。每个碗里放一勺。␞हाँ, हमारे पास कुछ है. प्रत्येक कटोरे में एक चम्मच डालें.␞Ya, kita punya sedikit. Masukkan satu sendok ke setiap mangkuk."),
+    line("Liam", "Both bowls? That's such a lot of chocolate!", "", "Cả hai tô ạ? Nhiều sô-cô-la quá!", "两个碗都放吗？巧克力真多啊！␞दोनों कटोरे? यह बहुत चॉकलेट है!␞Kedua mangkuk? Banyak sekali cokelatnya!"),
+    line("Neerja", "Every child loves chocolate. And the mixer turns itself off.", "", "Đứa trẻ nào cũng thích sô-cô-la. Còn máy trộn thì tự tắt.", "每个孩子都爱巧克力。而且搅拌机会自己关掉。␞हर बच्चे को चॉकलेट पसंद है और मिक्सर अपने आप बंद हो जाता है।␞Setiap anak suka cokelat. Dan mixer itu mati sendiri."),
+    line("Liam", "My brother wanted to bake them himself, but he's at football.", "", "Anh cháu muốn tự làm bánh, nhưng anh ấy đi đá bóng rồi.", "我哥哥想自己烤，但他去踢足球了。␞मेरे भाई उन्हें स्वयं पका करना चाहता था, लेकिन वह फुटबॉल में है.␞Kakakku ingin memanggangnya sendiri, tapi dia sedang main sepak bola."),
+    line("Neerja", "That's OK. At the fair, the kids can decorate them themselves.", "", "Không sao. Ở hội chợ, bọn trẻ có thể tự trang trí bánh.", "没关系。在义卖会上，孩子们可以自己装饰。␞यह ठीक है. मेले में, बच्चे उन्हें खुद सजा सकते हैं.␞Tidak apa-apa. Di bazar, anak-anak bisa menghiasnya sendiri."),
+    line("Liam", "They will love it! Look, we made all of them!", "", "Chúng sẽ thích lắm! Nhìn này, chúng ta làm xong hết rồi!", "他们会喜欢的！看，我们全都做好了！␞वे इसे प्यार करेंगे! देखो, हम उन सभी बनाया है!␞Mereka pasti suka! Lihat, kita sudah membuat semuanya!")
+  ],
+  chips: [
+    chip("This one, please.", { vi: "Cho tôi cái này.", th: "请给我这个。␞यह वाला, कृपया।␞Yang ini, tolong." }, 0),
+    chip("Do you have any?", { vi: "Bạn có cái nào không?", th: "你有吗？␞क्या तुम्हारे पास कुछ है?␞Kamu punya?" }, 1),
+    chip("I did it myself!", { vi: "Tôi tự làm đấy!", th: "我自己做的！␞मैंने खुद किया!␞Aku membuatnya sendiri!" }, 2),
+    chip("Both are good.", { vi: "Cả hai đều tốt.", th: "两个都好。␞दोनों अच्छे हैं।␞Keduanya bagus." }, 3)
+  ],
+  grammar: [
+    { hanzi: "These cookies are hot.", vi: "Những chiếc bánh quy này còn nóng.", th: "这些饼干很烫。␞ये कुकीज़ गर्म हैं।␞Kue-kue ini panas.", image: "" },
+    { hanzi: "Those trays are full.", vi: "Những khay kia đầy rồi.", th: "那些托盘满了。␞वे ट्रे भरे हुए हैं।␞Nampan-nampan itu penuh.", image: "" }
+  ],
+  arrangeMid: { tokens: ["chocolate", "have", "We", "some"], answer: "We have some chocolate", pinyin: "", vi: "Chúng ta có một ít sô-cô-la." },
+  arrangeEnd: { tokens: ["himself", "did", "He", "it"], answer: "He did it himself", pinyin: "", vi: "Cậu ấy tự làm việc đó." },
+  },
+  "l1-35": {
+  lines: [
+    line("Abeo", "It's raining, so we can't go kayaking.", "", "Trời mưa nên mình không đi chèo kayak được rồi.", "下雨了，所以我们不能去划皮划艇了。␞बारिश हो रही है, इसलिए हम कयाक पर नहीं जा सकते।␞Hujan, jadi kita tidak bisa main kayak."),
+    line("Leah", "Yes, but we can play cards or tell stories instead.", "", "Ừ, nhưng thay vào đó mình có thể chơi bài hoặc kể chuyện.", "是啊，但我们可以改为打牌或讲故事。␞हाँ, लेकिन हम इसके बजाय कार्ड खेल सकते हैं या कहानियां बता सकते हैं।␞Ya, tapi kita bisa main kartu atau bercerita sebagai gantinya."),
+    line("Abeo", "I'd rather go outside, although it's wet.", "", "Em thà ra ngoài còn hơn, mặc dù trời ướt.", "我宁愿出去，尽管外面很湿。␞मैं बाहर जाना पसंद करूँगा, हालाँकि बाहर गीला है।␞Aku lebih suka keluar, walaupun basah."),
+    line("Leah", "If the rain stops, we can go. However, the lake is cold now.", "", "Nếu mưa tạnh, mình có thể đi. Tuy nhiên, giờ hồ lạnh lắm.", "如果雨停了，我们就可以去。不过，现在湖水很冷。␞अगर बारिश रुक जाती है, तो हम जा सकते हैं। हालांकि, झील अब ठंडी है।␞Kalau hujan berhenti, kita bisa pergi. Namun, danaunya dingin sekarang."),
+    line("Abeo", "It's colder than yesterday because of the wind.", "", "Hôm nay lạnh hơn hôm qua vì có gió.", "因为有风，今天比昨天冷。␞हवा के कारण कल की तुलना में यह अधिक ठंडा है।␞Hari ini lebih dingin daripada kemarin karena angin."),
+    line("Leah", "Look! The tent door opened of its own accord!", "", "Nhìn kìa! Cửa lều tự mở ra!", "看！帐篷门自己开了！␞देखो, तम्बू का दरवाजा खुद ही खुल गया!␞Lihat! Pintu tenda terbuka dengan sendirinya!"),
+    line("Abeo", "It's just the wind! We can either wait or make hot chocolate.", "", "Chỉ là gió thôi mà! Mình có thể chờ hoặc pha sô-cô-la nóng.", "只是风而已！我们可以等，或者做热巧克力。␞हम या तो इंतजार कर सकते हैं या गर्म चॉकलेट बना सकते हैं।␞Itu cuma angin! Kita bisa menunggu atau membuat cokelat panas."),
+    line("Leah", "Hot chocolate, as you say! Though it's grey, it's a great day.", "", "Sô-cô-la nóng, như em nói! Dù trời xám, hôm nay vẫn tuyệt.", "就照你说的，喝热巧克力！虽然天灰蒙蒙的，今天还是很棒。␞गर्म चॉकलेट, जैसा कि आप कहते हैं! हालांकि यह ग्रे है, यह एक महान दिन है.␞Cokelat panas, seperti katamu! Meskipun mendung, hari ini tetap hebat.")
+  ],
+  chips: [
+    chip("Tea or coffee?", { vi: "Trà hay cà phê?", th: "茶还是咖啡？␞चाय या कॉफ़ी?␞Teh atau kopi?" }, 0),
+    chip("I'd rather not.", { vi: "Tôi không muốn đâu.", th: "我宁愿不要。␞मैं नहीं चाहूँगा।␞Aku lebih suka tidak." }, 1),
+    chip("Because I'm tired.", { vi: "Vì tôi mệt.", th: "因为我累了。␞क्योंकि मैं थका हूँ।␞Karena aku lelah." }, 2),
+    chip("If you want.", { vi: "Nếu bạn muốn.", th: "如果你想的话。␞अगर तुम चाहो।␞Kalau kamu mau." }, 3)
+  ],
+  grammar: [
+    { hanzi: "I like swimming, but the water is cold.", vi: "Tôi thích bơi, nhưng nước lạnh.", th: "我喜欢游泳，但是水很冷。␞मुझे तैरना पसंद है, लेकिन पानी ठंडा है।␞Aku suka berenang, tapi airnya dingin.", image: "" },
+    { hanzi: "We stayed in the tent because it was raining.", vi: "Chúng tôi ở trong lều vì trời mưa.", th: "因为下雨，我们待在帐篷里。␞बारिश होने के कारण हम तम्बू में रहे।␞Kami tetap di tenda karena hujan.", image: "" }
+  ],
+  arrangeMid: { tokens: ["wind", "of", "cold", "I'm", "because", "the"], answer: "I'm cold because of the wind", pinyin: "", vi: "Tôi lạnh vì gió." },
+  arrangeEnd: { tokens: ["can", "stops", "the", "If", "rain", "we", "go"], answer: "If the rain stops we can go", pinyin: "", vi: "Nếu mưa tạnh, chúng ta có thể đi." },
+  },
+  "l1-36": {
+  lines: [
+    line("Ryan", "Hi, Ana! Welcome to your first lesson. Can you swim?", "", "Chào Ana! Chào mừng em đến buổi học đầu tiên. Em biết bơi không?", "你好，安娜！欢迎来上第一节课。你会游泳吗？␞हाय,, आपका स्वागत है अपने पहले सबक के के लिए. आप तैरना कर सकते हैं?␞Hai, Ana! Selamat datang di pelajaran pertamamu. Kamu bisa berenang?"),
+    line("Ana", "Not really. I couldn't swim last year. Would you help me?", "", "Không hẳn ạ. Năm ngoái em không bơi được. Anh giúp em nhé?", "不太会。去年我不会游。你能帮我吗？␞वास्तव में नहीं. मैं पिछले साल तैर नहीं सकता था. क्या आप मेरी मदद करेंगे?␞Belum terlalu. Tahun lalu aku tidak bisa berenang. Maukah kamu membantuku?"),
+    line("Ryan", "Of course! First, you must wear your goggles. Let me help.", "", "Tất nhiên rồi! Trước tiên, em phải đeo kính bơi. Để anh giúp.", "当然！首先，你必须戴上泳镜。我来帮你。␞बेशक. पहले, आप अपनी चश्मा पहनना होगा. मुझे मदद करने दो.␞Tentu! Pertama, kamu harus memakai kacamata renang. Biar aku bantu."),
+    line("Ana", "May I stay in the shallow end? The deep end might be scary.", "", "Em ở chỗ nông được không ạ? Chỗ sâu có thể đáng sợ lắm.", "我可以待在浅水区吗？深水区可能很吓人。␞मैं उथले अंत में रह सकता है? ग गहरे अंत डरावना हो सकता है.␞Bolehkah aku di bagian dangkal? Bagian dalam mungkin menakutkan."),
+    line("Ryan", "Yes. You should remain near the wall today.", "", "Được. Hôm nay em nên ở gần thành bể.", "可以。今天你应该待在池边附近。␞हाँ. तुम आज दीवार के पास रहना चाहिए.␞Ya. Hari ini kamu sebaiknya tetap dekat dinding."),
+    line("Ana", "Will I become a good swimmer one day?", "", "Một ngày nào đó em sẽ thành người bơi giỏi chứ ạ?", "有一天我会成为游泳好手吗？␞क्या मैं एक दिन अच्छा तैरने वाला बनूँगा?␞Apakah suatu hari aku akan menjadi perenang yang hebat?"),
+    line("Ryan", "Very likely! Just be brave and kick your legs.", "", "Rất có khả năng! Cứ dũng cảm và đạp chân nhé.", "很有可能！勇敢一点，踢腿就行。␞बस बहादुर हो जाओ और अपने पैरों को लात मारो।␞Kemungkinan besar! Berani saja dan tendang kakimu."),
+    line("Ana", "Look! I can do it! I'm swimming!", "", "Nhìn này! Em làm được rồi! Em đang bơi!", "看！我能做到！我在游泳！␞देखो, मैं इसे कर सकते हैं! मैं तैर रहा हूँ!␞Lihat! Aku bisa! Aku berenang!")
+  ],
+  chips: [
+    chip("Can I try?", { vi: "Tôi thử được không?", th: "我可以试试吗？␞क्या मैं कोशिश कर सकता हूँ?␞Boleh aku coba?" }, 0),
+    chip("You should rest.", { vi: "Bạn nên nghỉ ngơi.", th: "你应该休息。␞तुम्हें आराम करना चाहिए।␞Kamu sebaiknya istirahat." }, 1),
+    chip("I must go.", { vi: "Tôi phải đi rồi.", th: "我得走了。␞मुझे जाना होगा।␞Aku harus pergi." }, 2),
+    chip("Let me help.", { vi: "Để tôi giúp.", th: "让我来帮忙。␞मुझे मदद करने दो।␞Biar aku bantu." }, 3)
+  ],
+  grammar: [
+    { hanzi: "You must not run near the pool.", vi: "Không được chạy gần bể bơi.", th: "泳池边不准跑。␞आपको पूल के पास नहीं दौड़ना चाहिए।␞Jangan berlari di dekat kolam.", image: "" },
+    { hanzi: "Could you help me, please?", vi: "Bạn có thể giúp tôi không?", th: "你能帮我一下吗？␞क्या आप मेरी मदद कर सकते हैं, कृपया?␞Bisakah kamu membantuku?", image: "" }
+  ],
+  arrangeMid: { tokens: ["wall", "near", "should", "You", "stay", "the"], answer: "You should stay near the wall", pinyin: "", vi: "Bạn nên ở gần thành bể." },
+  arrangeEnd: { tokens: ["cold", "might", "It", "be"], answer: "It might be cold", pinyin: "", vi: "Nước có thể lạnh." },
+  },
+  "l1-37": {
+  lines: [
+    line("Dr. Prabhat", "Hello, James! How often do you brush your teeth?", "", "Chào James! Cháu đánh răng bao lâu một lần?", "你好，詹姆斯！你多久刷一次牙？␞हेलो, जेम्स! आप कितनी बार अपने दांतों को ब्रश करते हैं?␞Halo, James! Seberapa sering kamu menyikat gigi?"),
+    line("James", "I always brush in the morning, and I usually brush at night too.", "", "Cháu luôn đánh răng buổi sáng, và thường đánh cả buổi tối nữa.", "我总是早上刷牙，晚上通常也刷。␞मैं हमेशा सुबह ब्रश करता हूँ, और मैं आमतौर पर रात में भी ब्रश करता हूँ।␞Aku selalu menyikat gigi di pagi hari, dan biasanya juga di malam hari."),
+    line("Dr. Prabhat", "Good. Do you often eat sweets? Do you ever drink soda?", "", "Tốt lắm. Cháu có hay ăn kẹo không? Có bao giờ uống nước ngọt có ga không?", "很好。你经常吃糖吗？你喝过汽水吗？␞अच्छा. क्या आप अक्सर मिठाई खाते हैं? क्या आप कभी सोडा पीते हैं?␞Bagus. Apakah kamu sering makan permen? Apakah kamu pernah minum soda?"),
+    line("James", "Sometimes. I eat chocolate once a week, especially on Sundays.", "", "Thỉnh thoảng ạ. Cháu ăn sô-cô-la mỗi tuần một lần, nhất là vào Chủ nhật.", "有时候。我每周吃一次巧克力，尤其是星期天。␞कभी-कभी. मैं सप्ताह में एक बार चॉकलेट खाता हूँ, खासकर रविवार को.␞Kadang-kadang. Aku makan cokelat seminggu sekali, terutama hari Minggu."),
+    line("Dr. Prabhat", "Do you still have pain in this tooth? Or is it gone yet?", "", "Cháu vẫn còn đau cái răng này không? Hay hết đau chưa?", "这颗牙还疼吗？还是已经好了？␞क्या आपको अभी भी इस दांत में दर्द है? या यह पहले ही चला गया है?␞Apakah gigi ini masih sakit? Atau sudah hilang?"),
+    line("James", "It's already gone. And I never drink soda now.", "", "Hết rồi ạ. Giờ cháu cũng không bao giờ uống nước ngọt có ga nữa.", "已经不疼了。而且我现在从不喝汽水。␞यह पहले से ही चला गया है. और मैं अब सोडा नहीं पीता.␞Sudah hilang. Dan sekarang aku tidak pernah minum soda."),
+    line("Dr. Prabhat", "Excellent! Your teeth are even cleaner than last time. Just one small spot.", "", "Tuyệt vời! Răng cháu còn sạch hơn lần trước. Chỉ có một vết nhỏ thôi.", "太好了！你的牙比上次还干净。只有一个小斑点。␞बहुत ही बढ़िया. आपके दाँत पिछली बार की तुलना में और भी स्वच्छ हैं. सिर्फ एक छोटा सा धब्बा.␞Hebat! Gigimu bahkan lebih bersih daripada terakhir kali. Hanya satu bintik kecil."),
+    line("James", "Only one? Great! I'll also floss every day. See you again!", "", "Chỉ một thôi ạ? Tuyệt! Cháu cũng sẽ dùng chỉ nha khoa mỗi ngày. Hẹn gặp lại bác sĩ!", "只有一个？太好了！我也会每天用牙线。再见！␞सिर्फ़ एक? बढ़िया! मैं रोज़ फ़्लॉस भी करूँगा। फिर मिलेंगे!␞Cuma satu? Bagus! Aku juga akan pakai benang gigi setiap hari. Sampai jumpa lagi!")
+  ],
+  chips: [
+    chip("How often?", { vi: "Bao lâu một lần?", th: "多久一次？␞कितनी बार?␞Seberapa sering?" }, 0),
+    chip("Not yet.", { vi: "Chưa.", th: "还没有。␞अभी नहीं।␞Belum." }, 1),
+    chip("Never again!", { vi: "Không bao giờ nữa!", th: "再也不了！␞फिर कभी नहीं!␞Tidak akan lagi!" }, 2),
+    chip("Sometimes.", { vi: "Thỉnh thoảng.", th: "有时候。␞कभी-कभी।␞Kadang-kadang." }, 3)
+  ],
+  grammar: [
+    { hanzi: "I brush my teeth twice a day.", vi: "Tôi đánh răng hai lần một ngày.", th: "我每天刷两次牙。␞मैं दिन में दो बार अपने दांतों को ब्रश करता हूँ।␞Aku menyikat gigi dua kali sehari.", image: "" },
+    { hanzi: "She is usually at home on Sundays.", vi: "Chủ nhật cô ấy thường ở nhà.", th: "她星期天通常在家。␞वह आमतौर पर रविवार को घर पर होती है।␞Dia biasanya di rumah pada hari Minggu.", image: "" }
+  ],
+  arrangeMid: { tokens: ["morning", "in", "always", "I", "brush", "the"], answer: "I always brush in the morning", pinyin: "", vi: "Tôi luôn đánh răng vào buổi sáng." },
+  arrangeEnd: { tokens: ["soda", "never", "I", "drink"], answer: "I never drink soda", pinyin: "", vi: "Tôi không bao giờ uống nước ngọt có ga." },
+  },
+  "l1-38": {
+  lines: [
+    line("Luna", "Chilemba, we need a plan. Fewer customers are coming.", "", "Chilemba, chúng ta cần một kế hoạch. Khách đến ít hơn rồi.", "奇伦巴，我们需要一个计划。来的客人越来越少了。␞Chilemba, हम एक योजना की जरूरत है. कम ग्राहकों आ रहे हैं.␞Chilemba, kita butuh rencana. Pelanggan makin sedikit."),
+    line("Chilemba", "I suggest a new approach. Let's improve the menu.", "", "Tôi đề nghị một cách làm mới. Hãy cải thiện thực đơn.", "我建议换个新方法。我们改进一下菜单吧。␞मैं एक नया दृष्टिकोण सुझाता हूँ. चलो मेनू में सुधार करते हैं.␞Aku menyarankan pendekatan baru. Ayo perbaiki menunya."),
+    line("Luna", "Good idea. What is the main problem?", "", "Ý hay đấy. Vấn đề chính là gì?", "好主意。主要问题是什么？␞अच्छा विचार. मुख्य समस्या क्या है?␞Ide bagus. Apa masalah utamanya?"),
+    line("Chilemba", "Our soup is good, but the menu doesn't include any vegetarian dishes.", "", "Nước dùng của mình ngon, nhưng thực đơn không có món chay nào.", "我们的汤很好喝，但菜单里没有任何素菜。␞हमारा सूप अच्छा है, लेकिन मेनू मेन में कोई शाकाहारी व्यंजन शामिल नहीं है।␞Kuah kita enak, tapi menunya tidak termasuk hidangan vegetarian."),
+    line("Luna", "That's an important point. Is it possible to add two this week?", "", "Đó là điểm quan trọng. Tuần này có thể thêm hai món không?", "这一点很重要。这周能加两道吗？␞यह एक महत्वपूर्ण बिंदु है. क्या इस सप्ताह दो जोड़ना संभव है?␞Itu poin penting. Mungkinkah menambah dua minggu ini?"),
+    line("Chilemba", "Yes! I have one particular recipe: spicy tofu noodles.", "", "Được chứ! Tôi có một công thức đặc biệt: mì đậu phụ cay.", "可以！我有一个特别的食谱：麻辣豆腐面。␞हाँ! मेरे पास एक विशेष नुस्खा हैः मसालेदार टोफू नूडल्स।␞Bisa! Aku punya satu resep khusus: mi tahu pedas."),
+    line("Luna", "Delicious! I've decided. This is our opportunity. Let's take action today!", "", "Ngon quá! Tôi quyết định rồi. Đây là cơ hội của chúng ta. Hãy hành động ngay hôm nay!", "太好吃了！我决定了。这是我们的机会。今天就行动吧！␞स्वादिष्ट! मैंने फैसला किया है. यह हमारा अवसर है. चलो आज कार्रवाई करते हैं!␞Enak sekali! Aku sudah memutuskan. Ini kesempatan kita. Ayo bertindak hari ini!"),
+    line("Chilemba", "Great decision! Next month we'll see the results.", "", "Quyết định tuyệt vời! Tháng sau chúng ta sẽ thấy kết quả.", "好决定！下个月我们就能看到结果。␞अच्छा फ़ैसला! अगले महीने हम परिणाम देखेंगे।␞Keputusan hebat! Bulan depan kita akan melihat hasilnya.")
+  ],
+  chips: [
+    chip("I've decided.", { vi: "Tôi quyết định rồi.", th: "我决定了。␞मैंने तय कर लिया है।␞Aku sudah memutuskan." }, 0),
+    chip("Good idea!", { vi: "Ý hay đấy!", th: "好主意！␞अच्छा विचार!␞Ide bagus!" }, 1),
+    chip("What's the plan?", { vi: "Kế hoạch là gì?", th: "计划是什么？␞योजना क्या है?␞Apa rencananya?" }, 2),
+    chip("Is it possible?", { vi: "Có thể không?", th: "可能吗？␞क्या यह संभव है?␞Apakah mungkin?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "I'm going to visit my grandma.", vi: "Tôi sẽ đi thăm bà.", th: "我要去看奶奶。␞मैं अपनी दादाजी से मिलने जा रहा हूँ।␞Aku akan mengunjungi nenek.", image: "" },
+    { hanzi: "They decided to stay home.", vi: "Họ quyết định ở nhà.", th: "他们决定待在家里。␞उन्होंने घर पर रहने का फैसला किया।␞Mereka memutuskan untuk tinggal di rumah.", image: "" }
+  ],
+  arrangeMid: { tokens: ["try", "decided", "I've", "to", "it"], answer: "I've decided to try it", pinyin: "", vi: "Tôi đã quyết định thử nó." },
+  arrangeEnd: { tokens: ["it", "Is", "possible"], answer: "Is it possible", pinyin: "", vi: "Điều đó có thể không?" },
+  },
+  "l1-39": {
+  lines: [
+    line("Libby", "Come on, Andrew! You're almost there!", "", "Cố lên, Andrew! Sắp tới rồi!", "加油，安德鲁！你快到了！␞चलो, एंड्रय, तुम लगभग वहाँ हो!␞Ayo, Andrew! Kamu hampir sampai!"),
+    line("Andrew", "My legs want to stop! How much further?", "", "Chân tôi muốn dừng lại rồi! Còn bao xa nữa?", "我的腿想停下来了！还有多远？␞मेरे पैर रुकना चाहते हैं! कितना आगे है?␞Kakiku ingin berhenti! Masih berapa jauh lagi?"),
+    line("Libby", "Only one kilometre. Don't reduce your speed. Continue!", "", "Chỉ một ki-lô-mét thôi. Đừng giảm tốc độ. Tiếp tục đi!", "只剩一公里了。别减速。继续！␞बस एक किलोमीटर। अपनी रफ़्तार कम मत करो। चलते रहो!␞Hanya satu kilometer. Jangan kurangi kecepatanmu. Terus!"),
+    line("Andrew", "I started too fast when the race began!", "", "Tôi đã xuất phát quá nhanh lúc cuộc đua bắt đầu!", "比赛开始的时候我跑得太快了！␞जब दौड़ शुरू हुई, तब मैं बहुत तेजी से चला गया था!␞Aku mulai terlalu cepat waktu lomba dimulai!"),
+    line("Libby", "Change your breathing and increase your speed. The time limit is four hours!", "", "Đổi nhịp thở và tăng tốc lên. Thời gian giới hạn là bốn tiếng!", "调整呼吸，加快速度。时间限制是四个小时！␞अपनी सांस को बदलें और अपनी गति बढ़ाएँ. समय सीमा चार घंटे है!␞Ubah napasmu dan tambah kecepatanmu. Batas waktunya empat jam!"),
+    line("Andrew", "I can see the end of the race!", "", "Tôi thấy đích rồi!", "我看到终点了！␞मैं दौड़ का अंत देख सकता हूँ!␞Aku bisa melihat garis akhir lomba!"),
+    line("Libby", "Keep going! Don't stop now!", "", "Cứ tiếp tục! Đừng dừng lại lúc này!", "继续跑！现在别停！␞आगे बढ़ो, अब मत रुको!␞Terus! Jangan berhenti sekarang!"),
+    line("Andrew", "I did it! I finally completed my first marathon!", "", "Tôi làm được rồi! Cuối cùng tôi đã hoàn thành cuộc marathon đầu tiên!", "我做到了！我终于跑完了我的第一场马拉松！␞मैंने यह किया! मैंने आखिरकार अपना पहला मैराथन पूरा किया!␞Aku berhasil! Akhirnya aku menyelesaikan maraton pertamaku!")
+  ],
+  chips: [
+    chip("Let's start!", { vi: "Bắt đầu thôi!", th: "我们开始吧！␞चलो शुरू करें!␞Ayo mulai!" }, 0),
+    chip("Don't stop!", { vi: "Đừng dừng lại!", th: "别停！␞रुको मत!␞Jangan berhenti!" }, 1),
+    chip("Almost there!", { vi: "Sắp tới rồi!", th: "快到了！␞बस पहुँचने वाले हैं!␞Hampir sampai!" }, 2),
+    chip("Finally!", { vi: "Cuối cùng cũng xong!", th: "终于！␞आख़िरकार!␞Akhirnya!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "She started learning the piano.", vi: "Cô ấy bắt đầu học piano.", th: "她开始学钢琴了。␞उसने पियानो सीखना शुरू कर दिया।␞Dia mulai belajar piano.", image: "" },
+    { hanzi: "Keep trying!", vi: "Cứ tiếp tục cố gắng nhé!", th: "继续努力！␞कोशिश करते रहो!␞Terus mencoba!", image: "" }
+  ],
+  arrangeMid: { tokens: ["rain", "started", "It", "to"], answer: "It started to rain", pinyin: "", vi: "Trời bắt đầu mưa." },
+  arrangeEnd: { tokens: ["finally", "I", "finished"], answer: "I finally finished", pinyin: "", vi: "Cuối cùng tôi cũng xong." },
+  },
+  "l1-40": {
+  lines: [
+    line("Grandpa Roger", "Welcome home, Maisie! How was your day?", "", "Chào mừng cháu về nhà, Maisie! Hôm nay thế nào?", "欢迎回家，梅茜！今天过得怎么样？␞घर में स्वागत है, Maisie! आपका दिन कैसा रहा?␞Selamat datang di rumah, Maisie! Bagaimana harimu?"),
+    line("Maisie", "Long! I got up early and wore my new uniform.", "", "Dài lắm ạ! Cháu dậy sớm và mặc bộ đồng phục mới.", "好长的一天！我起得很早，还穿了新校服。␞मैं जल्दी उठकर अपनी नई वर्दी पहनने लगा।␞Panjang! Aku bangun pagi dan memakai seragam baruku."),
+    line("Grandpa Roger", "Very smart! Was school easy or difficult?", "", "Trông bảnh lắm! Ở trường dễ hay khó?", "真精神！学校的课简单还是难？␞बहुत चालाक! क्या स्कूल आसान था या कठिन?␞Rapi sekali! Sekolahnya mudah atau sulit?"),
+    line("Maisie", "Maths was difficult, but English was easy. We read a great story.", "", "Toán thì khó, nhưng tiếng Anh thì dễ. Bọn cháu đọc một câu chuyện rất hay.", "数学很难，但英语很简单。我们读了一个很棒的故事。␞गणित कठिन था, लेकिन अंग्रेजी आसान थी। हमने एक शानदार कहानी पढ़ी।␞Matematika sulit, tapi bahasa Inggris mudah. Kami membaca cerita yang bagus."),
+    line("Grandpa Roger", "Wonderful! But why are you so late?", "", "Tuyệt quá! Nhưng sao cháu về muộn thế?", "太好了！可你为什么这么晚才回来？␞लेकिन आप इतनी देर क्यों कर रहे हैं?␞Bagus sekali! Tapi kenapa kamu pulang terlambat?"),
+    line("Maisie", "I had to wait for the bus for thirty minutes!", "", "Cháu phải chờ xe buýt ba mươi phút ạ!", "我等公交车等了三十分钟！␞मुझे तीस मिनट तक बस का इंतज़ार करना पड़ा!␞Aku harus menunggu bus selama tiga puluh menit!"),
+    line("Grandpa Roger", "Oh dear! Now have a rest. Here is some hot soup.", "", "Ôi trời! Giờ nghỉ ngơi đi. Súp nóng đây.", "哎呀！现在休息一下吧。这是热汤。␞अब आराम करो. यहाँ कुछ गर्म सूप है.␞Aduh! Sekarang istirahatlah. Ini sup panas."),
+    line("Maisie", "Thanks, Grandpa! It was a good experience. I love my new school!", "", "Cảm ơn ông! Hôm nay là một trải nghiệm tốt. Cháu thích trường mới lắm!", "谢谢爷爷！今天是一次很好的经历。我喜欢我的新学校！␞धन्यवाद, दादाजी! यह एक अच्छा अनुभव था। मुझे अपना नया स्कूल प्यार है!␞Terima kasih, Kek! Itu pengalaman yang baik. Aku suka sekolah baruku!")
+  ],
+  chips: [
+    chip("I'm home!", { vi: "Con về rồi!", th: "我回来了！␞मैं घर आ गया!␞Aku pulang!" }, 0),
+    chip("Sorry I'm late.", { vi: "Xin lỗi, tôi đến muộn.", th: "抱歉，我迟到了。␞देर के लिए माफ़ी।␞Maaf aku terlambat." }, 1),
+    chip("Wait for me!", { vi: "Chờ tôi với!", th: "等等我！␞मेरा इंतज़ार करो!␞Tunggu aku!" }, 2),
+    chip("That's easy!", { vi: "Dễ mà!", th: "那很简单！␞यह आसान है!␞Itu mudah!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "He has breakfast at seven.", vi: "Anh ấy ăn sáng lúc bảy giờ.", th: "他七点吃早饭。␞सात बजे पर उसका नाश्ता होता है।␞Dia sarapan jam tujuh.", image: "" },
+    { hanzi: "I do my homework in the evening.", vi: "Tôi làm bài tập vào buổi tối.", th: "我晚上做作业。␞मैं शाम को अपना होमवर्क करता हूँ।␞Aku mengerjakan PR di malam hari.", image: "" }
+  ],
+  arrangeMid: { tokens: ["to", "you", "time", "What", "do", "go", "school"], answer: "What time do you go to school", pinyin: "", vi: "Bạn đi học lúc mấy giờ?" },
+  arrangeEnd: { tokens: ["at", "go", "I", "home", "four"], answer: "I go home at four", pinyin: "", vi: "Tôi về nhà lúc bốn giờ." },
+  },
+  "l2-01": {
+  lines: [
+    line("Sofia", "Daniel, welcome! Everyone, this is my friend Daniel.", "", "Daniel, chào mừng anh! Mọi người ơi, đây là bạn tôi, Daniel.", "丹尼尔，欢迎！大家好，这是我的朋友丹尼尔。␞सभी, यह मेरा दोस्त डैनियल है।␞Daniel, selamat datang! Semuanya, ini temanku Daniel."),
+    line("Daniel", "Hi! Wow, that's a lot of relatives. Who is everybody?", "", "Chào! Ồ, đông họ hàng quá. Mọi người là ai vậy?", "你好！哇，好多亲戚啊。他们都是谁？␞हाय! वाह, कि रिश्तेदारों की एक बहुत है. कौन हर कोई है?␞Hai! Wah, banyak sekali kerabatmu. Siapa saja mereka?"),
+    line("Sofia", "That's my brother and his wife. The baby is their son.", "", "Đó là anh trai tôi và vợ anh ấy. Em bé là con trai họ.", "那是我哥哥和他妻子。那个宝宝是他们的儿子。␞यह मेरे भाई और उनकी पत्नी है.␞Itu kakakku dan istrinya. Bayi itu anak laki-laki mereka."),
+    line("Daniel", "So cute! And the lady with the cake?", "", "Dễ thương quá! Còn quý bà với chiếc bánh kia?", "好可爱！那位拿着蛋糕的女士呢？␞और केक के साथ महिला?␞Lucu sekali! Lalu wanita dengan kue itu?"),
+    line("Sofia", "That's Grandma. She made the cake herself!", "", "Đó là bà tôi. Bà tự làm bánh đấy!", "那是我奶奶。蛋糕是她自己做的！␞यह दादी है. उसने खुद के लिए केक बनाया!␞Itu Nenek. Dia membuat kuenya sendiri!"),
+    line("Daniel", "Amazing. How long is her marriage?", "", "Tuyệt thật. Bà kết hôn bao lâu rồi?", "太厉害了。她结婚多久了？␞आश्चर्यजनक. उसकी शादी कितनी देर तक है?␞Hebat. Sudah berapa lama pernikahannya?"),
+    line("Sofia", "Fifty years. Three generations are here today.", "", "Năm mươi năm. Hôm nay có ba thế hệ ở đây.", "五十年了。今天三代人都在这里。␞पचास साल। आज यहाँ तीन पीढ़ियाँ मौजूद हैं।␞Lima puluh tahun. Hari ini tiga generasi ada di sini."),
+    line("Daniel", "Happy birthday, Grandma! Somebody take a photo of everyone!", "", "Chúc mừng sinh nhật bà! Ai đó chụp ảnh cả nhà đi!", "奶奶生日快乐！谁来给大家拍张照吧！␞जन्मदिन मुबारक हो, दादी! कोई सबकी तस्वीर ले लो!␞Selamat ulang tahun, Nenek! Seseorang, foto semua orang!")
+  ],
+  chips: [
+    chip("This is my brother.", { vi: "Đây là anh trai tôi.", th: "这是我哥哥。␞यह मेरा भाई है।␞Ini kakakku." }, 0),
+    chip("Help yourself!", { vi: "Cứ tự nhiên nhé!", th: "请随便吃！␞खुद ले लीजिए!␞Silakan ambil sendiri!" }, 1),
+    chip("Enjoy yourself!", { vi: "Chúc vui vẻ!", th: "玩得开心！␞मज़े करो!␞Selamat bersenang-senang!" }, 2),
+    chip("Hi, everyone!", { vi: "Chào mọi người!", th: "大家好！␞सबको नमस्ते!␞Hai, semuanya!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "He taught himself English.", vi: "Anh ấy tự học tiếng Anh.", th: "他自学了英语。␞उसने खुद ही अंग्रेजी सीखी।␞Dia belajar bahasa Inggris sendiri.", image: "" },
+    { hanzi: "Did you cook this yourself?", vi: "Bạn tự nấu món này à?", th: "这是你自己做的吗？␞क्या तुमने इसे स्वयं पकाया है?␞Kamu masak ini sendiri?", image: "" }
+  ],
+  arrangeMid: { tokens: ["his", "brother", "is", "This", "my", "and", "wife"], answer: "This is my brother and his wife", pinyin: "", vi: "Đây là anh trai tôi và vợ anh ấy." },
+  arrangeEnd: { tokens: ["guy", "a", "daughter", "Their", "married", "nice"], answer: "Their daughter married a nice guy", pinyin: "", vi: "Con gái họ cưới một anh chàng tốt." },
+  },
+  "l2-02": {
+  lines: [
+    line("Mrs Clara", "Welcome to your new flat, Wayne! Here are your keys.", "", "Chào mừng cháu đến căn hộ mới, Wayne! Chìa khóa của cháu đây.", "欢迎来到你的新公寓，韦恩！这是你的钥匙。␞अपने नए अपार्टमेंट में आपका स्वागत है, वेन! यहाँ अपनी चाबी है.␞Selamat datang di apartemen barumu, Wayne! Ini kuncimu."),
+    line("Wayne", "Thank you! Wow, there's a big window!", "", "Cảm ơn bác! Ồ, có cửa sổ to quá!", "谢谢！哇，有一扇大窗户！␞वाह, वहाँ एक बड़ी खिड़की है!␞Terima kasih! Wah, ada jendela besar!"),
+    line("Mrs Clara", "Yes, and there's a little garden on the balcony.", "", "Ừ, và ngoài ban công còn có một khu vườn nhỏ.", "是的，阳台上还有一个小花园。␞हाँ, और वहाँ बालकनी पर एक छोटा सा बगीचा है.␞Ya, dan ada taman kecil di balkon."),
+    line("Wayne", "Lovely. Where can I put all my stuff?", "", "Đẹp quá. Cháu để đồ đạc ở đâu được ạ?", "真好。我所有的东西可以放哪儿？␞सुंदर. मैं अपने सारे सामान कहाँ रख सकता हूँ?␞Indah sekali. Di mana aku bisa menaruh semua barangku?"),
+    line("Mrs Clara", "The boxes can go in that corner, by the wall.", "", "Mấy cái thùng để ở góc kia, cạnh tường nhé.", "箱子可以放在那个角落，靠墙。␞बॉक्स उस कोने में जा सकते हैं, दीवार के पास।␞Kardusnya bisa di pojok itu, dekat dinding."),
+    line("Wayne", "The bed is a bit old. Is it OK?", "", "Cái giường hơi cũ. Có ổn không ạ?", "床有点旧。没问题吗？␞बिस्तर थोड़ा पुराना है। क्या यह ठीक है?␞Tempat tidurnya agak tua. Apa tidak apa-apa?"),
+    line("Mrs Clara", "Don't worry, I'll fix it this week. It's my property.", "", "Đừng lo, bác sẽ sửa trong tuần này. Đây là nhà của bác mà.", "别担心，我这周会修好。这是我的房子。␞चिंता मत करो, मैं इस सप्ताह इसे ठीक कर देंगे. यह मेरी संपत्ति है.␞Jangan khawatir, aku akan memperbaikinya minggu ini. Ini propertiku."),
+    line("Wayne", "Great! First I'll clean the floor, then hang my pictures.", "", "Tuyệt! Trước tiên cháu sẽ lau sàn, rồi treo tranh.", "太好了！我先拖地，然后挂我的画。␞बढ़िया! पहले मैं फ़र्श साफ़ करूँगा, फिर अपनी तस्वीरें टाँगूँगा।␞Bagus! Pertama aku akan membersihkan lantai, lalu menggantung lukisanku.")
+  ],
+  chips: [
+    chip("Welcome home!", { vi: "Chào mừng về nhà!", th: "欢迎回家！␞घर में स्वागत है!␞Selamat datang di rumah!" }, 0),
+    chip("Take a seat.", { vi: "Mời ngồi.", th: "请坐。␞बैठिए।␞Silakan duduk." }, 1),
+    chip("Where's the key?", { vi: "Chìa khóa đâu rồi?", th: "钥匙在哪儿？␞चाबी कहाँ है?␞Di mana kuncinya?" }, 2),
+    chip("Can you fix it?", { vi: "Bạn sửa được không?", th: "你能修好吗？␞क्या आप इसे ठीक कर सकते हैं?␞Bisakah kamu memperbaikinya?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "There is a garden behind the house.", vi: "Có một khu vườn phía sau nhà.", th: "房子后面有一个花园。␞घर के पीछे एक बगीचा है।␞Ada taman di belakang rumah.", image: "" },
+    { hanzi: "There aren't any chairs in the kitchen.", vi: "Trong bếp không có cái ghế nào.", th: "厨房里没有椅子。␞रसोई में कोई कुर्सी नहीं है।␞Tidak ada kursi di dapur.", image: "" }
+  ],
+  arrangeMid: { tokens: ["the", "chairs", "are", "There", "two", "in", "corner"], answer: "There are two chairs in the corner", pinyin: "", vi: "Có hai cái ghế ở trong góc." },
+  arrangeEnd: { tokens: ["floor", "clean", "need", "I", "to", "the"], answer: "I need to clean the floor", pinyin: "", vi: "Tôi cần lau sàn nhà." },
+  },
+  "l2-03": {
+  lines: [
+    line("Chef Imani", "Good morning, Sam! Today we'll cook a quick meal: fish spring rolls.", "", "Chào buổi sáng, Sam! Hôm nay chúng ta sẽ nấu một món nhanh: chả giò cá.", "早上好，萨姆！今天我们做一道快手菜：鱼肉春卷。␞गुड मॉर्निंग, सैम! आज हम एक त्वरित भोजन पकाने जाएगाः मछली वसंत रोल.␞Selamat pagi, Sam! Hari ini kita akan memasak hidangan cepat: lumpia ikan."),
+    line("Sam", "Great! What do I prepare first?", "", "Tuyệt! Em chuẩn bị gì trước ạ?", "太好了！我先准备什么？␞महान! मैं पहले क्या तैयार करता हूँ?␞Bagus! Apa yang harus kusiapkan dulu?"),
+    line("Chef Imani", "First, remove the bones and cut the fish into small pieces.", "", "Đầu tiên, gỡ xương rồi cắt cá thành miếng nhỏ.", "首先，去掉鱼刺，把鱼切成小块。␞मछली को छोटे-छोटे टुकड़ों में काट लें।␞Pertama, buang tulangnya dan potong ikan menjadi potongan kecil."),
+    line("Sam", "Done. Then I mix it with the vegetables?", "", "Xong rồi ạ. Sau đó em trộn với rau ạ?", "好了。然后把它和蔬菜混在一起？␞तो मैं इसे सब्जियों के साथ मिश्रण?␞Sudah. Lalu aku campur dengan sayuran?"),
+    line("Chef Imani", "Yes. Next, fill the rice paper and roll it tightly.", "", "Đúng. Tiếp theo, cho nhân vào bánh tráng và cuốn thật chặt.", "对。接下来，把馅放进米纸里，卷紧。␞हाँ. अगला, चावल के कागज को भरें और उसे कसकर लपेटें।␞Ya. Selanjutnya, isi kertas nasinya dan gulung dengan rapat."),
+    line("Sam", "I'll heat the oil now. Is this pan deep enough?", "", "Giờ em làm nóng dầu nhé. Chảo này đủ sâu chưa ạ?", "我现在把油烧热。这个锅够深吗？␞अब मैं तेल गर्म करूँगा क्या यह पैन पर्याप्त गहरा है?␞Aku panaskan minyaknya sekarang. Apakah wajan ini cukup dalam?"),
+    line("Chef Imani", "Perfect. But be careful, it's hot! Don't burn them.", "", "Hoàn hảo. Nhưng cẩn thận, nóng đấy! Đừng làm cháy.", "很好。但是小心，很烫！别炸焦了。␞लेकिन सावधान रहो, यह गर्म है! उन्हें जला नहीं है.␞Sempurna. Tapi hati-hati, panas! Jangan sampai gosong."),
+    line("Sam", "Mmm, crispy! Can I have an extra roll for dinner?", "", "Ừm, giòn quá! Em xin thêm một cuốn cho bữa tối được không ạ?", "嗯，好脆！我晚饭能多吃一个春卷吗？␞क्या मुझे रात के खाने के लिए एक अतिरिक्त रोल मिल सकता है?␞Mmm, renyah! Boleh aku minta satu lumpia tambahan untuk makan malam?")
+  ],
+  chips: [
+    chip("It smells good!", { vi: "Thơm quá!", th: "好香啊！␞खुशबू अच्छी है!␞Baunya enak!" }, 0),
+    chip("Be careful, it's hot!", { vi: "Cẩn thận, nóng đấy!", th: "小心，很烫！␞सावधान, गरम है!␞Hati-hati, panas!" }, 1),
+    chip("What's for dinner?", { vi: "Tối nay ăn gì?", th: "晚饭吃什么？␞रात के खाने में क्या है?␞Makan malam apa?" }, 2),
+    chip("Dinner is ready!", { vi: "Cơm tối xong rồi!", th: "晚饭好了！␞खाना तैयार है!␞Makan malam siap!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Next, fill the rice paper.", vi: "Tiếp theo, cho nhân vào bánh tráng.", th: "接下来，在米纸里放馅。␞अगला, चावल के कागज को भरें।␞Selanjutnya, isi kertas nasinya.", image: "" },
+    { hanzi: "Finally, cool the rolls and eat.", vi: "Cuối cùng, để chả giò nguội rồi ăn.", th: "最后，把春卷晾凉再吃。␞अंत में, रोल को ठंडा करें और खाएं।␞Terakhir, dinginkan lumpianya lalu makan.", image: "" }
+  ],
+  arrangeMid: { tokens: ["oil", "heat", "First", "the"], answer: "First heat the oil", pinyin: "", vi: "Đầu tiên, làm nóng dầu." },
+  arrangeEnd: { tokens: ["is", "Dinner", "ready"], answer: "Dinner is ready", pinyin: "", vi: "Bữa tối xong rồi!" },
+  },
+  "l2-04": {
+  lines: [
+    line("Luke", "Good evening, welcome! Are you ready to order?", "", "Chào buổi tối, chào mừng chị! Chị sẵn sàng gọi món chưa?", "晚上好，欢迎光临！您准备好点菜了吗？␞शुभ संध्या, आपका स्वागत है! क्या आप ऑर्डर करने के लिए तैयार हैं?␞Selamat malam, selamat datang! Sudah siap memesan?"),
+    line("Neerja", "Almost. What do you recommend?", "", "Gần xong rồi. Anh gợi ý món gì?", "快了。你推荐什么？␞लगभग. आप क्या सलाह देते हैं?␞Hampir. Apa yang kamu rekomendasikan?"),
+    line("Luke", "The fish curry is excellent. It's my favorite.", "", "Cà ri cá rất tuyệt. Đó là món tôi thích nhất.", "鱼咖喱特别好吃。这是我最喜欢的。␞मछली करी बहुत बढ़िया है। यह मेरी पसंदीदा है।␞Kari ikannya sangat enak. Itu favoritku."),
+    line("Neerja", "Okay, I'd like the fish curry, please.", "", "Được, cho tôi món cà ri cá.", "好的，我要鱼咖喱，谢谢。␞ठीक है, मैं मछली करी चाहता हूँ, कृपया.␞Oke, aku mau kari ikannya."),
+    line("Luke", "Would you like a drink? We have coffee, tea or juice.", "", "Chị có muốn uống gì không? Có cà phê, trà hoặc nước ép.", "您想喝点什么吗？我们有咖啡、茶或果汁。␞क्या आप कुछ पीना चाहेंगे? हमारे पास कॉफी, चाय या जूस है।␞Mau minum sesuatu? Kami punya kopi, teh, atau jus."),
+    line("Neerja", "I prefer juice. A mango juice, please.", "", "Tôi thích nước ép hơn. Cho tôi nước ép xoài.", "我更喜欢果汁。请来一杯芒果汁。␞मैं रस पसंद करता हूँ. एक आम का रस, कृपया.␞Aku lebih suka jus. Jus mangga, ya."),
+    line("Neerja", "That was wonderful! Could I have the bill, please?", "", "Ngon tuyệt! Cho tôi xin hóa đơn được không?", "太好吃了！可以给我账单吗？␞क्या मैं बिल ले सकता हूँ, कृपया?␞Enak sekali! Boleh aku minta bonnya?"),
+    line("Luke", "Of course. Thank you, it was a pleasure!", "", "Tất nhiên rồi. Cảm ơn chị, rất hân hạnh!", "当然。谢谢您，很荣幸为您服务！␞बेशक. धन्यवाद, यह एक खुशी थी!␞Tentu. Terima kasih, senang melayani Anda!")
+  ],
+  chips: [
+    chip("Table for one, please.", { vi: "Cho tôi một bàn một người.", th: "请给我一张一人桌。␞एक व्यक्ति के लिए टेबल, कृपया।␞Meja untuk satu orang." }, 0),
+    chip("What do you recommend?", { vi: "Bạn gợi ý món gì?", th: "你推荐什么？␞आप क्या सुझाव देंगे?␞Apa rekomendasimu?" }, 1),
+    chip("The bill, please.", { vi: "Cho xin hóa đơn.", th: "买单。␞बिल लाइए, प्लीज़।␞Minta bonnya." }, 2),
+    chip("Keep the change.", { vi: "Không cần thối lại.", th: "不用找了。␞छुट्टे रख लीजिए।␞Ambil saja kembaliannya." }, 3)
+  ],
+  grammar: [
+    { hanzi: "Would you like some dessert?", vi: "Bạn có muốn dùng tráng miệng không?", th: "您想来点甜点吗？␞क्या आप कुछ मिठाई चाहते हैं?␞Mau makanan penutup?", image: "" },
+    { hanzi: "Could I have a glass of water?", vi: "Cho tôi xin một ly nước được không?", th: "可以给我一杯水吗？␞क्या मैं एक गिलास पानी ले सकता हूँ?␞Boleh aku minta segelas air?", image: "" }
+  ],
+  arrangeMid: { tokens: ["a", "you", "Would", "like", "drink"], answer: "Would you like a drink", pinyin: "", vi: "Bạn có muốn uống gì không?" },
+  arrangeEnd: { tokens: ["please", "the", "I", "Could", "have", "bill"], answer: "Could I have the bill please", pinyin: "", vi: "Cho tôi xin hóa đơn được không?" },
+  },
+  "l2-05": {
+  lines: [
+    line("Ryan", "Good morning! Are you looking for anything special?", "", "Chào buổi sáng! Chị đang tìm gì đặc biệt không?", "早上好！您在找什么特别的东西吗？␞सुप्रभात! क्या आप कुछ खास ढूँढ रही हैं?␞Selamat pagi! Sedang mencari sesuatu yang khusus?"),
+    line("Ezinne", "Yes, mangoes. Do you have any in stock?", "", "Có, xoài. Anh còn xoài không?", "是的，芒果。你们还有货吗？␞हाँ, आम. क्या आपके पास स्टॉक में कोई है?␞Ya, mangga. Apakah ada stoknya?"),
+    line("Ryan", "Sorry, none today. The new supply comes on Monday.", "", "Xin lỗi, hôm nay hết rồi. Hàng mới về vào thứ Hai.", "抱歉，今天没有了。新货周一到。␞क्षमा करें, आज कोई नहीं, नई आपूर्ति सोमवार को आती है।␞Maaf, hari ini tidak ada. Persediaan baru datang hari Senin."),
+    line("Ezinne", "OK. How much are the apples?", "", "Được. Táo bao nhiêu tiền?", "好吧。苹果多少钱？␞ठीक है. सेब कितने के हैं?␞Oke. Berapa harga apelnya?"),
+    line("Ryan", "Two dollars a pound. Let me check the weight.", "", "Hai đô một pao. Để tôi cân thử.", "两美元一磅。我来称一下重量。␞दो डॉलर प्रति पाउंड. मुझे वजन की जाँच करने दो.␞Dua dolar per pon. Biar kucek beratnya."),
+    line("Ezinne", "And how many oranges can I get for five dollars?", "", "Còn năm đô thì tôi mua được bao nhiêu quả cam?", "那五美元能买几个橙子？␞और पाँच डॉलर में मुझे कितने संतरे मिल सकते हैं?␞Dan berapa jeruk yang bisa kudapat dengan lima dolar?"),
+    line("Ryan", "About eight. They're worth it, very sweet!", "", "Khoảng tám quả. Đáng tiền lắm, ngọt cực!", "大概八个。很值，特别甜！␞लगभग आठ। ये पैसे के लायक हैं, बहुत मीठे!␞Sekitar delapan. Sepadan, manis sekali!"),
+    line("Ezinne", "Great, I'll take them. Can I pay by card?", "", "Tuyệt, tôi lấy. Tôi trả bằng thẻ được không?", "太好了，我要了。可以刷卡吗？␞महान, मैं उन्हें ले जाएगा. मैं कार्ड द्वारा भुगतान कर सकते हैं?␞Bagus, aku ambil. Bisa bayar pakai kartu?")
+  ],
+  chips: [
+    chip("How much is it?", { vi: "Cái này bao nhiêu tiền?", th: "这个多少钱？␞यह कितने का है?␞Berapa harganya?" }, 0),
+    chip("Do you have a bag?", { vi: "Bạn có túi không?", th: "有袋子吗？␞क्या आपके पास थैला है?␞Ada kantong?" }, 1),
+    chip("Can I pay by card?", { vi: "Trả bằng thẻ được không?", th: "可以刷卡吗？␞क्या मैं कार्ड से भुगतान कर सकता हूँ?␞Bisa bayar pakai kartu?" }, 2),
+    chip("That's too expensive.", { vi: "Đắt quá.", th: "太贵了。␞यह बहुत महँगा है।␞Itu terlalu mahal." }, 3)
+  ],
+  grammar: [
+    { hanzi: "How many bags do you need?", vi: "Bạn cần bao nhiêu cái túi?", th: "你需要几个袋子？␞आपको कितने बैग की आवश्यकता है?␞Kamu perlu berapa kantong?", image: "" },
+    { hanzi: "How much are the mangoes?", vi: "Xoài bao nhiêu tiền?", th: "芒果多少钱？␞आम की कीमत कितनी है?␞Berapa harga mangganya?", image: "" }
+  ],
+  arrangeMid: { tokens: ["of", "this", "much", "How", "is", "bag", "apples"], answer: "How much is this bag of apples", pinyin: "", vi: "Túi táo này bao nhiêu tiền?" },
+  arrangeEnd: { tokens: ["want", "do", "many", "How", "oranges", "you"], answer: "How many oranges do you want", pinyin: "", vi: "Bạn muốn bao nhiêu quả cam?" },
+  },
+  "l2-06": {
+  lines: [
+    line("Mr Prabhat", "Welcome! Are you looking for some new clothes?", "", "Chào mừng cô! Cô đang tìm quần áo mới à?", "欢迎！您在找新衣服吗？␞स्वागत है! क्या आप कुछ नए कपड़े की तलाश कर रहे हैं?␞Selamat datang! Sedang mencari pakaian baru?"),
+    line("Rosa", "Yes, I need a beautiful dress for a wedding.", "", "Vâng, tôi cần một chiếc váy đẹp để đi đám cưới.", "是的，我需要一条漂亮的裙子去参加婚礼。␞हाँ, मुझे एक शादी के लिए एक सुंदर पोशाक की जरूरत है।␞Ya, aku perlu gaun cantik untuk pernikahan."),
+    line("Mr Prabhat", "Modern or traditional? Both styles are popular.", "", "Hiện đại hay truyền thống? Cả hai kiểu đều được ưa chuộng.", "现代的还是传统的？两种款式都很受欢迎。␞आधुनिक या पारंपरिक? दोनों शैली लोकप्रिय हैं।␞Modern atau tradisional? Kedua gaya populer."),
+    line("Rosa", "I like this blue one with the flower print.", "", "Tôi thích chiếc màu xanh có họa tiết hoa này.", "我喜欢这条有花朵印花的蓝裙子。␞मुझे यह नीला पसंद है जिसमें फूलों का प्रिंट है।␞Aku suka yang biru dengan motif bunga ini."),
+    line("Rosa", "Hmm, it's too wide for me.", "", "Hừm, nó rộng quá so với tôi.", "嗯，它对我来说太宽了。␞यह मेरे लिए बहुत चौड़ा है।␞Hmm, ini terlalu lebar untukku."),
+    line("Mr Prabhat", "Try this green one. The shape is nice.", "", "Thử chiếc màu xanh lá này xem. Kiểu dáng đẹp lắm.", "试试这条绿色的。版型很好看。␞इस हरे रंग की कोशिश करो. आकार अच्छा है.␞Coba yang hijau ini. Bentuknya bagus."),
+    line("Rosa", "It fits perfectly! Does it match my hair?", "", "Vừa như in! Nó có hợp với tóc tôi không?", "非常合身！它和我的头发配吗？␞यह सही ढंग से फिट बैठता है! क्या यह मेरे बालों के साथ मेल खाता है?␞Pas sekali! Apakah cocok dengan rambutku?"),
+    line("Mr Prabhat", "Yes! Green really suits you.", "", "Có chứ! Màu xanh lá rất hợp với cô.", "是的！绿色真适合您。␞हाँ! हरा वास्तव में आप पर सूट करता है.␞Ya! Hijau sangat cocok untukmu.")
+  ],
+  chips: [
+    chip("Can I try it on?", { vi: "Tôi mặc thử được không?", th: "我能试穿吗？␞क्या मैं इसे पहनकर देख सकती हूँ?␞Boleh aku coba?" }, 0),
+    chip("It's too big.", { vi: "Nó to quá.", th: "太大了。␞यह बहुत बड़ा है।␞Ini terlalu besar." }, 1),
+    chip("Do you have a smaller size?", { vi: "Có cỡ nhỏ hơn không?", th: "有小一号的吗？␞क्या छोटा साइज़ है?␞Ada ukuran yang lebih kecil?" }, 2),
+    chip("It suits you!", { vi: "Hợp với bạn lắm!", th: "很适合你！␞यह आप पर जँचता है!␞Cocok untukmu!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "The jacket is too wide for me.", vi: "Áo khoác này rộng quá so với tôi.", th: "这件夹克对我来说太宽了。␞यह जैकेट मेरे लिए बहुत चौड़ा है।␞Jaket ini terlalu lebar untukku.", image: "" },
+    { hanzi: "This shirt is long enough.", vi: "Cái áo này đủ dài rồi.", th: "这件衬衫够长了。␞यह शर्ट काफी लंबी है।␞Kemeja ini cukup panjang.", image: "" }
+  ],
+  arrangeMid: { tokens: ["too", "dress", "This", "is", "long"], answer: "This dress is too long", pinyin: "", vi: "Chiếc váy này dài quá." },
+  arrangeEnd: { tokens: ["you", "really", "Blue", "suits"], answer: "Blue really suits you", pinyin: "", vi: "Màu xanh rất hợp với bạn." },
+  },
+  "l2-07": {
+  lines: [
+    line("Dr Emily", "Hello, Chilemba. What's the problem today?", "", "Chào ông Chilemba. Hôm nay ông bị sao vậy?", "你好，奇莱姆巴。今天哪里不舒服？␞हैलो, चिलीमा, आज समस्या क्या है?␞Halo, Chilemba. Ada masalah apa hari ini?"),
+    line("Chilemba", "I hurt my arm at work. The pain is bad.", "", "Tôi bị đau tay khi làm việc. Đau lắm.", "我工作时伤了胳膊。疼得厉害。␞मैं काम पर अपने हाथ में चोट लगी. दर्द बुरा है.␞Lenganku terluka saat bekerja. Sakitnya parah."),
+    line("Dr Emily", "Let me see. Does it hurt here?", "", "Để tôi xem. Chỗ này có đau không?", "我看看。这里疼吗？␞यहाँ दर्द होता है?␞Coba kulihat. Apakah sakit di sini?"),
+    line("Chilemba", "Yes, a lot. And I can't sleep at night.", "", "Có, đau lắm. Và đêm tôi không ngủ được.", "是的，很疼。而且我晚上睡不着。␞हाँ, बहुत, और मैं रात में सो नहीं सकता।␞Ya, sangat. Dan aku tidak bisa tidur di malam hari."),
+    line("Dr Emily", "Your heart and blood tests are normal. That's good news.", "", "Tim và xét nghiệm máu của ông đều bình thường. Tin tốt đấy.", "你的心脏和验血结果都正常。这是好消息。␞आपके हृदय और रक्त परीक्षण सामान्य हैं. यह अच्छी खबर है.␞Hasil tes jantung dan darahmu normal. Itu kabar baik."),
+    line("Chilemba", "What treatment do I need?", "", "Tôi cần điều trị thế nào?", "我需要什么治疗？␞मुझे क्या उपचार की आवश्यकता है?␞Pengobatan apa yang kubutuhkan?"),
+    line("Dr Emily", "You should rest your arm and take this drug for the pain.", "", "Ông nên để tay nghỉ và uống thuốc này để giảm đau.", "你应该让胳膊休息，吃这个药止痛。␞आपको अपने हाथ को आराम देना चाहिए और दर्द के लिए यह दवा लेनी चाहिए।␞Kamu sebaiknya mengistirahatkan lengan dan minum obat ini untuk nyeri."),
+    line("Dr Emily", "And you shouldn't smoke. It's bad for your heart.", "", "Và ông không nên hút thuốc. Nó hại cho tim.", "还有，你不应该吸烟。这对心脏不好。␞और आपको धूम्रपान नहीं करना चाहिए. यह आपके दिल के लिए बुरा है.␞Dan kamu sebaiknya tidak merokok. Itu buruk untuk jantungmu.")
+  ],
+  chips: [
+    chip("I don't feel well.", { vi: "Tôi thấy không khỏe.", th: "我不舒服。␞मेरी तबीयत ठीक नहीं है।␞Aku merasa tidak enak badan." }, 0),
+    chip("It hurts here.", { vi: "Chỗ này đau.", th: "这里疼。␞यहाँ दर्द होता है।␞Sakit di sini." }, 1),
+    chip("I need to see a doctor.", { vi: "Tôi cần đi khám bác sĩ.", th: "我需要看医生。␞मुझे डॉक्टर को दिखाना है।␞Aku perlu ke dokter." }, 2),
+    chip("Get well soon!", { vi: "Mau khỏe nhé!", th: "早日康复！␞जल्दी ठीक हो जाइए!␞Semoga cepat sembuh!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "You should drink more water.", vi: "Bạn nên uống nhiều nước hơn.", th: "你应该多喝水。␞आपको अधिक पानी पीना चाहिए।␞Kamu sebaiknya minum lebih banyak air.", image: "" },
+    { hanzi: "You shouldn't carry heavy bags.", vi: "Bạn không nên mang túi nặng.", th: "你不应该提重的包。␞आपको भारी सामान नहीं ले जाना चाहिए।␞Kamu sebaiknya tidak membawa tas berat.", image: "" }
+  ],
+  arrangeMid: { tokens: ["your", "should", "You", "rest", "arm"], answer: "You should rest your arm", pinyin: "", vi: "Bạn nên để tay nghỉ ngơi." },
+  arrangeEnd: { tokens: ["here", "it", "Does", "hurt"], answer: "Does it hurt here", pinyin: "", vi: "Chỗ này có đau không?" },
+  },
+  "l2-08": {
+  lines: [
+    line("Coach Abeo", "Good job today, Molly! You played really well.", "", "Hôm nay làm tốt lắm, Molly! Em chơi rất hay.", "今天干得好，莫莉！你踢得真好。␞अच्छा काम किया आज, मोली! तुम वास्तव में अच्छी तरह से खेला.␞Kerja bagus hari ini, Molly! Kamu bermain sangat baik."),
+    line("Molly", "Thanks, Coach! Did you see my goal?", "", "Cảm ơn thầy! Thầy có thấy bàn thắng của em không?", "谢谢教练！您看到我的进球了吗？␞धन्यवाद, कोच! क्या तुमने मेरा लक्ष्य देखा देखा?␞Terima kasih, Pelatih! Apakah Anda melihat golku?"),
+    line("Coach Abeo", "Yes! You struck the ball with your left foot. Perfect!", "", "Có! Em sút bằng chân trái. Hoàn hảo!", "看到了！你用左脚射门。完美！␞हाँ, आपने बाएं पैर से गेंद को मारा।␞Ya! Kamu menendang bola dengan kaki kiri. Sempurna!"),
+    line("Molly", "Their defense was so strong. They attacked fast too.", "", "Hàng phòng ngự của họ chắc quá. Họ cũng tấn công nhanh nữa.", "他们的防守太强了。进攻也很快。␞उनका बचाव बहुत मजबूत था. उन्होंने तेजी से हमला भी किया.␞Pertahanan mereka sangat kuat. Mereka juga menyerang dengan cepat."),
+    line("Coach Abeo", "True. The ball hit the post twice in the first half!", "", "Đúng vậy. Hiệp một bóng trúng cột dọc hai lần!", "没错。上半场球两次打中门柱！␞सही है. पहली छमाही में गेंद दो बार खंभे पर लगी!␞Benar. Bola mengenai tiang dua kali di babak pertama!"),
+    line("Molly", "And their goalkeeper caught my last shot.", "", "Và thủ môn của họ đã bắt được cú sút cuối của em.", "而且他们的守门员接住了我最后一脚射门。␞और उनके गोलकीपर ने मेरा आखिरी शॉट पकड़ा।␞Dan penjaga gawang mereka menangkap tendangan terakhirku."),
+    line("Coach Abeo", "Never mind. We beat them two to one!", "", "Không sao. Chúng ta thắng hai một mà!", "没关系。我们二比一赢了他们！␞कोई फर्क नहीं पड़ता. हम उन्हें दो से एक हराया!␞Tidak apa-apa. Kita mengalahkan mereka dua lawan satu!"),
+    line("Molly", "Yes! Same exercise for strength and speed next week?", "", "Tuyệt! Tuần sau lại tập sức mạnh và tốc độ nữa ạ?", "太好了！下周还做力量和速度训练吗？␞अगले सप्ताह भी वही व्यायाम शक्ति और गति के लिए?␞Ya! Latihan kekuatan dan kecepatan yang sama minggu depan?")
+  ],
+  chips: [
+    chip("Good job!", { vi: "Làm tốt lắm!", th: "干得好！␞शाबाश!␞Kerja bagus!" }, 0),
+    chip("What's the score?", { vi: "Tỉ số bao nhiêu?", th: "比分多少？␞स्कोर क्या है?␞Berapa skornya?" }, 1),
+    chip("Pass the ball!", { vi: "Chuyền bóng đi!", th: "传球！␞गेंद पास करो!␞Oper bolanya!" }, 2),
+    chip("We won!", { vi: "Chúng ta thắng rồi!", th: "我们赢了！␞हम जीत गए!␞Kita menang!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "The goalkeeper caught the ball.", vi: "Thủ môn đã bắt được bóng.", th: "守门员接住了球。␞गोलकीपर ने गेंद को पकड़ा।␞Penjaga gawang menangkap bola.", image: "" },
+    { hanzi: "Did they beat the other team?", vi: "Họ có thắng đội kia không?", th: "他们打败了另一支队吗？␞क्या उन्होंने दूसरी टीम को हराया?␞Apakah mereka mengalahkan tim lain?", image: "" }
+  ],
+  arrangeMid: { tokens: ["match", "won", "We", "the", "yesterday"], answer: "We won the match yesterday", pinyin: "", vi: "Hôm qua chúng tôi thắng trận." },
+  arrangeEnd: { tokens: ["didn't", "We", "lose"], answer: "We didn't lose", pinyin: "", vi: "Chúng tôi không thua." },
+  },
+  "l2-09": {
+  lines: [
+    line("Luna", "Good morning! Welcome to our hotel. Are you enjoying your trip?", "", "Chào buổi sáng! Chào mừng anh đến khách sạn. Anh có thích chuyến đi không?", "早上好！欢迎来到我们酒店。旅途还愉快吗？␞सुप्रभात! हमारे होटल में आपका स्वागत है. क्या आप अपनी यात्रा का आनंद ले रहे हैं?␞Selamat pagi! Selamat datang di hotel kami. Apakah perjalanan Anda menyenangkan?"),
+    line("Mitchell", "Yes, it's a great holiday. What is there to do this weekend?", "", "Có, kỳ nghỉ tuyệt lắm. Cuối tuần này có gì để làm không?", "是的，这个假期很棒。这个周末有什么可以做的？␞हाँ, यह महान छुट्टी है। इस सप्ताहांत क्या करने के लिए वहाँ है?␞Ya, liburannya luar biasa. Ada kegiatan apa akhir pekan ini?"),
+    line("Luna", "You can take a boat tour around the island. Here's a map.", "", "Anh có thể đi thuyền tham quan quanh đảo. Bản đồ đây ạ.", "您可以坐船环岛游览。这是地图。␞आप द्वीप के चारों ओर एक नाव टूर ले जा सकते हैं. यहाँ एक नक्शा है.␞Anda bisa ikut tur perahu keliling pulau. Ini petanya."),
+    line("Mitchell", "Great! I'm going to photograph the famous north beach.", "", "Tuyệt! Tôi định chụp ảnh bãi biển phía bắc nổi tiếng.", "太好了！我打算去拍那个有名的北边海滩。␞महान! मैं प्रसिद्ध उत्तरी समुद्र तट की तस्वीर लेने जा रहा हूँ।␞Bagus! Saya akan memotret pantai utara yang terkenal."),
+    line("Luna", "It's a long distance. The tour guide can take you there.", "", "Khá xa đấy ạ. Hướng dẫn viên có thể đưa anh đến đó.", "那里距离很远。导游可以带您去。␞यह एक लंबी दूरी है. टूर गाइड आपको वहां ले जा सकता है.␞Jaraknya jauh. Pemandu tur bisa mengantar Anda ke sana."),
+    line("Mitchell", "Perfect. Can I buy a ticket here?", "", "Hoàn hảo. Tôi mua vé ở đây được không?", "太好了。我可以在这里买票吗？␞मैं यहाँ एक टिकट खरीद सकते हैं?␞Sempurna. Bisakah saya membeli tiket di sini?"),
+    line("Luna", "Of course. Here's your ticket. The boat leaves at nine.", "", "Tất nhiên rồi. Vé của anh đây. Thuyền khởi hành lúc chín giờ.", "当然可以。这是您的票。船九点出发。␞बेशक. यहाँ आपका टिकट है. नौका नौ बजे निकलती है.␞Tentu. Ini tiket Anda. Perahunya berangkat jam sembilan."),
+    line("Mitchell", "Thank you! I can't wait to discover the island.", "", "Cảm ơn chị! Tôi nóng lòng được khám phá hòn đảo quá.", "谢谢！我等不及要去探索这个岛了。␞धन्यवाद! मैं द्वीप की खोज करने के लिए इंतजार नहीं कर सकता।␞Terima kasih! Saya tidak sabar menjelajahi pulau ini.")
+  ],
+  chips: [
+    chip("Have a nice trip!", { vi: "Chúc chuyến đi vui vẻ!", th: "旅途愉快！␞आपकी यात्रा शुभ हो!␞Selamat jalan!" }, 0),
+    chip("Can I have a map?", { vi: "Cho tôi xin tấm bản đồ được không?", th: "能给我一张地图吗？␞क्या मुझे एक नक्शा मिल सकता है?␞Boleh minta peta?" }, 1),
+    chip("How far is it?", { vi: "Có xa không?", th: "有多远？␞यह कितनी दूर है?␞Seberapa jauh?" }, 2),
+    chip("Can you take a photo of me?", { vi: "Bạn chụp ảnh giúp tôi được không?", th: "你能帮我拍张照吗？␞क्या आप मेरी फ़ोटो खींच सकते हैं?␞Bisa fotokan saya?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "She's going to photograph the sunset.", vi: "Cô ấy sẽ chụp ảnh hoàng hôn.", th: "她打算拍日落。␞वह सूर्यास्त की तस्वीर लेने जा रही है।␞Dia akan memotret matahari terbenam.", image: "" },
+    { hanzi: "Are you going to buy a ticket?", vi: "Bạn có định mua vé không?", th: "你打算买票吗？␞क्या तुम टिकट खरीदने जा रहे हो?␞Apakah kamu akan membeli tiket?", image: "" }
+  ],
+  arrangeMid: { tokens: ["weekend", "island", "visit", "going", "I'm", "to", "the", "this"], answer: "I'm going to visit the island this weekend", pinyin: "", vi: "Cuối tuần này tôi sẽ đi thăm hòn đảo." },
+  arrangeEnd: { tokens: ["the", "camp", "going", "We're", "to", "on", "beach"], answer: "We're going to camp on the beach", pinyin: "", vi: "Chúng tôi sẽ cắm trại trên bãi biển." },
+  },
+  "l2-10": {
+  lines: [
+    line("Elimu", "Good morning! Airport? Please get in quickly.", "", "Chào buổi sáng! Ra sân bay hả? Mời chị lên xe nhanh.", "早上好！去机场吗？请快上车。␞गुड मॉर्निंग! हवाई अड्डा? कृपया जल्दी से उतरें।␞Selamat pagi! Ke bandara? Silakan cepat masuk."),
+    line("Libby", "Yes, please! My flight leaves in an hour.", "", "Vâng, làm ơn! Một tiếng nữa chuyến bay của tôi cất cánh.", "是的，麻烦了！我的航班一小时后起飞。␞हाँ, कृपया! मेरी उड़ान एक घंटे में चला जाता है.␞Ya, tolong! Penerbangan saya berangkat satu jam lagi."),
+    line("Elimu", "Don't worry. It's only twenty miles. We can make it.", "", "Đừng lo. Chỉ hai mươi dặm thôi. Kịp mà.", "别担心。只有二十英里。我们能赶上。␞चिंता मत करो. यह सिर्फ बीस मील है. हम इसे बना सकते हैं.␞Jangan khawatir. Hanya dua puluh mil. Kita bisa sampai."),
+    line("Libby", "The bus wasn't on the schedule, otherwise I'd take it.", "", "Xe buýt không có trong lịch, không thì tôi đã đi rồi.", "时刻表上没有公交车，不然我就坐公交了。␞बस कार्यक्रम पर पर नहीं था, अन्यथा मैं इसे ले जाएगा.␞Busnya tidak ada di jadwal, kalau tidak saya akan naik bus."),
+    line("Elimu", "I need gas, but only for two minutes.", "", "Tôi cần đổ xăng, nhưng chỉ hai phút thôi.", "我得加油，不过只要两分钟。␞मुझे गैस चाहिए, लेकिन केवल दो मिनट के लिए।␞Saya perlu isi bensin, tapi hanya dua menit."),
+    line("Libby", "Look! The airport is just ahead!", "", "Nhìn kìa! Sân bay ở ngay phía trước rồi!", "看！机场就在前面！␞देखो, हवाई अड्डा अभी आगे है!␞Lihat! Bandaranya tepat di depan!"),
+    line("Elimu", "Here we are. Go immediately, and have a good flight!", "", "Đến rồi. Chị đi ngay đi, chúc bay vui vẻ!", "到了。马上去吧，祝您旅途愉快！␞यहाँ हम हैं. तुरंत जाओ, और एक अच्छी उड़ान है!␞Sudah sampai. Segera pergi, dan selamat terbang!"),
+    line("Libby", "Thank you so much for the ride! I nearly missed it!", "", "Cảm ơn anh nhiều vì chuyến xe! Suýt nữa thì lỡ rồi!", "太感谢您载我了！我差点就误机了！␞सवारी के लिए बहुत-बहुत धन्यवाद! मैं इसे लगभग चूक गया!␞Terima kasih banyak atas tumpangannya! Saya hampir ketinggalan!")
+  ],
+  chips: [
+    chip("Where is the bus stop?", { vi: "Trạm xe buýt ở đâu?", th: "公交车站在哪儿？␞बस स्टॉप कहाँ है?␞Di mana halte bus?" }, 0),
+    chip("To the airport, please.", { vi: "Cho tôi ra sân bay.", th: "请去机场。␞एयरपोर्ट चलिए।␞Ke bandara, ya." }, 1),
+    chip("Hurry up!", { vi: "Nhanh lên!", th: "快点！␞जल्दी करो!␞Cepat!" }, 2),
+    chip("Thanks for the ride!", { vi: "Cảm ơn đã chở tôi!", th: "谢谢你载我！␞सवारी के लिए धन्यवाद!␞Terima kasih tumpangannya!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Please speak slowly.", vi: "Làm ơn nói chậm thôi.", th: "请说慢一点。␞कृपया धीरे से बात करें।␞Tolong bicara pelan-pelan.", image: "" },
+    { hanzi: "She runs very fast.", vi: "Cô ấy chạy rất nhanh.", th: "她跑得很快。␞वह बहुत तेजी से दौड़ती है।␞Dia berlari sangat cepat.", image: "" }
+  ],
+  arrangeMid: { tokens: ["carefully", "quickly", "driver", "The", "drove", "and"], answer: "The driver drove quickly and carefully", pinyin: "", vi: "Bác tài lái xe nhanh và cẩn thận." },
+  arrangeEnd: { tokens: ["the", "nearly", "We", "missed", "plane"], answer: "We nearly missed the plane", pinyin: "", vi: "Chúng tôi suýt lỡ máy bay." },
+  },
+  "l2-11": {
+  lines: [
+    line("Thomas", "Good afternoon! Lovely weather today, isn't it?", "", "Chào buổi chiều! Hôm nay thời tiết đẹp nhỉ?", "下午好！今天天气真好，是吧？␞शुभ दोपहर! आज सुंदर मौसम है, है ना?␞Selamat sore! Cuacanya indah hari ini, ya?"),
+    line("Asilia", "It is now, but it won't stay like this.", "", "Bây giờ thì đẹp, nhưng sẽ không giữ được như vậy đâu.", "现在是，但不会一直这样。␞अब यह है, लेकिन यह इस तरह नहीं रहेगा।␞Sekarang iya, tapi tidak akan bertahan seperti ini."),
+    line("Thomas", "Really? It's warm and dry. Will it rain?", "", "Thật à? Trời ấm và khô ráo mà. Trời sẽ mưa à?", "真的吗？天气又暖又干。会下雨吗？␞सच में? यह गर्म और सूखी है. क्या यह बारिश होगी?␞Benarkah? Cuacanya hangat dan kering. Apakah akan hujan?"),
+    line("Asilia", "Yes. We estimate heavy rain at four o'clock.", "", "Có. Chúng tôi ước tính bốn giờ sẽ có mưa to.", "会的。我们估计四点会有大雨。␞हाँ. हम चार बजे भारी बारिश का अनुमान लगाते हैं.␞Ya. Kami memperkirakan hujan lebat jam empat."),
+    line("Thomas", "The wind is slightly stronger now.", "", "Bây giờ gió đã mạnh hơn một chút rồi.", "现在风稍微大了一点。␞हवा अब थोड़ी अधिक मजबूत है।␞Anginnya sedikit lebih kencang sekarang."),
+    line("Asilia", "And look at those dark clouds! The waves will be extremely big.", "", "Nhìn những đám mây đen kia kìa! Sóng sẽ cực kỳ lớn.", "看那些乌云！海浪会极其巨大。␞और उन काले बादलों को देखो! लहरें बहुत ही बड़ी होंगी।␞Dan lihat awan gelap itu! Ombaknya akan sangat besar."),
+    line("Thomas", "OK, I won't go out today. I'll fish tomorrow.", "", "Được rồi, hôm nay tôi sẽ không ra khơi. Mai tôi đi câu.", "好吧，我今天不出海了。我明天再去钓鱼。␞ठीक है, मैं आज बाहर नहीं जाऊँगा। मैं कल मछली पकड़ूँगा।␞Baiklah, saya tidak akan melaut hari ini. Saya memancing besok."),
+    line("Asilia", "Good idea! Stay warm this evening.", "", "Ý hay đấy! Tối nay giữ ấm nhé.", "好主意！今晚注意保暖。␞अच्छा विचार, आज शाम को गर्म रहो।␞Ide bagus! Tetap hangat malam ini.")
+  ],
+  chips: [
+    chip("What's the weather like?", { vi: "Thời tiết thế nào?", th: "天气怎么样？␞मौसम कैसा है?␞Cuacanya bagaimana?" }, 0),
+    chip("It's raining.", { vi: "Trời đang mưa.", th: "下雨了。␞बारिश हो रही है।␞Sedang hujan." }, 1),
+    chip("It's so hot!", { vi: "Nóng quá!", th: "好热啊！␞बहुत गर्मी है!␞Panas sekali!" }, 2),
+    chip("Take an umbrella.", { vi: "Mang ô theo nhé.", th: "带把伞吧。␞छाता ले लो।␞Bawa payung." }, 3)
+  ],
+  grammar: [
+    { hanzi: "I think it will be sunny.", vi: "Tôi nghĩ trời sẽ nắng.", th: "我觉得会是晴天。␞मुझे लगता है कि यह धूप होगी।␞Kurasa akan cerah.", image: "" },
+    { hanzi: "The waves won't be small.", vi: "Sóng sẽ không nhỏ đâu.", th: "浪不会小的。␞लहरें छोटी नहीं होंगी।␞Ombaknya tidak akan kecil.", image: "" }
+  ],
+  arrangeMid: { tokens: ["this", "will", "It", "rain", "afternoon"], answer: "It will rain this afternoon", pinyin: "", vi: "Chiều nay trời sẽ mưa." },
+  arrangeEnd: { tokens: ["cold", "it", "Will", "be", "tomorrow"], answer: "Will it be cold tomorrow", pinyin: "", vi: "Ngày mai trời có lạnh không?" },
+  },
+  "l2-12": {
+  lines: [
+    line("Leah", "Good morning, James! Ready to feed the animals?", "", "Chào buổi sáng, James! Sẵn sàng cho các con vật ăn chưa?", "早上好，詹姆斯！准备好喂动物了吗？␞सुप्रभात, जेम्स! जानवरों को खिलाने के लिए तैयार?␞Selamat pagi, James! Siap memberi makan hewan-hewan?"),
+    line("James", "Yes! Wow, that horse is huge. Can I touch it?", "", "Rồi ạ! Chà, con ngựa đó to quá. Tôi sờ nó được không?", "准备好了！哇，那匹马好大。我可以摸它吗？␞वाह, यह घोड़ा बहुत बड़ा है. क्या मैं इसे छू सकता हूँ?␞Ya! Wah, kuda itu besar sekali. Boleh saya menyentuhnya?"),
+    line("Leah", "Yes, she's female and very gentle. Don't be afraid.", "", "Được, nó là ngựa cái và rất hiền. Đừng sợ.", "可以，它是母马，很温顺。别害怕。␞हाँ, वह महिला है और बहुत कोमल है. डरो मत.␞Ya, dia betina dan sangat jinak. Jangan takut."),
+    line("James", "Listen! Is that a bird crying near the barn?", "", "Nghe kìa! Có phải con chim đang kêu gần chuồng không?", "听！是不是谷仓附近有只鸟在叫？␞सुनो! क्या खलिहान के पास कोई चिड़िया चिल्ला रही है?␞Dengar! Apakah itu burung yang berkicau di dekat lumbung?"),
+    line("Leah", "Oh no, it's stuck in the old net. It's trying to hide.", "", "Ôi không, nó bị mắc vào tấm lưới cũ. Nó đang cố trốn.", "哦不，它被旧网缠住了。它想躲起来。␞ओह नहीं, यह पुराने जाल में फंस गया है. यह छिपाने की कोशिश कर रहा है.␞Oh tidak, burungnya tersangkut di jaring tua. Dia mencoba bersembunyi."),
+    line("James", "Should I pull it out?", "", "Tôi có nên kéo nó ra không?", "我要把它拉出来吗？␞मैं इसे बाहर खींचना चाहिए?␞Haruskah saya menariknya keluar?"),
+    line("Leah", "No, don't pull it! Lift the net slowly, please.", "", "Không, đừng kéo! Làm ơn nhấc lưới lên từ từ thôi.", "不，别拉！请慢慢把网抬起来。␞नहीं, इसे मत खींचो! धीरे-धीरे जाल उठाओ, कृपया।␞Tidak, jangan ditarik! Tolong angkat jaringnya pelan-pelan."),
+    line("James", "Look, it's free! Now it's safe.", "", "Nhìn kìa, nó thoát rồi! Giờ nó an toàn rồi.", "看，它自由了！现在它安全了。␞देखो, यह मुफ्त है! अब यह सुरक्षित है.␞Lihat, dia bebas! Sekarang dia aman.")
+  ],
+  chips: [
+    chip("What a cute dog!", { vi: "Con chó dễ thương quá!", th: "好可爱的狗！␞कितना प्यारा कुत्ता है!␞Anjingnya lucu sekali!" }, 0),
+    chip("Don't be afraid.", { vi: "Đừng sợ.", th: "别害怕。␞डरो मत।␞Jangan takut." }, 1),
+    chip("Can I touch it?", { vi: "Tôi sờ nó được không?", th: "我可以摸它吗？␞क्या मैं इसे छू सकता हूँ?␞Boleh saya sentuh?" }, 2),
+    chip("Be careful!", { vi: "Cẩn thận!", th: "小心！␞सावधान रहो!␞Hati-hati!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Pull the rope, please.", vi: "Làm ơn kéo dây đi.", th: "请拉绳子。␞रस्सी खींचो, कृपया.␞Tolong tarik talinya.", image: "" },
+    { hanzi: "Don't be afraid.", vi: "Đừng sợ.", th: "别害怕。␞डर मत।␞Jangan takut.", image: "" }
+  ],
+  arrangeMid: { tokens: ["please", "the", "Feed", "horse"], answer: "Feed the horse please", pinyin: "", vi: "Cho ngựa ăn đi nhé." },
+  arrangeEnd: { tokens: ["net", "touch", "Don't", "the"], answer: "Don't touch the net", pinyin: "", vi: "Đừng chạm vào cái lưới." },
+  },
+  "l2-13": {
+  lines: [
+    line("Yan", "Good morning! Welcome to the park. Are you hiking to the top?", "", "Chào buổi sáng! Chào mừng anh đến công viên. Anh định leo lên đỉnh à?", "早上好！欢迎来到公园。你要徒步到山顶吗？␞गुड मॉर्निंग! पार्क में आपका स्वागत है। क्या आप शिखर पर चढ़ रहे हैं?␞Selamat pagi! Selamat datang di taman. Apakah Anda mendaki ke puncak?"),
+    line("Liam", "Yes! This mountain is higher than I thought.", "", "Vâng! Ngọn núi này cao hơn tôi tưởng.", "是的！这座山比我想的还高。␞हाँ! यह पर्वत मेरे विचार से अधिक ऊंचा है।␞Ya! Gunung ini lebih tinggi dari yang saya kira."),
+    line("Yan", "Look at the river. It's the most powerful river in the park.", "", "Nhìn dòng sông kìa. Đó là con sông chảy mạnh nhất trong công viên.", "看那条河。它是公园里水流最急的河。␞नदी को देखो. यह पार्क में सबसे शक्तिशाली नदी है.␞Lihat sungainya. Itu sungai paling deras di taman ini."),
+    line("Liam", "Wow! Is that huge rock natural?", "", "Chà! Tảng đá khổng lồ kia là tự nhiên à?", "哇！那块巨石是天然的吗？␞क्या यह विशाल चट्टान प्राकृतिक है?␞Wah! Apakah batu raksasa itu alami?"),
+    line("Yan", "Yes. The water flows around it and gives us clean energy.", "", "Đúng vậy. Nước chảy quanh nó và cho chúng ta năng lượng sạch.", "是的。河水绕着它流，还给我们提供清洁能源。␞पानी इसके चारों ओर बहता है और हमें स्वच्छ ऊर्जा देता है।␞Ya. Airnya mengalir di sekitarnya dan memberi kita energi bersih."),
+    line("Liam", "Can I gather some wood and make a small fire?", "", "Tôi nhặt ít củi đốt một đống lửa nhỏ được không?", "我可以捡些木柴生一小堆火吗？␞क्या मैं कुछ लकड़ी एकत्र कर सकता हूँ और एक छोटी सी आग लगा सकता हूँ?␞Bolehkah saya mengumpulkan kayu dan membuat api kecil?"),
+    line("Yan", "Sorry, no fires here. It's too dry and dangerous.", "", "Xin lỗi, ở đây không được đốt lửa. Trời quá khô và nguy hiểm.", "抱歉，这里禁止生火。太干燥了，很危险。␞क्षमा करें, कोई आग यहाँ. यह बहुत सूखा और खतरनाक है.␞Maaf, tidak boleh ada api di sini. Terlalu kering dan berbahaya."),
+    line("Liam", "No problem. I'll just take photos of nature!", "", "Không sao. Tôi sẽ chỉ chụp ảnh thiên nhiên thôi!", "没问题。我就拍拍大自然吧！␞कोई समस्या नहीं. मैं सिर्फ प्रकृति की तस्वीरें ले जाएगा!!␞Tidak masalah. Saya akan memotret alam saja!")
+  ],
+  chips: [
+    chip("What a view!", { vi: "Cảnh đẹp quá!", th: "风景真美！␞क्या नज़ारा है!␞Pemandangannya indah sekali!" }, 0),
+    chip("Let's take a break.", { vi: "Mình nghỉ một chút đi.", th: "我们休息一下吧。␞चलो थोड़ा आराम करें।␞Ayo istirahat sebentar." }, 1),
+    chip("Be careful on the rocks.", { vi: "Cẩn thận trên đá nhé.", th: "在石头上小心点。␞चट्टानों पर सावधान रहो।␞Hati-hati di atas batu." }, 2),
+    chip("It's so peaceful here.", { vi: "Ở đây yên bình quá.", th: "这里好宁静。␞यहाँ बहुत शांति है।␞Di sini damai sekali." }, 3)
+  ],
+  grammar: [
+    { hanzi: "This rock is bigger than that one.", vi: "Tảng đá này to hơn tảng kia.", th: "这块石头比那块大。␞यह चट्टान उस चट्टान से बड़ी है।␞Batu ini lebih besar daripada yang itu.", image: "" },
+    { hanzi: "It's the oldest tree in the forest.", vi: "Đó là cái cây già nhất trong rừng.", th: "这是森林里最古老的树。␞यह जंगल का सबसे पुराना पेड़ है।␞Itu pohon tertua di hutan.", image: "" }
+  ],
+  arrangeMid: { tokens: ["that", "higher", "mountain", "This", "is", "than", "one"], answer: "This mountain is higher than that one", pinyin: "", vi: "Ngọn núi này cao hơn ngọn kia." },
+  arrangeEnd: { tokens: ["people", "powerful", "is", "Nature", "more", "than"], answer: "Nature is more powerful than people", pinyin: "", vi: "Thiên nhiên mạnh hơn con người." },
+  },
+  "l2-14": {
+  lines: [
+    line("Sonia", "Hello, Andrew. Have you started your essay yet?", "", "Chào Andrew. Em đã bắt đầu viết bài luận chưa?", "你好，安德鲁。你开始写论文了吗？␞हैलो, एंड्रयू. क्या आपने अपना निबंध शुरू कर दिया है?␞Halo, Andrew. Apakah kamu sudah mulai menulis esaimu?"),
+    line("Andrew", "Not yet. I've only read the introduction and the first chapter.", "", "Chưa ạ. Em mới đọc phần mở đầu và chương một thôi.", "还没有。我只读了引言和第一章。␞अभी तक नहीं. मैंने केवल परिचय और पहला अध्याय पढ़ा है.␞Belum. Saya baru membaca pendahuluan dan bab pertama."),
+    line("Sonia", "That's a good start. What's your topic?", "", "Thế là khởi đầu tốt rồi. Chủ đề của em là gì?", "这是个好的开始。你的题目是什么？␞यह एक अच्छी शुरुआत है. आपका विषय क्या है?␞Itu awal yang bagus. Apa topikmu?"),
+    line("Andrew", "The main concept of the novel. But I don't understand the author's theory.", "", "Khái niệm chính của cuốn tiểu thuyết. Nhưng em không hiểu giả thuyết của tác giả.", "这部小说的核心概念。但我不懂作者的理论。␞उपन्यास की मुख्य अवधारणा, लेकिन मैं लेखक के सिद्धांत को नहीं समझता।␞Konsep utama novel itu. Tapi saya tidak paham teori penulisnya."),
+    line("Sonia", "Let's examine this page together. Read this sentence.", "", "Mình cùng xem kỹ trang này nhé. Em đọc câu này đi.", "我们一起研究这一页吧。读读这个句子。␞आइए इस पृष्ठ की एक साथ जांच करें। यह वाक्य पढ़ें।␞Mari kita teliti halaman ini bersama. Baca kalimat ini."),
+    line("Andrew", "Oh, now I see! It's about memory and the past.", "", "À, giờ em hiểu rồi! Nó nói về ký ức và quá khứ.", "哦，现在我明白了！它讲的是记忆和过去。␞ओह, अब मैं समझता हूँ! यह स्मृति और अतीत के बारे में है.␞Oh, sekarang saya mengerti! Ini tentang ingatan dan masa lalu."),
+    line("Sonia", "Exactly. Write that in your analysis.", "", "Chính xác. Hãy viết điều đó vào bài phân tích của em.", "没错。把这个写进你的分析里。␞ठीक है, अपने विश्लेषण में लिखिए।␞Tepat. Tulis itu di analisismu."),
+    line("Andrew", "Thank you! I've learned more today than in a week!", "", "Cảm ơn cô! Hôm nay em học được nhiều hơn cả một tuần!", "谢谢您！我今天学到的比一周还多！␞धन्यवाद! मैंने आज एक हफ़्ते से भी ज़्यादा सीखा है!␞Terima kasih! Saya belajar lebih banyak hari ini daripada seminggu!")
+  ],
+  chips: [
+    chip("Have you finished yet?", { vi: "Bạn xong chưa?", th: "你做完了吗？␞क्या तुमने खत्म कर लिया?␞Sudah selesai?" }, 0),
+    chip("What page are we on?", { vi: "Chúng ta đang ở trang mấy?", th: "我们在第几页？␞हम किस पृष्ठ पर हैं?␞Kita di halaman berapa?" }, 1),
+    chip("Can you explain that again?", { vi: "Bạn giải thích lại được không?", th: "你能再解释一遍吗？␞क्या आप फिर से समझा सकते हैं?␞Bisa jelaskan lagi?" }, 2),
+    chip("I've got an idea!", { vi: "Tôi có ý này!", th: "我有个主意！␞मेरे पास एक विचार है!␞Aku punya ide!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Have you ever read a novel in English?", vi: "Bạn đã bao giờ đọc tiểu thuyết bằng tiếng Anh chưa?", th: "你读过英文小说吗？␞पहले कभी आपने अंग्रेजी उपन्यास पढ़ास्त्री?␞Pernahkah kamu membaca novel berbahasa Inggris?", image: "" },
+    { hanzi: "He has learned a new skill.", vi: "Anh ấy vừa học được một kỹ năng mới.", th: "他学会了一项新技能。␞उसने एक नया कौशल सीखा है।␞Dia sudah mempelajari keterampilan baru.", image: "" }
+  ],
+  arrangeMid: { tokens: ["this", "you", "Have", "read", "novel"], answer: "Have you read this novel", pinyin: "", vi: "Bạn đọc cuốn tiểu thuyết này chưa?" },
+  arrangeEnd: { tokens: ["chapter", "the", "already", "I've", "finished", "first"], answer: "I've already finished the first chapter", pinyin: "", vi: "Tôi đã đọc xong chương một rồi." },
+  },
+  "l2-15": {
+  lines: [
+    line("Michelle", "Good morning, Christopher! Welcome to the sales department.", "", "Chào buổi sáng, Christopher! Chào mừng anh đến phòng kinh doanh.", "早上好，克里斯托弗！欢迎来到销售部。␞गुड मॉर्निंग, क्रिस्टोफर! बिक्री विभाग में आपका स्वागत है।␞Selamat pagi, Christopher! Selamat datang di bagian penjualan."),
+    line("Christopher", "Thank you! I'm excited. What do I have to do first?", "", "Cảm ơn chị! Tôi háo hức lắm. Tôi phải làm gì trước tiên ạ?", "谢谢！我很兴奋。我首先要做什么？␞धन्यवाद! मैं उत्साहित हूँ. मुझे पहले क्या करना है?␞Terima kasih! Saya senang sekali. Apa yang harus saya lakukan dulu?"),
+    line("Michelle", "First, please copy these documents and organize the files.", "", "Đầu tiên, anh phô tô những tài liệu này và sắp xếp hồ sơ nhé.", "首先，请复印这些文件，再整理一下文件夹。␞पहले, कृपया इन दस्तावेजों का नकल करें और फाइलों को व्यवस्थित करें।␞Pertama, tolong fotokopi dokumen-dokumen ini dan rapikan berkasnya."),
+    line("Christopher", "No problem. Do I have to attend the meeting at ten?", "", "Không vấn đề gì. Tôi có phải dự cuộc họp lúc mười giờ không?", "没问题。我十点必须参加会议吗？␞कोई बात नहीं। क्या मुझे दस बजे की मीटिंग में जाना है?␞Tidak masalah. Apakah saya harus menghadiri rapat jam sepuluh?"),
+    line("Michelle", "Yes, you have to. You'll meet all your colleagues there.", "", "Có, anh phải dự. Anh sẽ gặp tất cả đồng nghiệp ở đó.", "是的，必须参加。你会在那儿见到所有同事。␞हाँ, जाना है। वहाँ आप अपने सभी सहकर्मियों से मिलेंगे।␞Ya, harus. Anda akan bertemu semua rekan kerja di sana."),
+    line("Christopher", "And what is my main responsibility?", "", "Vậy trách nhiệm chính của tôi là gì ạ?", "那我的主要职责是什么？␞और मेरी मुख्य ज़िम्मेदारी क्या है?␞Lalu apa tanggung jawab utama saya?"),
+    line("Michelle", "You'll handle orders from customers. Don't worry, you don't have to finish everything today.", "", "Anh sẽ xử lý đơn hàng của khách. Đừng lo, anh không cần làm xong hết hôm nay đâu.", "你负责处理客户的订单。别担心，你不必今天就全部完成。␞आप ग्राहकों के ऑर्डर संभालेंगे। चिंता मत कीजिए, आपको आज सब कुछ ख़त्म नहीं करना है।␞Anda akan menangani pesanan pelanggan. Jangan khawatir, Anda tidak harus menyelesaikan semuanya hari ini."),
+    line("Christopher", "Great! I'll do my best.", "", "Tuyệt! Tôi sẽ cố gắng hết sức.", "太好了！我会尽力的。␞मैं अपना सर्वश्रेष्ठ प्रयास करूँगास्त्री␞Bagus! Saya akan berusaha sebaik mungkin.")
+  ],
+  chips: [
+    chip("I'm busy right now.", { vi: "Bây giờ tôi đang bận.", th: "我现在很忙。␞मैं अभी व्यस्त हूँ।␞Saya sedang sibuk sekarang." }, 0),
+    chip("Can you help me with this?", { vi: "Bạn giúp tôi việc này được không?", th: "你能帮我做这个吗？␞क्या आप इसमें मेरी मदद कर सकते हैं?␞Bisa bantu saya dengan ini?" }, 1),
+    chip("See you at the meeting.", { vi: "Gặp nhau ở cuộc họp nhé.", th: "会上见。␞मीटिंग में मिलते हैं।␞Sampai jumpa di rapat." }, 2),
+    chip("I'll do my best.", { vi: "Tôi sẽ cố gắng hết sức.", th: "我会尽力的。␞मैं अपनी पूरी कोशिश करूँगा।␞Saya akan berusaha sebaik mungkin." }, 3)
+  ],
+  grammar: [
+    { hanzi: "He has to handle the emails.", vi: "Anh ấy phải xử lý email.", th: "他得处理这些邮件。␞उसे ईमेल से निपटना होगा।␞Dia harus menangani email-email itu.", image: "" },
+    { hanzi: "We don't have to wear a tie.", vi: "Chúng tôi không bắt buộc phải đeo cà vạt.", th: "我们不必打领带。␞हम एक टाई पहनने के लिए नहीं है.␞Kami tidak harus memakai dasi.", image: "" }
+  ],
+  arrangeMid: { tokens: ["ten", "meeting", "attend", "have", "You", "to", "the", "at"], answer: "You have to attend the meeting at ten", pinyin: "", vi: "Bạn phải dự cuộc họp lúc mười giờ." },
+  arrangeEnd: { tokens: ["it", "to", "don't", "You", "have", "finish", "today"], answer: "You don't have to finish it today", pinyin: "", vi: "Bạn không cần làm xong nó hôm nay." },
+  },
+  "l2-16": {
+  lines: [
+    line("Ava", "Hello! Are you looking for a career in business?", "", "Xin chào! Cậu đang tìm một sự nghiệp trong ngành kinh doanh à?", "你好！你在找商界的工作吗？␞नमस्ते! क्या आप व्यवसाय में करियर की तलाश में हैं?␞Halo! Apakah kamu mencari karier di bidang bisnis?"),
+    line("Eric", "Yes! I'd like to be a professional sales agent.", "", "Vâng! Tôi muốn trở thành một nhân viên kinh doanh chuyên nghiệp.", "是的！我想成为一名专业的销售代理。␞हाँ! मैं एक पेशेवर बिक्री एजेंट बनना चाहता हूँ।␞Ya! Saya ingin menjadi agen penjualan profesional."),
+    line("Ava", "Great. I'm the director of a company that employs five hundred people.", "", "Tốt lắm. Tôi là giám đốc của một công ty tuyển dụng năm trăm người.", "很好。我是一家雇用五百人的公司的主任。␞मैं एक कंपनी का निदेशक हूँ जिसमें 500 लोग कार्यरत हैं।␞Bagus. Saya direktur perusahaan yang mempekerjakan lima ratus orang."),
+    line("Eric", "Wow! Can I have a short interview with you?", "", "Chà! Tôi có thể phỏng vấn ngắn với bà không?", "哇！我可以和您进行一个简短的面试吗？␞मैं आप के साथ एक संक्षिप्त साक्षात्कार हो सकता है?␞Wah! Bolehkah saya wawancara singkat dengan Anda?"),
+    line("Ava", "Of course. Tell me about your abilities.", "", "Tất nhiên. Hãy kể cho tôi về năng lực của cậu.", "当然可以。说说你的能力吧。␞मुझे अपनी क्षमताओं के बारे में बताओ।␞Tentu saja. Ceritakan tentang kemampuanmu."),
+    line("Eric", "I'm a fast reader, and I'm a person who works well in a team.", "", "Tôi đọc rất nhanh, và tôi là người làm việc nhóm tốt.", "我读书很快，而且我是一个善于团队合作的人。␞मैं एक तेज तेज पढ़ता हूँ, और मैं एक व्यक्ति हूँ जो एक टीम में अच्छी तरह से काम करता है।␞Saya pembaca yang cepat, dan saya orang yang bisa bekerja sama dalam tim."),
+    line("Ava", "Excellent. Our senior workers can teach you a lot.", "", "Tuyệt vời. Các nhân viên lâu năm của chúng tôi có thể dạy cậu rất nhiều.", "非常好。我们的资深员工可以教你很多东西。␞हमारे वरिष्ठ कर्मचारी आपको बहुत कुछ सिखा सकते हैं।␞Bagus sekali. Pekerja senior kami bisa banyak mengajarimu."),
+    line("Eric", "Thank you! This is the job that I want.", "", "Cảm ơn bà! Đây chính là công việc mà tôi muốn.", "谢谢您！这正是我想要的工作。␞धन्यवाद! यह यह वह नौकरी है जो मैं चाहती हूँ।␞Terima kasih! Inilah pekerjaan yang saya inginkan.")
+  ],
+  chips: [
+    chip("What do you do?", { vi: "Bạn làm nghề gì?", th: "你是做什么工作的？␞आप क्या करते हैं?␞Kamu bekerja sebagai apa?" }, 0),
+    chip("I'm a student.", { vi: "Tôi là sinh viên.", th: "我是学生。␞मैं छात्र हूँ।␞Saya mahasiswa." }, 1),
+    chip("Good luck with your interview!", { vi: "Chúc bạn phỏng vấn may mắn!", th: "祝你面试顺利！␞आपके इंटरव्यू के लिए शुभकामनाएँ!␞Semoga sukses wawancaranya!" }, 2),
+    chip("I'd love to work here.", { vi: "Tôi rất muốn làm việc ở đây.", th: "我很想在这里工作。␞मुझे यहाँ काम करना बहुत अच्छा लगेगा।␞Saya ingin sekali bekerja di sini." }, 3)
+  ],
+  grammar: [
+    { hanzi: "A judge is a person who works in a court.", vi: "Thẩm phán là người làm việc ở tòa án.", th: "法官是在法院工作的人。␞न्यायाधीश वह व्यक्ति होता है जो न्यायालय में कार्य करता है।␞Hakim adalah orang yang bekerja di pengadilan.", image: "" },
+    { hanzi: "This is the career that I want.", vi: "Đây là nghề nghiệp mà tôi muốn.", th: "这就是我想要的职业。␞यह वह करियर है जो मैं चाहता हूँ।␞Inilah karier yang aku inginkan.", image: "" }
+  ],
+  arrangeMid: { tokens: ["books", "who", "a", "writer", "A", "is", "person", "writes"], answer: "A writer is a person who writes books", pinyin: "", vi: "Nhà văn là người viết sách." },
+  arrangeEnd: { tokens: ["the", "who", "the", "She's", "director", "runs", "company"], answer: "She's the director who runs the company", pinyin: "", vi: "Bà ấy là giám đốc điều hành công ty." },
+  },
+  "l2-17": {
+  lines: [
+    line("Emma", "Good morning! How can I help you today?", "", "Chào buổi sáng! Hôm nay tôi có thể giúp gì cho anh?", "早上好！今天我能帮您什么？␞सुप्रभात! मैं आज आपकी कैसे मदद कर सकता हूँ?␞Selamat pagi! Ada yang bisa saya bantu hari ini?"),
+    line("Steffan", "I'd like to open a second coffee shop, so I need some credit.", "", "Tôi muốn mở quán cà phê thứ hai, nên tôi cần vay một ít tiền.", "我想开第二家咖啡店，所以需要一些贷款。␞मैं एक दूसरी कॉफी शॉप खोलना चाहता हूं, इसलिए मुझे कुछ क्रेडिट की जरूरत है।␞Saya ingin membuka kedai kopi kedua, jadi saya butuh kredit."),
+    line("Emma", "Of course. What is your annual income?", "", "Tất nhiên. Thu nhập hằng năm của anh là bao nhiêu?", "当然可以。您的年收入是多少？␞बेशक. आपकी वार्षिक आय कितनी है?␞Tentu. Berapa pendapatan tahunan Anda?"),
+    line("Steffan", "About fifty thousand dollars. Last year we made a good profit.", "", "Khoảng năm mươi nghìn đô la. Năm ngoái chúng tôi có lãi khá.", "大约五万美元。去年我们的利润不错。␞पिछले साल हमने अच्छा मुनाफा कमाया।␞Sekitar lima puluh ribu dolar. Tahun lalu kami untung lumayan."),
+    line("Emma", "Good. If you borrow the money, you will pay five percent a year.", "", "Tốt. Nếu anh vay tiền, anh sẽ trả năm phần trăm mỗi năm.", "很好。如果您贷款，每年要付百分之五。␞अच्छा. यदि आप पैसे उधार लेते हैं, तो आप प्रति वर्ष पांच प्रतिशत का भुगतान करेंगे.␞Bagus. Kalau Anda meminjam uang, Anda akan membayar lima persen per tahun."),
+    line("Steffan", "And what will happen if the new shop has a loss?", "", "Thế nếu quán mới bị lỗ thì sao?", "那如果新店亏损会怎么样？␞और अगर नई दुकान को घाटा हुआ तो क्या होगा?␞Lalu bagaimana kalau kedai baru itu rugi?"),
+    line("Emma", "If you make a careful budget, you will be fine.", "", "Nếu anh lập ngân sách cẩn thận, anh sẽ ổn thôi.", "如果您仔细做预算，就不会有问题。␞अगर आप सावधानी से बजट बना लेंगे तो आप ठीक रहेंगे।।␞Kalau Anda membuat anggaran yang cermat, Anda akan baik-baik saja."),
+    line("Steffan", "Thank you! I will transfer the first payment next week.", "", "Cảm ơn chị! Tôi sẽ chuyển khoản lần trả đầu tiên vào tuần sau.", "谢谢您！我下周转第一笔款。␞अगले हफ्ते मैं पहला भुगतान ट्रांसफर कर दूंगा।␞Terima kasih! Saya akan mentransfer pembayaran pertama minggu depan.")
+  ],
+  chips: [
+    chip("How much does it cost?", { vi: "Cái này giá bao nhiêu?", th: "这个多少钱？␞इसकी कीमत कितनी है?␞Berapa harganya?" }, 0),
+    chip("Can I pay by card?", { vi: "Tôi có thể trả bằng thẻ không?", th: "我可以刷卡吗？␞क्या मैं कार्ड से भुगतान कर सकता हूँ?␞Bisakah saya bayar dengan kartu?" }, 1),
+    chip("I'd like to open a bank account.", { vi: "Tôi muốn mở tài khoản ngân hàng.", th: "我想开一个银行账户。␞मैं बैंक खाता खोलना चाहता हूँ।␞Saya ingin membuka rekening bank." }, 2),
+    chip("Where can I exchange money?", { vi: "Tôi có thể đổi tiền ở đâu?", th: "我在哪里可以换钱？␞मैं पैसे कहाँ बदल सकता हूँ?␞Di mana saya bisa menukar uang?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "If you work hard, you will earn more.", vi: "Nếu bạn làm việc chăm chỉ, bạn sẽ kiếm được nhiều hơn.", th: "如果你努力工作，你会挣得更多。␞यदि आप मेहनत करते हैं, तो आप अधिक कमाएंगे।␞Kalau kamu bekerja keras, kamu akan mendapat lebih banyak.", image: "" },
+    { hanzi: "If I don't pay the tax, I will have a problem.", vi: "Nếu tôi không đóng thuế, tôi sẽ gặp rắc rối.", th: "如果我不交税，我会有麻烦。␞अगर मैं कर नहीं चुकाऊँगा, तो मुझे परेशानी होगी।␞Kalau aku tidak membayar pajak, aku akan punya masalah.", image: "" }
+  ],
+  arrangeMid: { tokens: ["day", "rich", "will", "money", "you", "If", "save", "you", "be", "one"], answer: "If you save money you will be rich one day", pinyin: "", vi: "Nếu bạn tiết kiệm tiền, một ngày nào đó bạn sẽ giàu." },
+  arrangeEnd: { tokens: ["money", "exchange", "like", "I'd", "to", "some", "please"], answer: "I'd like to exchange some money please", pinyin: "", vi: "Tôi muốn đổi một ít tiền." },
+  },
+  "l2-18": {
+  lines: [
+    line("Clara", "Welcome, Connor! This is our new green bottle.", "", "Chào mừng anh, Connor! Đây là chiếc chai xanh mới của chúng tôi.", "欢迎你，康纳！这是我们的新款绿色水瓶。␞आपका स्वागत है, कॉनर! यह हमारी नई हरी बोतल है.␞Selamat datang, Connor! Ini botol hijau baru kami."),
+    line("Connor", "It looks great. Where is it made?", "", "Trông tuyệt quá. Nó được sản xuất ở đâu?", "看起来很棒。它是在哪里生产的？␞यह बहुत अच्छा लग रहा है। यह कहाँ बनाया गया है?␞Kelihatannya bagus. Di mana botol ini dibuat?"),
+    line("Clara", "It's made in Vietnam, and it's made from plants.", "", "Nó được sản xuất ở Việt Nam, và được làm từ thực vật.", "是在越南生产的，而且是用植物做的。␞यह वियतनाम में बनाया गया है, और यह पौधों से बना है।␞Botol ini dibuat di Vietnam, dan dibuat dari tumbuhan."),
+    line("Connor", "Who is your target consumer?", "", "Người tiêu dùng mục tiêu của chị là ai?", "你的目标消费者是谁？␞आपका लक्ष्य उपभोक्ता कौन है?␞Siapa konsumen sasaranmu?"),
+    line("Clara", "Young people. Our bottles are sold online, and sales are growing fast.", "", "Người trẻ. Chai của chúng tôi được bán trên mạng, và doanh số đang tăng nhanh.", "年轻人。我们的瓶子在网上销售，销量增长很快。␞युवा लोग. हमारी बोतलें ऑनलाइन बेची जाती हैं, और बिक्री तेजी से बढ़ रही है.␞Anak muda. Botol kami dijual secara online, dan penjualannya tumbuh cepat."),
+    line("Connor", "I like your proposal. We can promote them in all our shops.", "", "Tôi thích đề xuất của chị. Chúng tôi có thể quảng bá chúng ở tất cả cửa hàng.", "我喜欢你的方案。我们可以在所有门店推广它们。␞मुझे आपका प्रस्ताव पसंद है. हम उन्हें अपनी सभी दुकानों में प्रचारित कर सकते हैं.␞Aku suka proposalmu. Kami bisa mempromosikan botol ini di semua toko kami."),
+    line("Clara", "Wonderful! Then let's sign the agreement.", "", "Tuyệt vời! Vậy chúng ta hãy ký thỏa thuận nhé.", "太好了！那我们签协议吧。␞फिर चलो समझौते पर हस्ताक्षर करते हैं.␞Luar biasa! Kalau begitu, mari kita tanda tangani perjanjiannya."),
+    line("Connor", "Partners! I'm sure the launch will be a big success.", "", "Đối tác nhé! Tôi chắc chắn lần ra mắt sẽ rất thành công.", "合作愉快！我相信这次推出一定会大获成功。␞भागीदारों, मुझे यकीन है कि प्रक्षेपण एक बड़ी सफलता होगी।␞Kita mitra! Aku yakin peluncurannya akan sukses besar.")
+  ],
+  chips: [
+    chip("Nice to meet you.", { vi: "Rất vui được gặp anh.", th: "很高兴见到你。␞आपसे मिलकर ख़ुशी हुई।␞Senang bertemu dengan Anda." }, 0),
+    chip("Here is my business card.", { vi: "Đây là danh thiếp của tôi.", th: "这是我的名片。␞यह मेरा बिज़नेस कार्ड है।␞Ini kartu nama saya." }, 1),
+    chip("Let's work together.", { vi: "Chúng ta hãy hợp tác nhé.", th: "我们一起合作吧。␞आइए साथ मिलकर काम करें।␞Mari kita bekerja sama." }, 2),
+    chip("It's a deal!", { vi: "Thỏa thuận vậy nhé!", th: "就这么定了！␞सौदा पक्का!␞Sepakat!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Coffee is grown in the mountains.", vi: "Cà phê được trồng trên núi.", th: "咖啡种植在山区。␞कॉफी पहाड़ों में उगाई जाती है।␞Kopi ditanam di pegunungan.", image: "" },
+    { hanzi: "These phones are not made in China.", vi: "Những chiếc điện thoại này không được sản xuất ở Trung Quốc.", th: "这些手机不是在中国制造的。␞ये फोन चीन में नहीं बने हैं।␞Ponsel-ponsel ini tidak dibuat di Tiongkok.", image: "" }
+  ],
+  arrangeMid: { tokens: ["Vietnam", "made", "bottles", "Our", "are", "in"], answer: "Our bottles are made in Vietnam", pinyin: "", vi: "Những chiếc chai của chúng tôi được sản xuất tại Việt Nam." },
+  arrangeEnd: { tokens: ["many", "sold", "product", "The", "is", "in", "countries"], answer: "The product is sold in many countries", pinyin: "", vi: "Sản phẩm được bán ở nhiều nước." },
+  },
+  "l2-19": {
+  lines: [
+    line("Natasha", "Hi there! Are you looking for a new phone?", "", "Chào ông! Ông đang tìm một chiếc điện thoại mới ạ?", "您好！您在找新手机吗？␞हाय वहाँ! क्या आप एक नया फोन खोज रहे हैं?␞Halo! Apakah Bapak sedang mencari ponsel baru?"),
+    line("Sam", "Yes. I want a smartphone to call my grandchildren.", "", "Đúng vậy. Tôi muốn một chiếc điện thoại thông minh để gọi cho các cháu.", "是的。我想买一部智能手机给孙子孙女打电话。␞हाँ. मैं अपने पोते-पोती को फोन करने के लिए एक स्मार्टफोन चाहता हूँ.␞Ya. Saya ingin ponsel pintar untuk menelepon cucu-cucu saya."),
+    line("Natasha", "This is the newest version. The screen is big and clear.", "", "Đây là phiên bản mới nhất. Màn hình to và rõ.", "这是最新版本。屏幕又大又清楚。␞यह नवीनतम संस्करण है. स्क्रीन बड़ी और स्पष्ट है.␞Ini versi terbaru. Layarnya besar dan jernih."),
+    line("Sam", "It looks nice, but how do I operate it?", "", "Trông đẹp đấy, nhưng tôi điều khiển nó thế nào?", "看起来不错，可是怎么操作呢？␞यह अच्छा लग रहा है, लेकिन मैं इसे कैसे संचालित करते हैं?␞Kelihatannya bagus, tapi bagaimana cara mengoperasikannya?"),
+    line("Natasha", "Easy! Just touch the screen with one finger to open an app.", "", "Dễ thôi ạ! Chỉ cần chạm một ngón tay vào màn hình để mở ứng dụng.", "很简单！只要用一根手指点屏幕就能打开应用。␞एक ऐप खोलने के लिए सिर्फ एक उंगली से स्क्रीन को छूएं।␞Mudah! Sentuh saja layarnya dengan satu jari untuk membuka aplikasi."),
+    line("Sam", "And can I use it to make video calls?", "", "Thế tôi có thể dùng nó để gọi video không?", "那我能用它打视频电话吗？␞और मैं इसे वीडियो कॉल करने के लिए उपयोग कर सकते हैं?␞Lalu bisakah saya memakainya untuk melakukan panggilan video?"),
+    line("Natasha", "Of course. Tap this button to start a video call.", "", "Tất nhiên rồi. Chạm vào nút này để bắt đầu cuộc gọi video.", "当然可以。点这个按钮就能开始视频通话。␞वीडियो कॉल शुरू करने के लिए इस बटन पर क्लिक करें।␞Tentu. Ketuk tombol ini untuk memulai panggilan video."),
+    line("Sam", "Wonderful! I'll take it. My grandchildren will be so happy.", "", "Tuyệt quá! Tôi lấy chiếc này. Các cháu tôi sẽ rất vui.", "太好了！我就买这个。我的孙子孙女一定会很高兴。␞बहुत बढ़िया! मैं यही ले लूँगा। मेरे पोते-पोतियाँ बहुत ख़ुश होंगे।␞Luar biasa! Saya ambil yang ini. Cucu-cucu saya pasti senang sekali.")
+  ],
+  chips: [
+    chip("What's the Wi-Fi password?", { vi: "Mật khẩu Wi-Fi là gì?", th: "无线网密码是多少？␞वाई-फ़ाई का पासवर्ड क्या है?␞Apa kata sandi Wi-Fi-nya?" }, 0),
+    chip("My phone is dead.", { vi: "Điện thoại của tôi hết pin rồi.", th: "我的手机没电了。␞मेरा फ़ोन बंद हो गया है।␞Ponsel saya mati." }, 1),
+    chip("Can you send me the link?", { vi: "Bạn gửi cho tôi đường dẫn được không?", th: "你能把链接发给我吗？␞क्या आप मुझे लिंक भेज सकते हैं?␞Bisakah kamu mengirimi saya tautannya?" }, 2),
+    chip("How do I turn this on?", { vi: "Làm sao để bật cái này?", th: "这个怎么开？␞इसे कैसे चालू करूँ?␞Bagaimana cara menyalakan ini?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "I went to the shop to buy a new phone.", vi: "Tôi đến cửa hàng để mua điện thoại mới.", th: "我去商店买新手机。␞मैं नया फ़ोन खरीदने के लिए दुकान पर गया था।␞Aku pergi ke toko untuk membeli ponsel baru.", image: "" },
+    { hanzi: "She uses this tool to fix computers.", vi: "Cô ấy dùng dụng cụ này để sửa máy tính.", th: "她用这个工具修电脑。␞वह इस उपकरण का उपयोग कंप्यूटर को ठीक करने के लिए करती है।␞Dia memakai alat ini untuk memperbaiki komputer.", image: "" }
+  ],
+  arrangeMid: { tokens: ["send", "phone", "use", "I", "my", "to", "emails"], answer: "I use my phone to send emails", pinyin: "", vi: "Tôi dùng điện thoại để gửi email." },
+  arrangeEnd: { tokens: ["search", "here", "Tap", "to"], answer: "Tap here to search", pinyin: "", vi: "Chạm vào đây để tìm kiếm." },
+  },
+  "l2-20": {
+  lines: [
+    line("Roger", "Welcome to the newsroom, Maisie!", "", "Chào mừng cháu đến tòa soạn, Maisie!", "欢迎来到编辑部，梅西！␞समाचार कक्ष में आपका स्वागत है, मैसी!␞Selamat datang di ruang redaksi, Maisie!"),
+    line("Maisie", "Wow! Grandpa, was this newspaper printed today?", "", "Ồ! Ông ơi, tờ báo này được in hôm nay ạ?", "哇！爷爷，这份报纸是今天印的吗？␞दादाजी, क्या यह अखबार आज छपा था?␞Wah! Kakek, apakah koran ini dicetak hari ini?"),
+    line("Roger", "Yes, it was printed last night. This story was written by me.", "", "Đúng vậy, nó được in tối qua. Bài này do ông viết đấy.", "对，是昨晚印的。这篇报道是我写的。␞हाँ, यह पिछले रात छापा गया था। यह कहानी मेरे द्वारा लिखी गई थी।␞Ya, koran itu dicetak tadi malam. Berita ini ditulis oleh Kakek."),
+    line("Maisie", "Where do you get the news from?", "", "Ông lấy tin tức từ đâu ạ?", "您的新闻是从哪里来的？␞आप समाचार कहाँ से प्राप्त करते हैं?␞Dari mana Kakek mendapat beritanya?"),
+    line("Roger", "From good sources. This morning a statement was announced by the city.", "", "Từ những nguồn tin đáng tin cậy. Sáng nay thành phố đã ra một tuyên bố.", "来自可靠的来源。今天早上市政府发布了一份声明。␞आज सुबह शहर ने एक बयान जारी किया है।␞Dari sumber yang baik. Pagi ini kota mengumumkan sebuah pernyataan."),
+    line("Maisie", "Can I write about it for my school magazine?", "", "Cháu có thể viết về nó cho tạp chí của trường không ạ?", "我可以为学校杂志写这件事吗？␞मैं अपने स्कूल पत्रिका के लिए इसके बारे में लिख सकते हैं?␞Bolehkah aku menulis tentang itu untuk majalah sekolahku?"),
+    line("Roger", "Of course. First, choose a short title.", "", "Tất nhiên rồi. Trước tiên, hãy chọn một tiêu đề ngắn.", "当然可以。首先，选一个简短的标题。␞बेशक. सबसे पहले, एक छोटा शीर्षक चुनें.␞Tentu saja. Pertama, pilih judul yang pendek."),
+    line("Maisie", "Thanks, Grandpa! I want to be a reporter like you.", "", "Cảm ơn ông! Cháu muốn làm phóng viên giống ông.", "谢谢爷爷！我想成为像您一样的记者。␞धन्यवाद, दादाजी! मैं भी आप की तरह एक रिपोर्टर बनना चाहता हूँ।␞Terima kasih, Kek! Aku ingin jadi wartawan seperti Kakek.")
+  ],
+  chips: [
+    chip("Did you see the news?", { vi: "Bạn đã xem tin tức chưa?", th: "你看新闻了吗？␞क्या आपने समाचार देखा?␞Kamu sudah lihat beritanya?" }, 0),
+    chip("I saw it on social media.", { vi: "Tôi thấy nó trên mạng xã hội.", th: "我在社交媒体上看到的。␞मैंने इसे सोशल मीडिया पर देखा।␞Saya melihatnya di media sosial." }, 1),
+    chip("Is that true?", { vi: "Điều đó có thật không?", th: "那是真的吗？␞क्या यह सच है?␞Apakah itu benar?" }, 2),
+    chip("Send me a message later.", { vi: "Lát nữa nhắn tin cho tôi nhé.", th: "待会儿给我发个信息。␞बाद में मुझे संदेश भेजना।␞Kirimi saya pesan nanti." }, 3)
+  ],
+  grammar: [
+    { hanzi: "The newspaper was printed at night.", vi: "Tờ báo được in vào ban đêm.", th: "报纸是在夜里印刷的。␞अखबार रात में छापा जाता था।␞Koran itu dicetak pada malam hari.", image: "" },
+    { hanzi: "The photos were sent by email.", vi: "Những bức ảnh được gửi qua email.", th: "照片是通过电子邮件发送的。␞तस्वीरें ईमेल द्वारा भेजी गई थीं।␞Foto-foto itu dikirim lewat email.", image: "" }
+  ],
+  arrangeMid: { tokens: ["the", "announced", "news", "The", "was", "on", "radio"], answer: "The news was announced on the radio", pinyin: "", vi: "Tin tức đã được thông báo trên radio." },
+  arrangeEnd: { tokens: ["taken", "photo", "This", "was", "yesterday"], answer: "This photo was taken yesterday", pinyin: "", vi: "Bức ảnh này được chụp hôm qua." },
+  },
+  "l2-21": {
+  lines: [
+    line("Rosa", "Hi! Welcome to my little art tent.", "", "Xin chào! Chào mừng anh đến với lều tranh nhỏ của tôi.", "你好！欢迎来到我的小画展帐篷。␞मेरे छोटे से कला तम्बू में आपका स्वागत है.␞Hai! Selamat datang di tenda seni kecilku."),
+    line("Luke", "Wow, these paintings are amazing! Did you paint them all?", "", "Chà, những bức tranh này tuyệt quá! Chị vẽ tất cả à?", "哇，这些画太棒了！都是你画的吗？␞वाह, ये चित्र अद्भुत हैं क्या आपने उन सभी को चित्रित किया?␞Wah, lukisan-lukisan ini luar biasa! Kamu melukis semuanya?"),
+    line("Rosa", "Yes! I love painting animals and flowers.", "", "Đúng vậy! Tôi thích vẽ động vật và hoa.", "是的！我喜欢画动物和花。␞हाँ! मुझे जानवरों और फूलों को पेंट करना पसंद है।␞Ya! Aku suka melukis hewan dan bunga."),
+    line("Luke", "This funny cat is perfect! I'm a singer in a pop band.", "", "Chú mèo hài hước này thật hoàn hảo! Tôi là ca sĩ của một ban nhạc pop.", "这只滑稽的猫太完美了！我是一支流行乐队的歌手。␞यह मजेदार बिल्ली एकदम सही है! मैं एक पॉप बैंड में एक गायक हूँ.␞Kucing lucu ini sempurna! Aku penyanyi di grup musik pop."),
+    line("Rosa", "Really? Do you enjoy performing in front of a big audience?", "", "Thật sao? Anh có thích biểu diễn trước đông khán giả không?", "真的吗？你喜欢在很多观众面前表演吗？␞सच में? क्या आपको बड़े दर्शकों के सामने प्रदर्शन करना अच्छा लगता है?␞Sungguh? Apakah kamu senang tampil di depan banyak penonton?"),
+    line("Luke", "I love it! Can I use your cat for my new song?", "", "Tôi rất thích! Tôi có thể dùng chú mèo của chị cho bài hát mới không?", "我很喜欢！我可以用你的猫做我新歌的封面吗？␞मैं अपने नए गीत के लिए अपनी बिल्ली का उपयोग कर सकते हैं?␞Aku suka sekali! Bolehkah aku memakai kucingmu untuk lagu baruku?"),
+    line("Rosa", "Of course! I really appreciate it.", "", "Tất nhiên rồi! Tôi thật sự rất cảm kích.", "当然可以！我真的很感激。␞बेशक, मैं वास्तव में इसकी की सराहना करते हैं.␞Tentu saja! Aku sangat menghargainya."),
+    line("Luke", "Great! Come and dance with us at the concert tonight!", "", "Tuyệt! Tối nay hãy đến nhảy cùng chúng tôi ở buổi hòa nhạc nhé!", "太好了！今晚来音乐会和我们一起跳舞吧！␞बहुत बढ़िया! आज रात हमारे साथ कॉन्सर्ट में आओ और नृत्य करो!␞Bagus! Ayo datang dan menari bersama kami di konser malam ini!")
+  ],
+  chips: [
+    chip("What do you do for fun?", { vi: "Bạn làm gì để giải trí?", th: "你平时做什么消遣？␞आप मनोरंजन के लिए क्या करते हैं?␞Apa yang kamu lakukan untuk bersenang-senang?" }, 0),
+    chip("I love this song!", { vi: "Tôi rất thích bài hát này!", th: "我太喜欢这首歌了！␞मुझे यह गाना बहुत पसंद है!␞Aku suka sekali lagu ini!" }, 1),
+    chip("Let's go to the cinema.", { vi: "Chúng ta đi xem phim nhé.", th: "我们去看电影吧。␞चलो सिनेमा चलते हैं।␞Ayo pergi ke bioskop." }, 2),
+    chip("That was amazing!", { vi: "Thật tuyệt vời!", th: "太精彩了！␞वह कमाल का था!␞Itu luar biasa!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "He enjoys playing the guitar.", vi: "Anh ấy thích chơi đàn ghi-ta.", th: "他喜欢弹吉他。␞उसे गिटार बजाना पसंद है।␞Dia senang bermain gitar.", image: "" },
+    { hanzi: "I hate waiting in the rain.", vi: "Tôi ghét phải chờ dưới mưa.", th: "我讨厌在雨中等待。␞मुझे बारिश में इंतजार करना पसंद नहीं है।␞Aku benci menunggu di tengah hujan.", image: "" }
+  ],
+  arrangeMid: { tokens: ["park", "in", "love", "I", "painting", "the"], answer: "I love painting in the park", pinyin: "", vi: "Tôi thích vẽ tranh trong công viên." },
+  arrangeEnd: { tokens: ["you", "music", "kind", "What", "of", "do", "like"], answer: "What kind of music do you like", pinyin: "", vi: "Bạn thích loại nhạc nào?" },
+  },
+  "l2-22": {
+  lines: [
+    line("Brian", "Neerja, can I tell you a secret?", "", "Neerja, tôi có thể kể cho chị một bí mật không?", "妮尔佳，我可以告诉你一个秘密吗？␞नीरजा, मैं तुम्हें एक रहस्य बता सकता हूँ?␞Neerja, bolehkah aku memberitahumu sebuah rahasia?"),
+    line("Neerja", "Of course! You can trust me. Oh, is that a ring?", "", "Tất nhiên rồi! Anh có thể tin tôi. Ồ, đó là nhẫn à?", "当然可以！你可以相信我。哦，那是戒指吗？␞बिल्कुल! तुम मुझ पर भरोसा कर सकते हो। अरे, क्या वह अंगूठी है?␞Tentu saja! Kamu bisa percaya padaku. Oh, itu cincin?"),
+    line("Brian", "Yes. I want to ask Anna to marry me, but I'm so worried.", "", "Đúng vậy. Tôi muốn cầu hôn Anna, nhưng tôi lo quá.", "是的。我想向安娜求婚，可是我好紧张。␞हाँ। मैं अन्ना से शादी के लिए पूछना चाहता हूँ, लेकिन मैं बहुत चिंतित हूँ।␞Ya. Aku ingin melamar Anna, tapi aku khawatir sekali."),
+    line("Neerja", "Don't worry! Let's have a surprise party here on the roof.", "", "Đừng lo! Hãy tổ chức một bữa tiệc bất ngờ ở đây trên sân thượng.", "别担心！我们在屋顶开个惊喜派对吧。␞चिंता मत करो. चलो यहाँ छत पर एक आश्चर्य पार्टी करते हैं.␞Jangan khawatir! Ayo kita adakan pesta kejutan di atap ini."),
+    line("Brian", "That's a great idea! Will you help me invite our friends?", "", "Ý hay đấy! Chị giúp tôi mời bạn bè nhé?", "好主意！你能帮我邀请朋友们吗？␞यह एक महान विचार है! क्या आप हमारे दोस्तों को आमंत्रित करने में मेरी मदद करेंगे?␞Ide bagus! Maukah kamu membantuku mengundang teman-teman?"),
+    line("Neerja", "I promise to help. But nobody can tell Anna!", "", "Tôi hứa sẽ giúp. Nhưng không ai được nói với Anna!", "我答应帮你。但是谁也不能告诉安娜！␞मैं मदद करने का वादा करता हूँ. लेकिन कोई भी अन्ना को नहीं बता सकता!␞Aku berjanji akan membantu. Tapi tidak ada yang boleh memberi tahu Anna!"),
+    line("Brian", "Thank you. I'm lucky to have a neighbour like you.", "", "Cảm ơn chị. Tôi thật may mắn có người hàng xóm như chị.", "谢谢你。有你这样的邻居我真幸运。␞धन्यवाद. मैं भाग्यशाली हूँ कि मेरे पास आप जैसे पड़ोसी हैं.␞Terima kasih. Aku beruntung punya tetangga sepertimu."),
+    line("Neerja", "Don't forget to smile when she says yes!", "", "Đừng quên mỉm cười khi cô ấy nói đồng ý nhé!", "她答应的时候别忘了笑哦！␞मुस्कुराना मत भूलना जब वह हाँ कहती है!␞Jangan lupa tersenyum saat dia bilang ya!")
+  ],
+  chips: [
+    chip("Congratulations!", { vi: "Chúc mừng nhé!", th: "恭喜！␞बधाई हो!␞Selamat!" }, 0),
+    chip("I'm so happy for you.", { vi: "Tôi rất mừng cho bạn.", th: "我真为你高兴。␞मैं आपके लिए बहुत ख़ुश हूँ।␞Aku ikut senang untukmu." }, 1),
+    chip("Can you keep a secret?", { vi: "Bạn giữ bí mật được không?", th: "你能保守秘密吗？␞क्या आप राज़ रख सकते हैं?␞Bisakah kamu menjaga rahasia?" }, 2),
+    chip("I miss you.", { vi: "Tôi nhớ bạn.", th: "我想你。␞मुझे तुम्हारी याद आती है।␞Aku rindu kamu." }, 3)
+  ],
+  grammar: [
+    { hanzi: "She hopes to see you soon.", vi: "Cô ấy hy vọng sớm gặp bạn.", th: "她希望很快见到你。␞वह आपको जल्द ही देखने की उम्मीद करती है।␞Dia berharap segera bertemu denganmu.", image: "" },
+    { hanzi: "I forgot to buy a present.", vi: "Tôi quên mua quà.", th: "我忘了买礼物。␞मैं एक उपहार खरीदना भूल गया.␞Aku lupa membeli hadiah.", image: "" }
+  ],
+  arrangeMid: { tokens: ["secret", "keep", "promise", "I", "to", "your"], answer: "I promise to keep your secret", pinyin: "", vi: "Tôi hứa sẽ giữ bí mật của bạn." },
+  arrangeEnd: { tokens: ["party", "have", "decided", "We", "to", "a"], answer: "We decided to have a party", pinyin: "", vi: "Chúng tôi quyết định tổ chức một bữa tiệc." },
+  },
+  "l2-23": {
+  lines: [
+    line("Ryan", "Hello, Coach. Can I talk to you about my son Tom?", "", "Chào cô huấn luyện viên. Tôi có thể nói chuyện với cô về con trai tôi, Tom, không?", "你好，教练。我可以和你谈谈我儿子汤姆吗？␞हेलो, कोच. मैं अपने बेटे टॉम के बारे में बात कर सकते हैं?␞Halo, Pelatih. Bolehkah saya bicara dengan Anda tentang putra saya, Tom?"),
+    line("Imani", "Of course! Tom is a great kid. What's the problem?", "", "Tất nhiên! Tom là một cậu bé tuyệt vời. Có vấn đề gì vậy?", "当然可以！汤姆是个好孩子。有什么问题吗？␞बेशक! टॉम एक महान बच्चा है. क्या समस्या है?␞Tentu! Tom anak yang hebat. Apa masalahnya?"),
+    line("Ryan", "He says he's too slow and not tall enough for the team.", "", "Cháu nói cháu quá chậm và không đủ cao để vào đội.", "他说自己太慢，个子也不够高，进不了球队。␞वह कहता है कि वह बहुत धीमा है और टीम के लिए उतना लंबा नहीं है।␞Dia bilang dia terlalu lambat dan tidak cukup tinggi untuk tim."),
+    line("Imani", "That's not true. He is a very responsible player.", "", "Không phải vậy đâu. Cháu là một cầu thủ rất có trách nhiệm.", "不是这样的。他是一个很有责任心的球员。␞यह सच नहीं है. वह एक बहुत ही जिम्मेदार खिलाड़ी है.␞Itu tidak benar. Dia pemain yang sangat bertanggung jawab."),
+    line("Ryan", "Really? But he's so critical of himself.", "", "Thật sao? Nhưng cháu rất khắt khe với bản thân.", "真的吗？可是他对自己太苛刻了。␞लेकिन वह खुद के बारे में आलोचनात्मक है.␞Sungguh? Tapi dia sangat kritis terhadap dirinya sendiri."),
+    line("Imani", "I know. His passes are simple and very effective. He just needs to be more positive.", "", "Tôi biết. Những đường chuyền của cháu đơn giản mà rất hiệu quả. Cháu chỉ cần tích cực hơn.", "我知道。他的传球简单又很有效。他只是需要更积极一点。␞मुझे पता है. उसके पास सरल और बहुत प्रभावी हैं. वह सिर्फ अधिक सकारात्मक होने की जरूरत है.␞Saya tahu. Operannya sederhana dan sangat efektif. Dia hanya perlu lebih positif."),
+    line("Ryan", "Thank you. What can I do to help him?", "", "Cảm ơn cô. Tôi có thể làm gì để giúp cháu?", "谢谢你。我能做些什么帮助他呢？␞धन्यवाद. मैं उसे मदद करने के लिए क्या कर सकते हैं?␞Terima kasih. Apa yang bisa saya lakukan untuk membantunya?"),
+    line("Imani", "Just encourage him. Tell him he's good enough!", "", "Chỉ cần động viên cháu. Hãy nói với cháu rằng cháu đủ giỏi!", "多鼓励他就好。告诉他，他已经足够好了！␞उसे प्रोत्साहित करें, उसे बताएं कि वह पर्याप्त अच्छा है!␞Cukup semangati dia. Katakan padanya bahwa dia sudah cukup hebat!")
+  ],
+  chips: [
+    chip("What is she like?", { vi: "Cô ấy là người thế nào?", th: "她是个什么样的人？␞वह कैसी है?␞Dia orangnya seperti apa?" }, 0),
+    chip("He's very friendly.", { vi: "Anh ấy rất thân thiện.", th: "他很友好。␞वह बहुत मिलनसार है।␞Dia sangat ramah." }, 1),
+    chip("Don't be shy!", { vi: "Đừng ngại!", th: "别害羞！␞शरमाओ मत!␞Jangan malu!" }, 2),
+    chip("You're doing great!", { vi: "Bạn đang làm rất tốt!", th: "你做得很棒！␞आप बहुत अच्छा कर रहे हैं!␞Kamu hebat!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "The box is too heavy to lift.", vi: "Cái hộp quá nặng để nhấc lên.", th: "这个箱子太重了，搬不动。␞बक्सा उठाने के लिए बहुत भारी है।␞Kotak itu terlalu berat untuk diangkat.", image: "" },
+    { hanzi: "He isn't tall enough to play basketball.", vi: "Cậu ấy không đủ cao để chơi bóng rổ.", th: "他个子不够高，打不了篮球。␞वह बास्केटबॉल खेलने के लिए पर्याप्त लंबा नहीं है।␞Dia tidak cukup tinggi untuk bermain basket.", image: "" }
+  ],
+  arrangeMid: { tokens: ["ask", "shy", "is", "He", "too", "to", "questions"], answer: "He is too shy to ask questions", pinyin: "", vi: "Cậu ấy quá nhút nhát nên không dám đặt câu hỏi." },
+  arrangeEnd: { tokens: ["like", "is", "What", "he"], answer: "What is he like", pinyin: "", vi: "Cậu ấy là người như thế nào?" },
+  },
+  "l2-24": {
+  lines: [
+    line("Abeo", "Molly, it's midnight. Are you okay?", "", "Molly, nửa đêm rồi. Cậu ổn chứ?", "莫莉，已经半夜了。你还好吗？␞मॉली, आधी रात हो गई है। तुम ठीक हो?␞Molly, sudah tengah malam. Kamu baik-baik saja?"),
+    line("Molly", "Yeah, I'm fine. I just have a lot of work.", "", "Ừ, tớ ổn. Chỉ là tớ có nhiều việc quá.", "嗯，我没事。我只是有很多功课。␞हाँ, मैं ठीक हूँ। बस मेरे पास बहुत काम है।␞Ya, aku baik-baik saja. Aku cuma punya banyak tugas."),
+    line("Abeo", "Really? You look like you're in trouble.", "", "Thật không? Trông cậu như đang gặp rắc rối ấy.", "真的吗？你看起来像是遇到麻烦了。␞आप मुसीबत में हैं की तरह लग रहे हैं.␞Benarkah? Kamu kelihatan sedang dalam masalah."),
+    line("Molly", "Okay, I admit it. The exam makes me so nervous.", "", "Thôi được, tớ thừa nhận. Kỳ thi làm tớ lo lắng quá.", "好吧，我承认。考试让我非常紧张。␞ठीक है, मैं मानती हूँ। परीक्षा मुझे बहुत घबराहट में डाल देती है।␞Oke, aku mengaku. Ujian itu membuatku sangat gugup."),
+    line("Abeo", "I understand. That's a lot of pressure.", "", "Tớ hiểu. Áp lực lớn thật đấy.", "我理解。那压力真的很大。␞मैं समझता हूँ. यह आप पर बहुत दबाव है.␞Aku mengerti. Itu tekanan yang besar."),
+    line("Molly", "What if I make a mistake and fail?", "", "Nếu tớ mắc lỗi và trượt thì sao?", "万一我犯错没考过怎么办？␞अगर मुझसे गलती हो गई और मैं फेल हो गई तो?␞Bagaimana kalau aku membuat kesalahan dan gagal?"),
+    line("Abeo", "Everyone makes mistakes. Imagine it's just another class.", "", "Ai cũng mắc lỗi mà. Hãy tưởng tượng đó chỉ là một buổi học khác thôi.", "每个人都会犯错。就把它想象成又一堂普通的课。␞हर कोई गलतियाँ करते हैं. कल्पना कीजिए कि यह सिर्फ एक और कक्षा है.␞Semua orang membuat kesalahan. Bayangkan itu hanya kelas biasa."),
+    line("Molly", "You're absolutely right. Thanks, Abeo. I feel better now.", "", "Cậu hoàn toàn đúng. Cảm ơn Abeo. Giờ tớ thấy khá hơn rồi.", "你说得完全对。谢谢你，阿贝奥。我现在感觉好多了。␞आप बिल्कुल सही हैं. धन्यवाद, एबेओ. मैं अब बेहतर महसूस कर रहा हूँ.␞Kamu benar sekali. Terima kasih, Abeo. Aku merasa lebih baik sekarang.")
+  ],
+  chips: [
+    chip("How do you feel?", { vi: "Bạn cảm thấy thế nào?", th: "你感觉怎么样？␞आप कैसा महसूस कर रहे हैं?␞Bagaimana perasaanmu?" }, 0),
+    chip("I'm so happy for you!", { vi: "Tôi rất mừng cho bạn!", th: "我真为你高兴！␞मैं आपके लिए बहुत खुश हूँ!␞Aku sangat senang untukmu!" }, 1),
+    chip("Take it easy.", { vi: "Cứ thoải mái đi.", th: "放轻松。␞आराम से।␞Santai saja." }, 2),
+    chip("Cheer up!", { vi: "Vui lên nào!", th: "振作起来！␞खुश हो जाओ!␞Semangat!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Loud music makes me tired.", vi: "Nhạc to làm tôi mệt.", th: "吵闹的音乐让我很累。␞जोर से संगीत मुझे थका थका कर देता है।␞Musik keras membuatku lelah.", image: "" },
+    { hanzi: "What makes you so happy today?", vi: "Điều gì làm bạn vui thế hôm nay?", th: "今天什么事让你这么开心？␞आज आपको इतना खुश क्या कर रहा है?␞Apa yang membuatmu begitu senang hari ini?", image: "" }
+  ],
+  arrangeMid: { tokens: ["feeling", "are", "How", "you"], answer: "How are you feeling", pinyin: "", vi: "Bạn cảm thấy thế nào?" },
+  arrangeEnd: { tokens: ["me", "news", "The", "made", "happy"], answer: "The news made me happy", pinyin: "", vi: "Tin đó làm tôi vui." },
+  },
+  "l2-25": {
+  lines: [
+    line("William", "Good morning, Ezinne! Six o'clock exactly, as usual.", "", "Chào buổi sáng, Ezinne! Đúng sáu giờ, như mọi khi.", "早上好，埃津内！和平常一样，六点整。␞शुभ प्रभात, Ezinne! ठीक छह बजे, हमेशा की तरह।␞Selamat pagi, Ezinne! Tepat jam enam, seperti biasa."),
+    line("Ezinne", "Good morning, William! Is that coffee mine?", "", "Chào buổi sáng, William! Ly cà phê đó là của tôi à?", "早上好，威廉！那杯咖啡是我的吗？␞गुड मॉर्निंग, विलियम! क्या यह कॉफी मेरा है?␞Selamat pagi, William! Apakah kopi itu punyaku?"),
+    line("William", "Of course. You generally take it with milk, right?", "", "Tất nhiên. Cô thường uống với sữa, đúng không?", "当然。你一般加牛奶，对吧？␞आप आमतौर पर इसे दूध के साथ लेते हैं, है ना?␞Tentu. Kamu biasanya minum dengan susu, kan?"),
+    line("Ezinne", "Yes, please. I'm not rushing today. The trains are late.", "", "Vâng ạ. Hôm nay tôi không vội. Tàu bị trễ.", "好的，谢谢。我今天不赶时间。火车晚点了。␞हाँ, कृपया. मैं आज जल्दी नहीं कर रहा हूँ. ट्रेनें देर हो रही है.␞Ya, tolong. Aku tidak terburu-buru hari ini. Keretanya terlambat."),
+    line("William", "The entire town is in fog. Are you delivering letters on your bike?", "", "Cả thị trấn chìm trong sương mù. Cô đang đi phát thư bằng xe đạp à?", "整个小镇都被雾笼罩了。你骑车去送信吗？␞पूरा शहर धुंध में है. क्या तुम अपनी बाइक पर पत्र ले जाते हो?␞Seluruh kota tertutup kabut. Apakah kamu mengantar surat dengan sepeda?"),
+    line("Ezinne", "Yes, but I avoid the main road. I go through the park.", "", "Vâng, nhưng tôi tránh đường chính. Tôi đi qua công viên.", "是的，但我避开大路，从公园穿过去。␞हाँ, लेकिन मैं मुख्य सड़क से बचता हूँ. मैं पार्क के माध्यम से जाता हूँ.␞Ya, tapi aku menghindari jalan utama. Aku lewat taman."),
+    line("William", "Good idea. Let's pause and enjoy the quiet morning.", "", "Ý hay đấy. Hãy dừng lại và tận hưởng buổi sáng yên tĩnh.", "好主意。我们停一下，享受这个安静的早晨吧。␞अच्छा विचार. चलो रुकते हैं और शांत सुबह का आनंद लें.␞Ide bagus. Mari berhenti sejenak dan menikmati pagi yang tenang."),
+    line("Ezinne", "I simply love this part of my day!", "", "Đơn giản là tôi rất thích khoảnh khắc này trong ngày!", "我就是喜欢一天中的这个时候！␞मैं बस अपने दिन के इस हिस्से को प्यार करता हूँ!␞Aku sangat suka bagian hari ini!")
+  ],
+  chips: [
+    chip("What time is it?", { vi: "Mấy giờ rồi?", th: "现在几点？␞कितने बजे हैं?␞Jam berapa sekarang?" }, 0),
+    chip("I'm running late!", { vi: "Tôi bị muộn rồi!", th: "我要迟到了！␞मुझे देर हो रही है!␞Aku terlambat!" }, 1),
+    chip("See you tomorrow!", { vi: "Hẹn gặp lại ngày mai!", th: "明天见！␞कल मिलते हैं!␞Sampai jumpa besok!" }, 2),
+    chip("Have a good day!", { vi: "Chúc một ngày tốt lành!", th: "祝你今天愉快！␞आपका दिन शुभ हो!␞Semoga harimu menyenangkan!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "He generally drinks tea, but today he's drinking coffee.", vi: "Anh ấy thường uống trà, nhưng hôm nay anh ấy đang uống cà phê.", th: "他一般喝茶，但今天他在喝咖啡。␞वह आमतौर पर चाय पीता है, लेकिन आज कॉफी पी रहा है।␞Dia biasanya minum teh, tapi hari ini dia minum kopi.", image: "" },
+    { hanzi: "I walk to school every day.", vi: "Tôi đi bộ đến trường mỗi ngày.", th: "我每天走路去上学。␞मैं रोज स्कूल जाता हूँ।␞Aku berjalan kaki ke sekolah setiap hari.", image: "" }
+  ],
+  arrangeMid: { tokens: ["up", "you", "time", "What", "do", "get"], answer: "What time do you get up", pinyin: "", vi: "Bạn dậy lúc mấy giờ?" },
+  arrangeEnd: { tokens: ["late", "I'm", "Today", "working"], answer: "Today I'm working late", pinyin: "", vi: "Hôm nay tôi làm muộn." },
+  },
+  "l2-26": {
+  lines: [
+    line("Emily", "Excuse me, officer. I think I'm lost.", "", "Xin lỗi anh cảnh sát. Tôi nghĩ là tôi bị lạc rồi.", "打扰一下，警官。我想我迷路了。␞मुझे क्षमा करें, अधिकारी, मुझे लगता है कि मैं खो गया हूँ.␞Permisi, Pak Polisi. Sepertinya saya tersesat."),
+    line("Chilemba", "No problem. Where do you want to go?", "", "Không sao. Cô muốn đi đâu?", "没问题。你想去哪儿？␞कोई समस्या नहीं है. मंज़िल कहाँ जाना चाहते?␞Tidak masalah. Anda mau ke mana?"),
+    line("Emily", "I want to visit the market in the hills, beyond the city.", "", "Tôi muốn đến khu chợ trên đồi, ở phía bên kia thành phố.", "我想去城市那边山上的市场。␞मैं शहर के बाहर पहाड़ियों में बाजार जाना चाहता.␞Saya ingin mengunjungi pasar di perbukitan, di seberang kota."),
+    line("Chilemba", "Then take a bus from the central station. Cross the road at the lights.", "", "Vậy cô hãy bắt xe buýt ở bến trung tâm. Băng qua đường ở chỗ đèn giao thông.", "那就从中央车站坐公交车。在红绿灯处过马路。␞फिर सेंट्रल स्टेशन से बस पकड़ो और लाइट पर सड़क करो।␞Kalau begitu, naiklah bus dari terminal pusat. Seberangi jalan di lampu lalu lintas."),
+    line("Emily", "And then? Which direction?", "", "Rồi sau đó? Đi hướng nào ạ?", "然后呢？往哪个方向走？␞और फिर किस दिशा में?␞Lalu? Ke arah mana?"),
+    line("Chilemba", "Go straight for two blocks, then turn left at the church.", "", "Đi thẳng hai dãy nhà, rồi rẽ trái ở nhà thờ.", "直走两个街区，然后在教堂那里左转。␞दो ब्लॉक सीधे जाओ, फिर चर्च में बाईं ओर मुड़ो।␞Jalan lurus dua blok, lalu belok kiri di gereja."),
+    line("Emily", "Is it far? There's so much traffic!", "", "Có xa không? Xe cộ đông quá!", "远吗？车好多啊！␞क्या यह बहुत दूर है, इतना ट्रैफिक है!␞Apakah jauh? Lalu lintasnya ramai sekali!"),
+    line("Chilemba", "No, just take the path through the park. It's quiet there.", "", "Không, cô cứ đi theo lối qua công viên. Ở đó yên tĩnh.", "不远，走穿过公园的小路就行。那里很安静。␞नहीं, बस पार्क के माध्यम से पथ ले. यह वहाँ शांत है.␞Tidak, ambil saja jalan setapak melewati taman. Di sana sepi.")
+  ],
+  chips: [
+    chip("Excuse me, where is the bus stop?", { vi: "Xin lỗi, trạm xe buýt ở đâu?", th: "请问，公交车站在哪里？␞माफ़ कीजिए, बस स्टॉप कहाँ है?␞Permisi, di mana halte bus?" }, 0),
+    chip("Go straight ahead.", { vi: "Đi thẳng về phía trước.", th: "一直往前走。␞सीधे आगे जाइए।␞Jalan lurus ke depan." }, 1),
+    chip("It's on your left.", { vi: "Nó ở bên trái bạn.", th: "在你的左边。␞यह आपके बाईं ओर है।␞Ada di sebelah kiri Anda." }, 2),
+    chip("I'm lost.", { vi: "Tôi bị lạc rồi.", th: "我迷路了。␞मैं रास्ता भूल गया हूँ।␞Saya tersesat." }, 3)
+  ],
+  grammar: [
+    { hanzi: "Go straight and turn left at the church.", vi: "Đi thẳng rồi rẽ trái ở nhà thờ.", th: "直走，在教堂那里左转。␞सीधे जाओ और चर्च में बाईं ओर मुड़ो।␞Jalan lurus lalu belok kiri di gereja.", image: "" },
+    { hanzi: "Cross the road and take the path through the park.", vi: "Băng qua đường và đi theo lối qua công viên.", th: "过马路，然后走穿过公园的小路。␞सड़क पार करो और पार्क के माध्यम से पथ ले लो।␞Seberangi jalan dan ambil jalan setapak melewati taman.", image: "" }
+  ],
+  arrangeMid: { tokens: ["the", "get", "do", "me", "Excuse", "how", "I", "to", "station"], answer: "Excuse me how do I get to the station", pinyin: "", vi: "Xin lỗi, làm sao để đến nhà ga?" },
+  arrangeEnd: { tokens: ["the", "next", "It's", "to", "bank"], answer: "It's next to the bank", pinyin: "", vi: "Nó ở cạnh ngân hàng." },
+  },
+  "l2-27": {
+  lines: [
+    line("Liam", "Good morning! I'm Liam from Town Radio. Can I ask you a few questions?", "", "Chào buổi sáng! Tôi là Liam ở Đài phát thanh thị trấn. Tôi có thể hỏi bà vài câu không?", "早上好！我是镇广播电台的利亚姆。我可以问您几个问题吗？␞सुप्रभात! मैं टाउन रेडियो से लियाम हूँ. क्या मैं आपसे कुछ सवाल पूछ सकता हूँ?␞Selamat pagi! Saya Liam dari Radio Kota. Boleh saya bertanya beberapa hal?"),
+    line("Sonia", "Of course. It's a big day for our town.", "", "Tất nhiên. Hôm nay là một ngày trọng đại của thị trấn chúng ta.", "当然可以。今天对我们小镇来说是个大日子。␞बेशक. यह हमारे शहर के लिए एक बड़ा दिन है.␞Tentu. Ini hari besar untuk kota kita."),
+    line("Liam", "You're a candidate in the election. What are you going to change?", "", "Bà là ứng cử viên trong cuộc bầu cử. Bà sẽ thay đổi điều gì?", "您是这次选举的候选人。您打算改变什么？␞चुनाव में आप एक उम्मीदवार हैं. आप क्या बदलने जा रहे हैं?␞Anda kandidat dalam pemilu ini. Apa yang akan Anda ubah?"),
+    line("Sonia", "First, I'm going to reform the town committee. It must be open to everyone.", "", "Trước hết, tôi sẽ cải cách ủy ban thị trấn. Nó phải mở cửa cho tất cả mọi người.", "首先，我要改革镇委员会。它必须对所有人开放。␞सबसे पहले, मैं शहर की समिति में सुधार करने जा रहा हूँ।␞Pertama, saya akan mereformasi komite kota. Komite harus terbuka untuk semua orang."),
+    line("Liam", "Many people are worried about crime. What will you do?", "", "Nhiều người lo lắng về tội phạm. Bà sẽ làm gì?", "很多人担心犯罪问题。您会怎么做？␞बहुत से लोग अपराध के बारे में चिंतित हैं। आप क्या करेंगे?␞Banyak orang khawatir soal kejahatan. Apa yang akan Anda lakukan?"),
+    line("Sonia", "I was a lawyer in court for ten years. I will work closely with the police.", "", "Tôi đã làm luật sư ở tòa án mười năm. Tôi sẽ làm việc chặt chẽ với cảnh sát.", "我当过十年法庭律师。我会和警察密切合作。␞मैं दस साल तक अदालत में वकील रहा हूँ। मैं पुलिस के साथ मिलकर काम करूंगा।␞Saya pengacara di pengadilan selama sepuluh tahun. Saya akan bekerja sama erat dengan polisi."),
+    line("Liam", "And jobs for young people?", "", "Còn việc làm cho người trẻ thì sao?", "那年轻人的就业呢？␞और युवाओं के लिए नौकरी?␞Dan pekerjaan untuk anak muda?"),
+    line("Sonia", "We're going to establish a new job agency. I promise I won't forget them!", "", "Chúng tôi sẽ thành lập một cơ quan việc làm mới. Tôi hứa sẽ không quên họ!", "我们将成立一个新的就业机构。我保证不会忘记他们！␞हम एक नई नौकरी एजेंसी स्थापित करने जा रहे हैं. मैं वादा करता हूँ कि मैं उन्हें नहीं भूलूँगा!␞Kami akan mendirikan badan penyalur kerja baru. Saya berjanji tidak akan melupakan mereka!")
+  ],
+  chips: [
+    chip("Who will you vote for?", { vi: "Bạn sẽ bầu cho ai?", th: "你会投票给谁？␞आप किसे वोट देंगे?␞Kamu akan memilih siapa?" }, 0),
+    chip("I don't agree.", { vi: "Tôi không đồng ý.", th: "我不同意。␞मैं सहमत नहीं हूँ।␞Saya tidak setuju." }, 1),
+    chip("That's against the law.", { vi: "Điều đó là phạm luật.", th: "那是违法的。␞यह कानून के ख़िलाफ़ है।␞Itu melanggar hukum." }, 2),
+    chip("Everyone has the right to vote.", { vi: "Ai cũng có quyền bầu cử.", th: "每个人都有投票权。␞हर किसी को वोट देने का अधिकार है।␞Semua orang berhak memilih." }, 3)
+  ],
+  grammar: [
+    { hanzi: "I promise I will listen to everyone.", vi: "Tôi hứa tôi sẽ lắng nghe mọi người.", th: "我保证会倾听每个人的意见。␞मैं वादा करता हूँ कि मैं सबको सुनूंगा।␞Saya berjanji akan mendengarkan semua orang.", image: "" },
+    { hanzi: "We are going to open a new library next year.", vi: "Năm sau chúng tôi sẽ mở một thư viện mới.", th: "我们明年要开一座新图书馆。␞हम अगले वर्ष एक नई पुस्तकालय खोलने जा रहे हैं।␞Kami akan membuka perpustakaan baru tahun depan.", image: "" }
+  ],
+  arrangeMid: { tokens: ["vote", "will", "Who", "you", "for"], answer: "Who will you vote for", pinyin: "", vi: "Bạn sẽ bỏ phiếu cho ai?" },
+  arrangeEnd: { tokens: ["vote", "going", "I'm", "to", "tomorrow"], answer: "I'm going to vote tomorrow", pinyin: "", vi: "Ngày mai tôi sẽ đi bỏ phiếu." },
+  },
+  "l2-28": {
+  lines: [
+    line("Elimu", "Good morning! Are you the scientist from the clean-up group?", "", "Chào buổi sáng! Cô là nhà khoa học của nhóm dọn bãi biển phải không?", "早上好！你是清洁小组的那位科学家吗？␞सुप्रभात! क्या आप सफाई समूह के वैज्ञानिक हैं?␞Selamat pagi! Apakah Anda ilmuwan dari kelompok bersih pantai?"),
+    line("Leah", "Yes, I'm Leah. Look at all this plastic waste!", "", "Vâng, tôi là Leah. Ông nhìn đống rác nhựa này xem!", "是的，我是莉娅。看看这些塑料垃圾！␞हाँ, मैं लीआ हूँ। देखो, यहाँ कितना सारा प्लास्टिक कचरा है!␞Ya, saya Leah. Lihat semua sampah plastik ini!"),
+    line("Elimu", "Neither my father nor my grandfather saw so much rubbish.", "", "Cả cha lẫn ông tôi đều chưa từng thấy nhiều rác như thế.", "我父亲和我祖父都没见过这么多垃圾。␞न तो मेरे पिता ने और न ही मेरे दादा ने इतनी बकवास देखी थी।␞Ayah saya maupun kakek saya tidak pernah melihat sampah sebanyak ini."),
+    line("Leah", "It damages the sea. The turtle population is in decline.", "", "Nó gây hại cho biển. Số lượng rùa biển đang giảm.", "它会破坏海洋。海龟的数量在减少。␞यह समुद्र को नुकसान पहुंचाता है। कछुआ की आबादी घट रही है।␞Sampah ini merusak laut. Populasi penyu menurun."),
+    line("Elimu", "That's terrible. What should we do?", "", "Thật kinh khủng. Chúng ta nên làm gì?", "太可怕了。我们应该怎么做？␞यह भयानक है. हमें क्या करना चाहिए?␞Mengerikan. Apa yang sebaiknya kita lakukan?"),
+    line("Leah", "Boats shouldn't leave old nets in the water. And we should stop using plastic bags.", "", "Thuyền không nên bỏ lưới cũ dưới nước. Và chúng ta nên ngừng dùng túi nhựa.", "船不应该把旧渔网留在水里。我们也应该停止使用塑料袋。␞नौकाओं को पुराने जाल पानी में नहीं छोड़ने चाहिए। और हमें प्लास्टिक के बैग का उपयोग करना बंद कर देना चाहिए।␞Perahu sebaiknya tidak meninggalkan jaring tua di air. Dan kita sebaiknya berhenti memakai kantong plastik."),
+    line("Elimu", "I will tell the other fishermen. We can all help.", "", "Tôi sẽ nói với các ngư dân khác. Tất cả chúng ta đều có thể giúp.", "我会告诉其他渔民。我们都可以帮忙。␞मैं अन्य मछुआरों को बताऊंगा।␞Saya akan memberi tahu nelayan lain. Kita semua bisa membantu."),
+    line("Leah", "Thank you! Every contribution protects the environment.", "", "Cảm ơn ông! Mỗi sự đóng góp đều bảo vệ môi trường.", "谢谢您！每一份贡献都在保护环境。␞धन्यवाद! हर योगदान पर्यावरण की रक्षा करता है।␞Terima kasih! Setiap kontribusi melindungi lingkungan.")
+  ],
+  chips: [
+    chip("We should save water.", { vi: "Chúng ta nên tiết kiệm nước.", th: "我们应该节约用水。␞हमें पानी बचाना चाहिए।␞Kita harus menghemat air." }, 0),
+    chip("Please recycle this.", { vi: "Làm ơn tái chế cái này.", th: "请回收这个。␞कृपया इसे रीसायकल करें।␞Tolong daur ulang ini." }, 1),
+    chip("Turn off the lights, please.", { vi: "Làm ơn tắt đèn.", th: "请关灯。␞कृपया लाइट बंद करें।␞Tolong matikan lampu." }, 2),
+    chip("Keep the beach clean!", { vi: "Hãy giữ bãi biển sạch sẽ!", th: "保持海滩清洁！␞समुद्र तट को साफ़ रखें!␞Jaga kebersihan pantai!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "You should turn off the lights.", vi: "Bạn nên tắt đèn.", th: "你应该关灯。␞तुम्हें रोशनी बंद करनी चाहिए।␞Kamu sebaiknya mematikan lampu.", image: "" },
+    { hanzi: "We shouldn't use so many plastic bags.", vi: "Chúng ta không nên dùng nhiều túi nhựa như vậy.", th: "我们不应该用那么多塑料袋。␞हमें इतने प्लास्टिक बैग का उपयोग नहीं करना चाहिए।␞Kita sebaiknya tidak memakai begitu banyak kantong plastik.", image: "" }
+  ],
+  arrangeMid: { tokens: ["more", "should", "We", "recycle"], answer: "We should recycle more", pinyin: "", vi: "Chúng ta nên tái chế nhiều hơn." },
+  arrangeEnd: { tokens: ["very", "air", "The", "is", "polluted"], answer: "The air is very polluted", pinyin: "", vi: "Không khí rất ô nhiễm." },
+  },
+  "l2-29": {
+  lines: [
+    line("James", "Hi Luna! Wow, look at all these lanterns!", "", "Chào Luna! Ồ, nhìn bao nhiêu là đèn lồng kìa!", "你好，露娜！哇，看看这些灯笼！␞हाय लून! वाह, इन सभी लालटेन को देखो!␞Hai Luna! Wah, lihat semua lentera ini!"),
+    line("Luna", "Welcome, James! This year marks a decade of our festival.", "", "Chào mừng anh, James! Năm nay đánh dấu mười năm lễ hội của chúng tôi.", "欢迎你，詹姆斯！今年是我们节日的第十年。␞स्वागत है, जेम्स! इस साल हमारे त्योहार के दस साल पूरे हो रहे हैं।␞Selamat datang, James! Tahun ini menandai satu dekade festival kami."),
+    line("James", "Thank you for the invitation. Can I ask you a favor?", "", "Cảm ơn chị đã mời. Tôi nhờ chị một việc được không?", "谢谢你的邀请。我能请你帮个忙吗？␞निमंत्रण के लिए धन्यवाद। क्या मैं आपसे एक मदद माँग सकता हूँ?␞Terima kasih atas undangannya. Boleh aku minta tolong?"),
+    line("Luna", "Of course. What do you need?", "", "Tất nhiên rồi. Anh cần gì?", "当然。你需要什么？␞बेशक. क्या आप की जरूरत है??␞Tentu saja. Kamu butuh apa?"),
+    line("James", "Please introduce me to the lantern makers. I want to take their photos.", "", "Hãy giới thiệu tôi với những người làm đèn lồng nhé. Tôi muốn chụp ảnh họ.", "请把我介绍给做灯笼的师傅。我想给他们拍照。␞कृपया मुझे लालटेन बनाने वालों से मिलवा दीजिए। मैं उनकी तस्वीरें लेना चाहता हूँ।␞Tolong kenalkan aku pada para pembuat lentera. Aku ingin memotret mereka."),
+    line("Luna", "Sure. But the weather report says it will rain on Saturday.", "", "Được thôi. Nhưng dự báo thời tiết nói thứ Bảy trời sẽ mưa.", "好的。不过天气预报说星期六会下雨。␞निश्चित रूप से, लेकिन मौसम रिपोर्ट कहती है कि शनिवार को बारिश होगी।␞Tentu. Tapi ramalan cuaca bilang hari Sabtu akan hujan."),
+    line("James", "Then shall we move the dragon parade to Sunday night?", "", "Vậy chúng ta dời buổi diễu hành rồng sang tối Chủ nhật nhé?", "那我们把舞龙游行改到星期天晚上好吗？␞तो क्या हम ड्रैगन परेड को रविवार की रात में ले जाएँ?␞Kalau begitu, bagaimana kalau parade naga dipindah ke Minggu malam?"),
+    line("Luna", "Good idea! I'll confirm it with the team at nine o'clock.", "", "Ý hay đấy! Tôi sẽ xác nhận với cả nhóm lúc chín giờ.", "好主意！我九点和团队确认一下。␞अच्छा विचार. मैं नौ बजे टीम के साथ इसकी पुष्टि करूंगा.␞Ide bagus! Aku akan mengonfirmasinya dengan tim jam sembilan.")
+  ],
+  chips: [
+    chip("Happy festival!", { vi: "Lễ hội vui vẻ!", th: "节日快乐！␞त्योहार की शुभकामनाएँ!␞Selamat merayakan festival!" }, 0),
+    chip("When does it start?", { vi: "Khi nào bắt đầu?", th: "什么时候开始？␞यह कब शुरू होता है?␞Kapan mulainya?" }, 1),
+    chip("Shall we go together?", { vi: "Chúng ta đi cùng nhau nhé?", th: "我们一起去好吗？␞क्या हम साथ चलें?␞Bagaimana kalau kita pergi bersama?" }, 2),
+    chip("See you at eight!", { vi: "Hẹn gặp lúc tám giờ!", th: "八点见！␞आठ बजे मिलते हैं!␞Sampai jumpa jam delapan!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "The parade starts at seven o'clock.", vi: "Cuộc diễu hành bắt đầu lúc bảy giờ.", th: "游行七点开始。␞परेड सात बजे शुरू होती है।␞Paradenya mulai jam tujuh.", image: "" },
+    { hanzi: "We always visit our grandparents in the summer.", vi: "Chúng tôi luôn về thăm ông bà vào mùa hè.", th: "我们总是在夏天去看望祖父母。␞हम हमेशा गर्मियों में अपने दादा-दादी से मिलने जाते हैं।␞Kami selalu mengunjungi kakek nenek di musim panas.", image: "" }
+  ],
+  arrangeMid: { tokens: ["in", "festival", "The", "is", "September"], answer: "The festival is in September", pinyin: "", vi: "Lễ hội diễn ra vào tháng Chín." },
+  arrangeEnd: { tokens: ["fireworks", "watch", "Let's", "the", "tonight"], answer: "Let's watch the fireworks tonight", pinyin: "", vi: "Tối nay chúng ta đi xem pháo hoa nhé." },
+  },
+  "l2-30": {
+  lines: [
+    line("Libby", "Mitchell! Welcome to London. How was your flight?", "", "Mitchell! Chào mừng anh đến London. Chuyến bay thế nào?", "米切尔！欢迎来到伦敦。航班怎么样？␞मिशेल, लंदन में आपका स्वागत है. सूरज, आपकी उड़ान कैसी रही?␞Mitchell! Selamat datang di London. Bagaimana penerbangannya?"),
+    line("Mitchell", "Long, but fine. I brought more letters from my students.", "", "Dài, nhưng ổn. Tôi mang thêm thư của học sinh tôi đây.", "很长，不过还好。我又带来了我学生的信。␞लंबे, लेकिन ठीक है. मैं अपने छात्रों से और पत्र लाया है..␞Lama, tapi baik-baik saja. Aku membawa surat-surat lagi dari murid-muridku."),
+    line("Libby", "Wonderful! My class has prepared some questions for you.", "", "Tuyệt quá! Lớp tôi đã chuẩn bị vài câu hỏi cho anh.", "太好了！我的班级给你准备了一些问题。␞अद्भुत! मेरी कक्षा ने आपके लिए कुछ प्रश्न तैयार किए हैं।␞Hebat! Kelasku sudah menyiapkan beberapa pertanyaan untukmu."),
+    line("Mitchell", "Great. One boy told me that he wants to visit London.", "", "Hay quá. Một cậu bé nói với tôi rằng cậu ấy muốn đến London.", "太好了。一个男孩告诉我他想来伦敦。␞एक लड़के ने मुझे बताया कि वह लंदन जाना चाहता है।␞Bagus. Seorang anak laki-laki bilang padaku bahwa dia ingin mengunjungi London."),
+    line("Libby", "Really? Some replies were very brief at first.", "", "Thật sao? Lúc đầu có vài lá thư trả lời rất ngắn.", "真的吗？一开始有些回信很简短。␞कुछ उत्तर शुरू में बहुत संक्षिप्त थे।␞Benarkah? Awalnya beberapa balasan sangat singkat."),
+    line("Mitchell", "Yes, but voice messages helped them express their ideas.", "", "Đúng vậy, nhưng tin nhắn thoại đã giúp các em bày tỏ ý tưởng.", "是的，不过语音消息帮助他们表达了自己的想法。␞हाँ, लेकिन आवाज संदेशों ने उन्हें अपने विचार व्यक्त करने में मदद की।␞Ya, tapi pesan suara membantu mereka mengungkapkan ide-ide mereka."),
+    line("Libby", "Could you give a short speech to my class at ten?", "", "Anh có thể phát biểu ngắn trước lớp tôi lúc mười giờ không?", "你能十点给我的班级做个简短的演讲吗？␞क्या आप दस बजे मेरी कक्षा के लिए एक छोटा भाषण दे सकते हैं?␞Bisakah kamu memberikan pidato singkat di kelasku jam sepuluh?"),
+    line("Mitchell", "Of course. I'll teach them a funny New Zealand expression!", "", "Tất nhiên rồi. Tôi sẽ dạy các em một cách nói vui của New Zealand!", "当然。我要教他们一句有趣的新西兰说法！␞बेशक. मैं उन्हें एक अजीब न्यूजीलैंड अभिव्यक्ति सिखा देंगे!␞Tentu saja. Aku akan mengajari mereka ungkapan lucu dari Selandia Baru!")
+  ],
+  chips: [
+    chip("Thanks for your message.", { vi: "Cảm ơn tin nhắn của bạn.", th: "谢谢你的消息。␞आपके संदेश के लिए धन्यवाद।␞Terima kasih atas pesanmu." }, 0),
+    chip("Sorry, can you repeat that?", { vi: "Xin lỗi, bạn nhắc lại được không?", th: "对不起，你能再说一遍吗？␞माफ़ कीजिए, क्या आप दोहरा सकते हैं?␞Maaf, bisa diulangi?" }, 1),
+    chip("I'll text you.", { vi: "Tôi sẽ nhắn tin cho bạn.", th: "我给你发短信。␞मैं आपको मैसेज करूँगा।␞Nanti aku kirim pesan." }, 2),
+    chip("Keep in touch!", { vi: "Giữ liên lạc nhé!", th: "保持联系！␞संपर्क में रहना!␞Tetap berhubungan ya!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "He said that he was hungry.", vi: "Anh ấy nói rằng anh ấy đói.", th: "他说他饿了。␞उसने कहा कि उसे भूख लगी है।␞Dia bilang dia lapar.", image: "" },
+    { hanzi: "She told me that the shop was closed.", vi: "Cô ấy bảo tôi rằng cửa hàng đã đóng cửa.", th: "她告诉我商店关门了。␞उसने मुझे बताया कि दुकान बंद थी।␞Dia memberitahuku bahwa tokonya sudah tutup.", image: "" }
+  ],
+  arrangeMid: { tokens: ["letter", "for", "Thanks", "your"], answer: "Thanks for your letter", pinyin: "", vi: "Cảm ơn thư của bạn." },
+  arrangeEnd: { tokens: ["soon", "write", "Please", "back"], answer: "Please write back soon", pinyin: "", vi: "Hãy sớm viết thư trả lời nhé." },
+  },
+  "l2-31": {
+  lines: [
+    line("Christopher", "Good morning! I'm Christopher. I brought the two vases.", "", "Chào buổi sáng! Tôi là Christopher. Tôi đã mang hai chiếc bình đến.", "早上好！我是克里斯托弗。我把两只瓶子带来了。␞मैं क्रिस्टोफर हूँ, मैंने दो फूलदान लाए हैं।␞Selamat pagi! Saya Christopher. Saya membawa dua vas itu."),
+    line("Yan", "Welcome! Please put them on the table. Let's compare them.", "", "Chào mừng anh! Hãy đặt chúng lên bàn. Chúng ta cùng so sánh nhé.", "欢迎！请把它们放在桌上。我们来比较一下。␞स्वागत है! कृपया उन्हें मेज पर रखो. चलो उन्हें तुलना करते हैं.␞Selamat datang! Silakan taruh di meja. Mari kita bandingkan."),
+    line("Christopher", "They look the same to me. They're equal in size.", "", "Với tôi chúng trông giống nhau. Chúng bằng nhau về kích thước.", "在我看来它们一样。它们大小相同。␞वे मेरे लिए एक जैसे लग रहे हैं. वे बराबर आकार में हैं.␞Bagi saya keduanya terlihat sama. Ukurannya setara."),
+    line("Yan", "Yes, but this blue is not as bright as that one.", "", "Đúng, nhưng màu xanh này không sáng bằng màu xanh kia.", "是的，不过这个蓝色没有那个鲜艳。␞हाँ, लेकिन यह नीला उस एक के रूप में उज्ज्वल नहीं है है.␞Ya, tapi biru yang ini tidak secerah yang itu."),
+    line("Christopher", "Is that a good sign or a bad sign?", "", "Đó là dấu hiệu tốt hay xấu?", "这是好兆头还是坏兆头？␞क्या यह एक अच्छा संकेत है या बुरा संकेत?␞Itu pertanda baik atau buruk?"),
+    line("Yan", "A good sign. Real old paint is softer. This one is from the Ming period!", "", "Dấu hiệu tốt. Sơn cổ thật thì dịu màu hơn. Chiếc này là từ thời nhà Minh!", "好兆头。真正的古颜料更柔和。这只是明代的！␞एक अच्छा संकेत. असली पुराने पेंट नरम है. यह मिंग अवधि से है!␞Pertanda baik. Cat tua yang asli lebih lembut. Yang ini dari zaman Ming!"),
+    line("Christopher", "Wow! And the second one?", "", "Ồ! Còn chiếc thứ hai?", "哇！那第二只呢？␞वाह! और दूसरा वाला?␞Wah! Lalu yang kedua?"),
+    line("Yan", "It's a basic modern copy. But it's still as pretty as the first!", "", "Đó là một bản sao hiện đại đơn giản. Nhưng nó vẫn đẹp như chiếc đầu tiên!", "这是一件普通的现代仿制品。不过它和第一只一样漂亮！␞यह एक साधारण आधुनिक नकल है। लेकिन यह फिर भी पहले वाले जितनी ही सुंदर है!␞Ini tiruan modern yang sederhana. Tapi tetap secantik yang pertama!")
+  ],
+  chips: [
+    chip("Which one is better?", { vi: "Cái nào tốt hơn?", th: "哪个更好？␞कौन सा बेहतर है?␞Mana yang lebih bagus?" }, 0),
+    chip("It's the same size.", { vi: "Nó cùng cỡ.", th: "大小一样。␞यह उसी आकार का है।␞Ukurannya sama." }, 1),
+    chip("It's not as big as I thought.", { vi: "Nó không to như tôi nghĩ.", th: "它没有我想的那么大。␞यह उतना बड़ा नहीं है जितना मैंने सोचा था।␞Tidak sebesar yang kukira." }, 2),
+    chip("What colour is it?", { vi: "Nó màu gì?", th: "它是什么颜色的？␞यह किस रंग का है?␞Warnanya apa?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "My sister is as tall as me.", vi: "Chị tôi cao bằng tôi.", th: "我姐姐和我一样高。␞मेरी बहन मेरी उँचाई के के बराबर है।␞Kakakku setinggi aku.", image: "" },
+    { hanzi: "The train is not as fast as the plane.", vi: "Tàu hỏa không nhanh bằng máy bay.", th: "火车没有飞机快。␞ट्रेन विमान की तरह तेज़ नहीं है।␞Kereta tidak secepat pesawat.", image: "" }
+  ],
+  arrangeMid: { tokens: ["very", "round", "It's", "and", "old"], answer: "It's round and very old", pinyin: "", vi: "Nó tròn và rất cũ." },
+  arrangeEnd: { tokens: ["the", "look", "They", "exactly", "same"], answer: "They look exactly the same", pinyin: "", vi: "Chúng trông giống hệt nhau." },
+  },
+  "l2-32": {
+  lines: [
+    line("Thomas", "Asilia! Do you remember me? I wrote about your farm twenty years ago.", "", "Asilia! Chị còn nhớ tôi không? Tôi đã viết về trang trại của chị hai mươi năm trước.", "阿西莉亚！你还记得我吗？二十年前我写过你的茶园。␞असीलिया, क्या तुम मुझे याद करते हो? मैंने बीस साल पहले तुम्हारे खेत के बारे में लिखा था।␞Asilia! Kamu masih ingat aku? Aku menulis tentang kebunmu dua puluh tahun lalu."),
+    line("Asilia", "Thomas! Of course! Welcome back to Kenya!", "", "Thomas! Tất nhiên rồi! Chào mừng anh trở lại Kenya!", "托马斯！当然记得！欢迎回到肯尼亚！␞थॉमस! बिल्कुल! केन्या में आपका फिर से स्वागत है!␞Thomas! Tentu saja! Selamat datang kembali di Kenya!"),
+    line("Thomas", "Everything looks so different. You used to carry the leaves to town!", "", "Mọi thứ trông khác quá. Chị từng mang lá chè ra thị trấn mà!", "一切看起来都大不一样了。你以前要把茶叶背到镇上去！␞सब कुछ इतना अलग लग रहा है. आप शहर में पत्तियों ले जाने इस्तेमाल किया!␞Semuanya terlihat sangat berbeda. Dulu kamu membawa daun teh ke kota!"),
+    line("Asilia", "Yes, and we didn't use to have electricity. Look at our solar panels!", "", "Đúng vậy, và trước đây chúng tôi không có điện. Nhìn các tấm pin mặt trời của chúng tôi kìa!", "是啊，我们以前也没有电。看看我们的太阳能板！␞हाँ, और हमारे पास बिजली नहीं थी। हमारे सौर पैनलों को देखो!␞Ya, dan dulu kami tidak punya listrik. Lihat panel surya kami!"),
+    line("Thomas", "That's real progress. What changed the most?", "", "Đó là tiến bộ thật sự. Điều gì đã thay đổi nhiều nhất?", "这是真正的进步。变化最大的是什么？␞यह वास्तविक प्रगति है. सबसे ज्यादा क्या बदल गया है?␞Itu kemajuan yang nyata. Apa yang paling berubah?"),
+    line("Asilia", "The young people. They currently want to stay and work here.", "", "Những người trẻ. Hiện giờ họ muốn ở lại và làm việc ở đây.", "是年轻人。他们现在愿意留在这里工作。␞युवा लोग, वे वर्तमान में यहां रहना और काम करना चाहते हैं।␞Anak-anak muda. Saat ini mereka ingin tinggal dan bekerja di sini."),
+    line("Thomas", "Wonderful. What's your next aim?", "", "Tuyệt vời. Mục tiêu tiếp theo của chị là gì?", "太好了。你的下一个目标是什么？␞अद्भुत. क्या है आपका लक्ष्य?␞Luar biasa. Apa tujuanmu berikutnya?"),
+    line("Asilia", "We intend to sell our tea in Europe. Maybe in your shops!", "", "Chúng tôi dự định bán chè ở châu Âu. Có khi ở các cửa hàng bên anh đấy!", "我们打算在欧洲卖我们的茶。说不定就在你们那里的商店！␞हम अपनी चाय यूरोप में बेचने का इरादा रखते हैं। शायद आपकी दुकानों में!␞Kami berniat menjual teh kami di Eropa. Mungkin di toko-toko di negaramu!")
+  ],
+  chips: [
+    chip("It's changed a lot!", { vi: "Nó thay đổi nhiều quá!", th: "变化真大！␞यह बहुत बदल गया है!␞Sudah banyak berubah!" }, 0),
+    chip("I used to love it.", { vi: "Tôi từng rất thích nó.", th: "我以前很喜欢它。␞मुझे यह पहले बहुत पसंद था।␞Dulu aku sangat menyukainya." }, 1),
+    chip("It's much better now.", { vi: "Bây giờ tốt hơn nhiều.", th: "现在好多了。␞अब यह बहुत बेहतर है।␞Sekarang jauh lebih baik." }, 2),
+    chip("What's new?", { vi: "Có gì mới không?", th: "有什么新鲜事？␞नया क्या है?␞Ada kabar baru apa?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "I used to walk to school.", vi: "Tôi từng đi bộ đến trường.", th: "我以前走路上学。␞मैं स्कूल तक पैदल जाता था।␞Dulu aku berjalan kaki ke sekolah.", image: "" },
+    { hanzi: "There didn't use to be a bridge here.", vi: "Trước đây ở đây không có cây cầu nào.", th: "这里以前没有桥。␞यहाँ कभी कोई पुल नहीं था।␞Dulu tidak ada jembatan di sini.", image: "" }
+  ],
+  arrangeMid: { tokens: ["live", "used", "I", "to", "here"], answer: "I used to live here", pinyin: "", vi: "Tôi từng sống ở đây." },
+  arrangeEnd: { tokens: ["every", "getting", "It's", "better", "year"], answer: "It's getting better every year", pinyin: "", vi: "Mỗi năm nó lại tốt hơn." },
+  },
+  "l2-33": {
+  lines: [
+    line("Eric", "Michelle, can I talk to you? My robot was a total failure.", "", "Michelle, em nói chuyện với chị được không? Rô-bốt của em thất bại hoàn toàn rồi.", "米歇尔，我能和你聊聊吗？我的机器人彻底失败了。␞मिशेल, क्या मैं आपसे बात कर सकता हूँ? मेरा रोबोट पूरी तरह असफल रहा।␞Michelle, boleh aku bicara denganmu? Robotku gagal total."),
+    line("Michelle", "Oh no. What happened at the science fair?", "", "Ôi không. Ở hội chợ khoa học đã xảy ra chuyện gì?", "哦不。科学展上发生了什么？␞अरे नहीं। विज्ञान मेले में क्या हुआ?␞Oh tidak. Apa yang terjadi di pameran sains?"),
+    line("Eric", "It moved in circles and sprayed water on the judges!", "", "Nó chạy vòng vòng và phun nước vào các giám khảo!", "它一直转圈，还把水喷到了评委身上！␞वह गोल-गोल घूमता रहा और निर्णायकों पर पानी छिड़क दिया!␞Robotnya berputar-putar dan menyemprotkan air ke para juri!"),
+    line("Michelle", "Every inventor fails sometimes. Let's identify the problem first.", "", "Nhà phát minh nào cũng có lúc thất bại. Trước hết hãy xác định vấn đề đã.", "每个发明家都会失败。我们先找出问题吧。␞हर आविष्कारक कभी-कभी असफल होता है। पहले समस्या को पहचानते हैं।␞Setiap penemu kadang gagal. Ayo kita identifikasi masalahnya dulu."),
+    line("Eric", "I think the sensor is the problem. It doesn't like bright light.", "", "Em nghĩ cảm biến là vấn đề. Nó không ưa ánh sáng mạnh.", "我觉得问题出在传感器上。它不喜欢强光。␞मुझे लगता है सेंसर ही समस्या है। उसे तेज़ रोशनी पसंद नहीं है।␞Menurutku sensornya masalahnya. Sensor itu tidak suka cahaya terang."),
+    line("Michelle", "If I were you, I would test it outside in the sunlight.", "", "Nếu chị là em, chị sẽ thử nó ở ngoài trời dưới nắng.", "如果我是你，我会在户外阳光下测试它。␞अगर मैं तुम्हारी जगह होती, तो इसे बाहर धूप में जाँचती।␞Kalau aku jadi kamu, aku akan mengujinya di luar di bawah sinar matahari."),
+    line("Eric", "Good idea! But I can't buy a new sensor. What are my options?", "", "Ý hay đấy! Nhưng em không mua nổi cảm biến mới. Em có những lựa chọn nào?", "好主意！可是我买不起新的传感器。我有什么选择？␞अच्छा विचार! लेकिन मैं नया सेंसर नहीं खरीद सकता। मेरे पास क्या विकल्प हैं?␞Ide bagus! Tapi aku tidak bisa membeli sensor baru. Apa pilihanku?"),
+    line("Michelle", "Here's a cheap solution. And there's a city scheme for young inventors!", "", "Đây là một giải pháp rẻ. Và còn có một chương trình của thành phố cho các nhà phát minh trẻ nữa!", "这是一个便宜的办法。而且市里还有一个支持年轻发明家的计划！␞यह रहा एक सस्ता समाधान। और युवा आविष्कारकों के लिए शहर की एक योजना भी है!␞Ini solusi yang murah. Dan ada program kota untuk penemu muda!")
+  ],
+  chips: [
+    chip("If I were you...", { vi: "Nếu tôi là bạn...", th: "如果我是你……␞अगर मैं तुम्हारी जगह होता...␞Kalau aku jadi kamu..." }, 0),
+    chip("Don't give up!", { vi: "Đừng bỏ cuộc!", th: "别放弃！␞हार मत मानो!␞Jangan menyerah!" }, 1),
+    chip("Let's try again.", { vi: "Hãy thử lại nào.", th: "我们再试一次吧。␞चलो फिर से कोशिश करते हैं।␞Ayo coba lagi." }, 2),
+    chip("Good idea!", { vi: "Ý hay đấy!", th: "好主意！␞अच्छा विचार!␞Ide bagus!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "If I had a car, I would drive to work.", vi: "Nếu tôi có ô tô, tôi sẽ lái xe đi làm.", th: "如果我有车，我就开车上班。␞अगर मेरे पास कार होती, तो मैं काम पर जाती।␞Kalau aku punya mobil, aku akan menyetir ke tempat kerja.", image: "" },
+    { hanzi: "If I were you, I wouldn't worry.", vi: "Nếu tôi là bạn, tôi sẽ không lo lắng.", th: "如果我是你，我就不会担心。␞अगर मैं तुम्हारी जगह होता, तो चिंता नहीं करता।␞Kalau aku jadi kamu, aku tidak akan khawatir.", image: "" }
+  ],
+  arrangeMid: { tokens: ["again", "would", "you", "I", "If", "were", "I", "try"], answer: "If I were you I would try again", pinyin: "", vi: "Nếu tôi là bạn, tôi sẽ thử lại." },
+  arrangeEnd: { tokens: ["solution", "find", "Let's", "a", "together"], answer: "Let's find a solution together", pinyin: "", vi: "Chúng ta hãy cùng nhau tìm giải pháp." },
+  },
+  "l2-34": {
+  lines: [
+    line("Andrew", "Ready for tonight, Ava? I'm going to win this debate.", "", "Sẵn sàng cho tối nay chưa, Ava? Tớ sẽ thắng cuộc tranh luận này.", "准备好今晚了吗，艾娃？这场辩论我赢定了。␞आज रात के लिए तैयार हो, एवा? यह बहस मैं जीतने वाला हूँ।␞Siap untuk malam ini, Ava? Aku akan memenangkan debat ini."),
+    line("Ava", "We'll see! Phones are essential for learning, so I can't lose.", "", "Để xem! Điện thoại rất cần cho việc học, nên tớ không thể thua.", "走着瞧！手机对学习必不可少，所以我不会输。␞देखते हैं! फ़ोन सीखने के लिए ज़रूरी हैं, इसलिए मैं हार नहीं सकती।␞Kita lihat saja! Ponsel sangat penting untuk belajar, jadi aku tidak mungkin kalah."),
+    line("Andrew", "Although phones are useful, students obviously lose focus in class.", "", "Mặc dù điện thoại hữu ích, học sinh rõ ràng bị mất tập trung trong lớp.", "虽然手机很有用，但学生在课堂上显然会分心。␞हालाँकि फ़ोन उपयोगी हैं, फिर भी ज़ाहिर है कि कक्षा में छात्रों का ध्यान भटक जाता है।␞Meskipun ponsel berguna, siswa jelas kehilangan fokus di kelas."),
+    line("Ava", "Only if teachers assume the worst. I propose a simple rule.", "", "Chỉ khi giáo viên nghĩ đến điều tệ nhất thôi. Tớ đề xuất một quy tắc đơn giản.", "那只是老师往最坏处想。我提议一条简单的规则。␞सिर्फ़ तब जब शिक्षक सबसे बुरा मान लें। मैं एक सरल नियम का प्रस्ताव रखती हूँ।␞Hanya kalau guru berpikir yang terburuk. Aku mengusulkan aturan sederhana."),
+    line("Andrew", "Interesting suggestion. But can you prove it works?", "", "Đề nghị thú vị đấy. Nhưng cậu có chứng minh được là nó hiệu quả không?", "有意思的建议。但你能证明它有效吗？␞दिलचस्प सुझाव है। लेकिन क्या तुम साबित कर सकती हो कि यह काम करता है?␞Saran yang menarik. Tapi bisakah kamu membuktikan itu berhasil?"),
+    line("Ava", "Yes! This study clearly shows an advantage for students.", "", "Có chứ! Nghiên cứu này cho thấy rõ lợi thế cho học sinh.", "能！这项研究清楚地显示了对学生的好处。␞हाँ! यह अध्ययन साफ़ दिखाता है कि छात्रों को फ़ायदा होता है।␞Bisa! Penelitian ini dengan jelas menunjukkan keuntungan bagi siswa."),
+    line("Andrew", "I guess you have a strong argument. What's your conclusion?", "", "Tớ đoán là cậu có lập luận mạnh. Kết luận của cậu là gì?", "我想你的论点很有力。你的结论是什么？␞मुझे लगता है तुम्हारा तर्क मज़बूत है। तुम्हारा निष्कर्ष क्या है?␞Kurasa argumenmu kuat. Apa kesimpulanmu?"),
+    line("Ava", "Phones aren't good or bad. It depends on how we use them!", "", "Điện thoại không tốt cũng không xấu. Nó tùy vào cách chúng ta dùng!", "手机没有好坏之分。关键在于我们怎么用！␞फ़ोन न अच्छे हैं न बुरे। यह इस पर निर्भर करता है कि हम उनका इस्तेमाल कैसे करते हैं!␞Ponsel tidak baik atau buruk. Itu tergantung cara kita memakainya!")
+  ],
+  chips: [
+    chip("I agree.", { vi: "Tôi đồng ý.", th: "我同意。␞मैं सहमत हूँ।␞Aku setuju." }, 0),
+    chip("In my opinion...", { vi: "Theo ý tôi...", th: "在我看来……␞मेरी राय में...␞Menurutku..." }, 1),
+    chip("That's a good point.", { vi: "Đó là một ý hay.", th: "说得有道理。␞यह अच्छी बात है।␞Itu poin yang bagus." }, 2),
+    chip("I'm not sure about that.", { vi: "Tôi không chắc lắm về điều đó.", th: "这个我不太确定。␞मुझे इस बारे में यकीन नहीं है।␞Aku tidak yakin soal itu." }, 3)
+  ],
+  grammar: [
+    { hanzi: "Although he was tired, he kept working.", vi: "Mặc dù mệt, anh ấy vẫn tiếp tục làm việc.", th: "虽然他很累，他还是继续工作。␞वह थका हुआ था, लेकिन काम करता रहा।␞Meskipun lelah, dia terus bekerja.", image: "" },
+    { hanzi: "I was hungry, so I made a sandwich.", vi: "Tôi đói, nên tôi làm một cái bánh mì kẹp.", th: "我饿了，所以做了个三明治。␞मैं भूखा था, तो मैं एक सैंडविच बनाया.␞Aku lapar, jadi aku membuat roti lapis.", image: "" }
+  ],
+  arrangeMid: { tokens: ["it", "it's", "it's", "Although", "hard", "worth"], answer: "Although it's hard it's worth it", pinyin: "", vi: "Mặc dù khó, nhưng nó đáng làm." },
+  arrangeEnd: { tokens: ["why", "me", "Let", "explain"], answer: "Let me explain why", pinyin: "", vi: "Để tôi giải thích tại sao." },
+  },
+  "l2-35": {
+  lines: [
+    line("Natasha", "Thanks for having me, Roger. Can you tell me about your biggest discovery?", "", "Cảm ơn ông đã mời cháu, ông Roger. Ông có thể kể về phát hiện lớn nhất của mình không?", "谢谢你邀请我，罗杰。能跟我讲讲你最大的发现吗？␞मुझे बुलाने के लिए धन्यवाद, रॉजर। क्या आप मुझे अपनी सबसे बड़ी खोज के बारे में बता सकते हैं?␞Terima kasih sudah menerimaku, Roger. Bisakah kamu bercerita tentang penemuan terbesarmu?"),
+    line("Roger", "Of course. It occurred fifty years ago, right here in this forest.", "", "Tất nhiên rồi. Chuyện xảy ra năm mươi năm trước, ngay trong khu rừng này.", "当然。那是五十年前的事，就发生在这片森林里。␞बिल्कुल। यह पचास साल पहले हुआ था, ठीक इसी जंगल में।␞Tentu saja. Itu terjadi lima puluh tahun lalu, tepat di hutan ini."),
+    line("Natasha", "What were you doing when you found it?", "", "Lúc tìm thấy nó, ông đang làm gì?", "你发现它的时候在做什么？␞जब आपको वह मिला तब आप क्या कर रहे थे?␞Apa yang sedang kamu lakukan saat menemukannya?"),
+    line("Roger", "I was observing birds when I noticed a tiny blue frog on a rock.", "", "Ông đang quan sát chim thì để ý thấy một chú ếch xanh tí hon trên tảng đá.", "我正在观察鸟的时候，注意到石头上有一只小小的蓝青蛙。␞मैं पक्षियों को देख रहा था तभी मेरी नज़र एक चट्टान पर बैठे छोटे से नीले मेंढक पर पड़ी।␞Aku sedang mengamati burung ketika aku melihat seekor katak biru mungil di atas batu."),
+    line("Natasha", "A blue frog? Did you recognize it?", "", "Ếch màu xanh ư? Ông có nhận ra nó không?", "蓝色的青蛙？你认出它了吗？␞नीला मेंढक? क्या आपने उसे पहचाना?␞Katak biru? Apakah kamu mengenalinya?"),
+    line("Roger", "No! While I was taking photos, it jumped into the water.", "", "Không! Trong lúc ông đang chụp ảnh, nó nhảy xuống nước mất.", "没有！我正在拍照的时候，它跳进了水里。␞नहीं! जब मैं फ़ोटो ले रहा था, वह पानी में कूद गया।␞Tidak! Saat aku sedang memotret, katak itu melompat ke dalam air."),
+    line("Natasha", "So what did you do next?", "", "Vậy sau đó ông đã làm gì?", "那接下来你做了什么？␞तो आपने आगे क्या किया?␞Lalu apa yang kamu lakukan selanjutnya?"),
+    line("Roger", "I waited for weeks. My advice? Always be patient.", "", "Ông đã chờ hàng tuần liền. Lời khuyên của ông à? Hãy luôn kiên nhẫn.", "我等了好几个星期。我的建议？永远要有耐心。␞मैंने हफ़्तों इंतज़ार किया। मेरी सलाह? हमेशा धैर्य रखो।␞Aku menunggu berminggu-minggu. Nasihatku? Selalu bersabar.")
+  ],
+  chips: [
+    chip("What happened next?", { vi: "Rồi chuyện gì xảy ra tiếp?", th: "然后发生了什么？␞फिर क्या हुआ?␞Lalu apa yang terjadi?" }, 0),
+    chip("I was so surprised!", { vi: "Tôi đã rất ngạc nhiên!", th: "我太惊讶了！␞मैं बहुत हैरान था!␞Aku sangat terkejut!" }, 1),
+    chip("Tell me more.", { vi: "Kể thêm cho tôi nghe đi.", th: "再跟我说说。␞मुझे और बताओ।␞Ceritakan lagi." }, 2),
+    chip("What a story!", { vi: "Câu chuyện hay quá!", th: "真是个精彩的故事！␞क्या कहानी है!␞Cerita yang luar biasa!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "I was sleeping when you called.", vi: "Tôi đang ngủ thì bạn gọi.", th: "你打电话的时候我正在睡觉。␞जब तुमने फ़ोन किया तब मैं सो रहा था।␞Aku sedang tidur ketika kamu menelepon.", image: "" },
+    { hanzi: "While she was cooking, the lights went out.", vi: "Trong khi cô ấy đang nấu ăn thì mất điện.", th: "她正在做饭的时候，停电了。␞जब वह खाना बना रही थी, बिजली चली गई।␞Saat dia sedang memasak, lampunya padam.", image: "" }
+  ],
+  arrangeMid: { tokens: ["to", "it", "home", "was", "I", "walking", "when", "started", "rain"], answer: "I was walking home when it started to rain", pinyin: "", vi: "Tôi đang đi bộ về nhà thì trời bắt đầu mưa." },
+  arrangeEnd: { tokens: ["happened", "something", "Then", "strange"], answer: "Then something strange happened", pinyin: "", vi: "Rồi một chuyện lạ đã xảy ra." },
+  },
+  "l3-01": {
+  lines: [
+    line("Mai", "Good afternoon, Professor. I have been working on my draft all week.", "", "Chào thầy ạ. Cả tuần nay em đã làm bản nháp của mình.", "教授，下午好。这一整个星期我都在写我的初稿。␞नमस्ते, प्रोफ़ेसर। मैं पूरे हफ़्ते से अपने ड्राफ़्ट पर काम कर रही हूँ।␞Selamat siang, Profesor. Sepanjang minggu ini saya mengerjakan draf saya."),
+    line("Professor Rao", "Come in, Mai. How long have you been writing it?", "", "Vào đi, Mai. Em đã viết nó bao lâu rồi?", "进来吧，阿梅。你写了多久了？␞अंदर आओ, माई। तुम इसे कब से लिख रही हो?␞Masuklah, Mai. Sudah berapa lama kamu menulisnya?"),
+    line("Mai", "Since Monday. But I can't concentrate in the library.", "", "Từ thứ Hai ạ. Nhưng em không thể tập trung trong thư viện.", "从星期一开始。可是我在图书馆没法集中注意力。␞सोमवार से। लेकिन मैं पुस्तकालय में ध्यान नहीं लगा पाती।␞Sejak hari Senin. Tapi saya tidak bisa berkonsentrasi di perpustakaan."),
+    line("Professor Rao", "Your description of the main character is beautiful.", "", "Đoạn mô tả nhân vật chính của em rất hay.", "你对主人公的描写很美。␞मुख्य पात्र का तुम्हारा वर्णन बहुत सुंदर है।␞Deskripsimu tentang tokoh utama sangat indah."),
+    line("Mai", "Really? What about my interpretation of the last passage?", "", "Thật ạ? Còn cách hiểu của em về đoạn văn cuối thì sao ạ?", "真的吗？那我对最后一段的解读呢？␞सच में? और आख़िरी अंश की मेरी व्याख्या के बारे में क्या?␞Benarkah? Bagaimana dengan tafsiran saya atas bagian terakhir?"),
+    line("Professor Rao", "It is based on a weak assumption. Let me give you an explanation.", "", "Nó dựa trên một giả định yếu. Để thầy giải thích cho em.", "它建立在一个站不住脚的假设上。我给你解释一下。␞यह एक कमज़ोर धारणा पर आधारित है। मैं तुम्हें समझाता हूँ।␞Itu didasarkan pada anggapan yang lemah. Saya jelaskan, ya."),
+    line("Mai", "Oh, I see. So I need a better premise first.", "", "À, em hiểu rồi. Vậy trước hết em cần một tiền đề tốt hơn.", "哦，我明白了。所以我首先需要一个更好的前提。␞अच्छा, समझ गई। तो पहले मुझे एक बेहतर आधार चाहिए।␞Oh, saya mengerti. Jadi saya perlu premis yang lebih baik dulu."),
+    line("Professor Rao", "Exactly. Check the criteria again, and you will get a good grade.", "", "Đúng vậy. Hãy xem lại các tiêu chí, và em sẽ được điểm tốt.", "没错。再看一遍评分标准，你会拿到好成绩的。␞बिलकुल। मानदंड फिर से देख लो, और तुम्हें अच्छा ग्रेड मिलेगा।␞Tepat sekali. Periksa lagi kriterianya, dan kamu akan mendapat nilai bagus.")
+  ],
+  chips: [
+    chip("I have been studying hard.", { vi: "Tôi đã học rất chăm chỉ.", th: "我一直在努力学习。␞मैं मेहनत से पढ़ाई कर रहा हूँ।␞Aku sudah belajar dengan giat." }, 0),
+    chip("Could you explain that again?", { vi: "Bạn giải thích lại được không?", th: "你能再解释一遍吗？␞क्या आप इसे फिर से समझा सकते हैं?␞Bisakah kamu menjelaskannya lagi?" }, 1),
+    chip("That makes sense.", { vi: "Điều đó hợp lý.", th: "这说得通。␞यह बात समझ में आती है।␞Itu masuk akal." }, 2),
+    chip("Thank you for your help.", { vi: "Cảm ơn sự giúp đỡ của bạn.", th: "谢谢你的帮助。␞आपकी मदद के लिए धन्यवाद।␞Terima kasih atas bantuanmu." }, 3)
+  ],
+  grammar: [
+    { hanzi: "I have been reading this novel since Monday.", vi: "Tôi đã đọc cuốn tiểu thuyết này từ thứ Hai.", th: "我从星期一开始一直在读这本小说。␞मैं इस उपन्यास को सोमवार से पढ़ रहा हूँ।␞Aku sudah membaca novel ini sejak hari Senin.", image: "" },
+    { hanzi: "They have been waiting for an hour.", vi: "Họ đã chờ suốt một tiếng đồng hồ.", th: "他们已经等了一个小时了。␞वे एक घंटे से इंतजार कर रहे हैं।␞Mereka sudah menunggu selama satu jam.", image: "" }
+  ],
+  arrangeMid: { tokens: ["it", "working", "you", "long", "How", "have", "been", "on"], answer: "How long have you been working on it", pinyin: "", vi: "Bạn đã làm việc này bao lâu rồi?" },
+  arrangeEnd: { tokens: ["essay", "finish", "time", "need", "I", "more", "to", "my"], answer: "I need more time to finish my essay", pinyin: "", vi: "Tôi cần thêm thời gian để hoàn thành bài luận." },
+  },
+  "l3-02": {
+  lines: [
+    line("Molly", "Good morning, Wayne! Today we're going to do a simple experiment.", "", "Chào buổi sáng, Wayne! Hôm nay chúng ta sẽ làm một thí nghiệm đơn giản.", "早上好，韦恩！今天我们要做一个简单的实验。␞सुप्रभात, वेन! आज हम एक आसान प्रयोग करने वाले हैं।␞Selamat pagi, Wayne! Hari ini kita akan melakukan eksperimen sederhana."),
+    line("Wayne", "Great! What do we need?", "", "Tuyệt quá! Chúng ta cần những gì ạ?", "太好了！我们需要什么？␞बढ़िया! हमें क्या-क्या चाहिए?␞Bagus! Apa yang kita butuhkan?"),
+    line("Molly", "A piece of metal, a piece of plastic and the freezer.", "", "Một mẩu kim loại, một mẩu nhựa và cái tủ đông.", "一块金属、一块塑料，还有冰柜。␞धातु का एक टुकड़ा, प्लास्टिक का एक टुकड़ा और फ्रीजर।␞Sepotong logam, sepotong plastik, dan freezer."),
+    line("Wayne", "What happens if you freeze them?", "", "Điều gì xảy ra nếu chị cho chúng đông lạnh?", "如果把它们冷冻会怎么样？␞अगर आप इन्हें जमा दें तो क्या होता है?␞Apa yang terjadi jika kita membekukannya?"),
+    line("Molly", "You tell me. Can you predict the result?", "", "Em nói thử xem. Em có thể dự đoán kết quả không?", "你来说说。你能预测结果吗？␞तुम ही बताओ। क्या तुम नतीजे का अनुमान लगा सकते हो?␞Coba kamu yang bilang. Bisakah kamu memprediksi hasilnya?"),
+    line("Wayne", "I think both pieces will get hard.", "", "Em nghĩ cả hai mẩu sẽ trở nên cứng.", "我觉得两块都会变硬。␞मुझे लगता है कि दोनों टुकड़े सख़्त हो जाएँगे।␞Menurutku kedua potongan itu akan menjadi keras."),
+    line("Molly", "Good guess! If the temperature drops, plastic gets hard and sharp.", "", "Đoán giỏi lắm! Nếu nhiệt độ giảm, nhựa sẽ trở nên cứng và sắc.", "猜得好！如果温度下降，塑料就会变硬变脆。␞अच्छा अनुमान! अगर तापमान गिरता है, तो प्लास्टिक सख़्त और धारदार हो जाता है।␞Tebakan bagus! Jika suhunya turun, plastik menjadi keras dan tajam."),
+    line("Wayne", "Cool! Now let's measure the length and calculate the change.", "", "Hay quá! Giờ mình đo chiều dài và tính sự thay đổi nhé.", "太酷了！现在我们来量一下长度，算算变化吧。␞वाह! अब चलो लंबाई नापते हैं और बदलाव की गणना करते हैं।␞Keren! Sekarang ayo kita ukur panjangnya dan hitung perubahannya.")
+  ],
+  chips: [
+    chip("What happens if…?", { vi: "Điều gì xảy ra nếu…?", th: "如果……会怎么样？␞अगर… तो क्या होता है?␞Apa yang terjadi jika…?" }, 0),
+    chip("Let me check the results.", { vi: "Để tôi kiểm tra kết quả.", th: "让我看看结果。␞मुझे नतीजे देखने दो।␞Biar aku periksa hasilnya." }, 1),
+    chip("That's interesting!", { vi: "Thú vị thật!", th: "真有意思！␞यह दिलचस्प है!␞Menarik sekali!" }, 2),
+    chip("I'm not sure yet.", { vi: "Tôi chưa chắc lắm.", th: "我还不确定。␞मुझे अभी पक्का नहीं पता।␞Aku belum yakin." }, 3)
+  ],
+  grammar: [
+    { hanzi: "If you mix blue and yellow, you get green.", vi: "Nếu bạn trộn màu xanh lam và màu vàng, bạn sẽ được màu xanh lá.", th: "如果你把蓝色和黄色混在一起，就会得到绿色。␞यदि आप नीले और पीले रंग को मिलाएँ, तो आपको हरा रंग मिलता है।␞Jika kamu mencampur biru dan kuning, kamu mendapat hijau.", image: "" },
+    { hanzi: "Metal gets hot if you leave it in the sun.", vi: "Kim loại sẽ nóng lên nếu bạn để nó ngoài nắng.", th: "如果你把金属放在太阳下，它就会变热。␞धातु गर्म हो जाती है यदि आप इसे सूरज में छोड़ देते हैं।␞Logam menjadi panas jika kamu membiarkannya di bawah matahari.", image: "" }
+  ],
+  arrangeMid: { tokens: ["them", "you", "happens", "What", "if", "mix"], answer: "What happens if you mix them", pinyin: "", vi: "Điều gì xảy ra nếu bạn trộn chúng?" },
+  arrangeEnd: { tokens: ["the", "write", "Let's", "down", "results"], answer: "Let's write down the results", pinyin: "", vi: "Hãy ghi lại kết quả." },
+  },
+  "l3-03": {
+  lines: [
+    line("Asilia", "Hello, Connor. I'm Asilia, your nurse. Where does it hurt?", "", "Chào anh Connor. Tôi là Asilia, y tá của anh. Anh bị đau ở đâu?", "你好，康纳。我是阿西莉亚，你的护士。哪里疼？␞नमस्ते, कॉनर। मैं असीलिया हूँ, तुम्हारी नर्स। कहाँ दर्द हो रहा है?␞Halo, Connor. Saya Asilia, perawatmu. Bagian mana yang sakit?"),
+    line("Connor", "My right shoulder. I fell while I was hiking this morning.", "", "Vai phải của tôi. Sáng nay tôi bị ngã khi đang đi bộ đường dài.", "我的右肩。今天早上我徒步的时候摔倒了。␞मेरे दाएँ कंधे में। आज सुबह पहाड़ पर चलते समय मैं गिर गया।␞Bahu kanan saya. Saya jatuh saat mendaki tadi pagi."),
+    line("Asilia", "That must be very painful. Can you lift your arm?", "", "Chắc hẳn là đau lắm. Anh có nhấc tay lên được không?", "那一定很疼。你能抬起胳膊吗？␞यह ज़रूर बहुत दर्दनाक होगा। क्या तुम अपनी बाँह उठा सकते हो?␞Itu pasti sangat sakit. Bisakah kamu mengangkat lenganmu?"),
+    line("Connor", "Ouch! No, it hurts too much. Is the bone broken?", "", "Ối! Không, đau quá. Xương có bị gãy không?", "哎哟！不行，太疼了。骨头断了吗？␞आह! नहीं, बहुत दर्द हो रहा है। क्या हड्डी टूट गई है?␞Aduh! Tidak, sakit sekali. Apakah tulangnya patah?"),
+    line("Asilia", "It might be. Take a deep breath, and let's wait for the doctor.", "", "Có thể đấy. Anh hít một hơi thật sâu, và chúng ta chờ bác sĩ nhé.", "有可能。深吸一口气，我们等医生来。␞हो सकता है। गहरी साँस लो, और चलो डॉक्टर का इंतज़ार करते हैं।␞Mungkin. Tarik napas dalam-dalam, dan kita tunggu dokternya."),
+    line("Connor", "The doctor says it can't be broken. What a relief!", "", "Bác sĩ nói xương không thể bị gãy. Thật nhẹ cả người!", "医生说不可能是骨折。真是松了一口气！␞डॉक्टर कहते हैं कि यह टूटी नहीं हो सकती। कितनी राहत की बात है!␞Dokter bilang tidak mungkin patah. Sungguh melegakan!"),
+    line("Asilia", "It's a bad injury, but you will recover. Take this medicine after meals.", "", "Đó là chấn thương nặng, nhưng anh sẽ hồi phục. Hãy uống thuốc này sau bữa ăn.", "伤得不轻，但你会康复的。饭后吃这个药。␞यह गंभीर चोट है, लेकिन तुम ठीक हो जाओगे। यह दवा खाने के बाद लेना।␞Cederanya cukup parah, tapi kamu akan pulih. Minumlah obat ini setelah makan."),
+    line("Connor", "Thank you so much. You must hear this every day!", "", "Cảm ơn chị nhiều lắm. Chắc ngày nào chị cũng nghe câu này!", "太谢谢你了。你一定每天都听到这句话吧！␞बहुत-बहुत धन्यवाद। आप यह ज़रूर हर दिन सुनती होंगी!␞Terima kasih banyak. Kamu pasti mendengar ini setiap hari!")
+  ],
+  chips: [
+    chip("Where does it hurt?", { vi: "Bạn bị đau ở đâu?", th: "哪里疼？␞कहाँ दर्द हो रहा है?␞Bagian mana yang sakit?" }, 0),
+    chip("It must be painful.", { vi: "Chắc là đau lắm.", th: "一定很疼吧。␞यह ज़रूर दर्दनाक होगा।␞Itu pasti sakit." }, 1),
+    chip("I feel much better.", { vi: "Tôi thấy khỏe hơn nhiều rồi.", th: "我感觉好多了。␞मुझे बहुत बेहतर लग रहा है।␞Aku merasa jauh lebih baik." }, 2),
+    chip("Get well soon!", { vi: "Mau khỏe nhé!", th: "早日康复！␞जल्दी ठीक हो जाओ!␞Semoga cepat sembuh!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "You must be hungry after that long walk.", vi: "Chắc hẳn bạn đói lắm sau chuyến đi bộ dài đó.", th: "走了那么远，你一定饿了吧。␞इस लंबी सैर के बाद आपको भूख लगी होगी।␞Kamu pasti lapar setelah berjalan sejauh itu.", image: "" },
+    { hanzi: "That can't be true.", vi: "Điều đó không thể là sự thật.", th: "那不可能是真的。␞यह सच नहीं हो सकता।␞Itu tidak mungkin benar.", image: "" }
+  ],
+  arrangeMid: { tokens: ["hurt", "does", "Where", "it"], answer: "Where does it hurt", pinyin: "", vi: "Bạn bị đau ở đâu?" },
+  arrangeEnd: { tokens: ["very", "must", "It", "be", "painful"], answer: "It must be very painful", pinyin: "", vi: "Chắc hẳn là đau lắm." },
+  },
+  "l3-04": {
+  lines: [
+    line("Ezinne", "Welcome, Abeo. How is your cashew business going?", "", "Chào mừng anh, Abeo. Việc kinh doanh hạt điều của anh thế nào rồi?", "欢迎你，阿贝奥。你的腰果生意怎么样？␞स्वागत है, अबेओ। तुम्हारा काजू का व्यवसाय कैसा चल रहा है?␞Selamat datang, Abeo. Bagaimana usaha kacang metemu?"),
+    line("Abeo", "Very well! Our revenue is growing, and we export to six countries now.", "", "Rất tốt! Doanh thu đang tăng, và giờ chúng tôi xuất khẩu sang sáu nước.", "很好！我们的收入在增长，现在出口到六个国家了。␞बहुत अच्छा! हमारी आमदनी बढ़ रही है, और अब हम छह देशों को निर्यात करते हैं।␞Sangat baik! Pendapatan kami naik, dan sekarang kami mengekspor ke enam negara."),
+    line("Ezinne", "That's wonderful. So how much do you want to borrow?", "", "Tuyệt quá. Vậy anh muốn vay bao nhiêu?", "太好了。那你想借多少钱？␞बहुत बढ़िया। तो आप कितना उधार लेना चाहते हैं?␞Luar biasa. Jadi, berapa yang ingin kamu pinjam?"),
+    line("Abeo", "I need a loan for a new machine. I can't afford it alone.", "", "Tôi cần một khoản vay để mua máy mới. Một mình tôi không đủ tiền.", "我需要一笔贷款买台新机器。我一个人买不起。␞मुझे एक नई मशीन के लिए क़र्ज़ चाहिए। मैं अकेले इसका ख़र्च नहीं उठा सकता।␞Saya butuh pinjaman untuk mesin baru. Saya tidak mampu membelinya sendiri."),
+    line("Ezinne", "Remember, the bigger the loan, the higher the monthly payments.", "", "Anh nhớ nhé, khoản vay càng lớn, tiền trả hằng tháng càng cao.", "记住，贷款越多，每月还款就越高。␞याद रखें, ऋण जितना बड़ा होगा, मासिक भुगतान उतना ही अधिक होगा।␞Ingat, semakin besar pinjamannya, semakin tinggi cicilan bulanannya."),
+    line("Abeo", "I know. I don't want too much debt.", "", "Tôi biết. Tôi không muốn mắc nợ quá nhiều.", "我知道。我不想欠太多债。␞मुझे पता है। मैं बहुत ज़्यादा कर्ज़ नहीं चाहता।␞Saya tahu. Saya tidak mau terlalu banyak utang."),
+    line("Ezinne", "An investor might help. The faster the machine, the more you can export.", "", "Một nhà đầu tư có thể giúp anh. Máy càng nhanh, anh càng xuất khẩu được nhiều.", "投资者也许能帮忙。机器越快，你能出口的就越多。␞कोई निवेशक मदद कर सकता है। मशीन जितनी तेज़ होगी, तुम उतना ज़्यादा निर्यात कर पाओगे।␞Seorang investor mungkin bisa membantu. Semakin cepat mesinnya, semakin banyak yang bisa kamu ekspor."),
+    line("Abeo", "Thank you, Ezinne. Please take these nuts. The sooner we start, the better!", "", "Cảm ơn chị, Ezinne. Chị nhận túi hạt điều này nhé. Bắt đầu càng sớm càng tốt!", "谢谢你，埃齐内。请收下这些腰果。越早开始越好！␞धन्यवाद, एज़िन्ने। कृपया ये काजू ले लीजिए। हम जितनी जल्दी शुरू करें, उतना अच्छा!␞Terima kasih, Ezinne. Tolong terima kacang ini. Semakin cepat kita mulai, semakin baik!")
+  ],
+  chips: [
+    chip("How much does it cost?", { vi: "Cái đó giá bao nhiêu?", th: "这个多少钱？␞इसकी कीमत कितनी है?␞Berapa harganya?" }, 0),
+    chip("I can't afford it.", { vi: "Tôi không đủ tiền mua.", th: "我买不起。␞मैं इसका ख़र्च नहीं उठा सकता।␞Aku tidak mampu membelinya." }, 1),
+    chip("The sooner, the better.", { vi: "Càng sớm càng tốt.", th: "越早越好。␞जितनी जल्दी, उतना अच्छा।␞Semakin cepat, semakin baik." }, 2),
+    chip("Let's do the math.", { vi: "Hãy tính toán xem nào.", th: "我们来算一算。␞चलो हिसाब लगाते हैं।␞Ayo kita hitung." }, 3)
+  ],
+  grammar: [
+    { hanzi: "The more you read, the more you learn.", vi: "Bạn càng đọc nhiều, bạn càng học được nhiều.", th: "你读得越多，学到的就越多。␞आप जितना अधिक पढ़ोगे, उतना ही अधिक सीखोगे।␞Semakin banyak kamu membaca, semakin banyak yang kamu pelajari.", image: "" },
+    { hanzi: "The bigger the loan, the higher the risk.", vi: "Khoản vay càng lớn, rủi ro càng cao.", th: "贷款越多，风险越大。␞ऋण जितना बड़ा, जोखिम उतना ही अधिक।␞Semakin besar pinjamannya, semakin tinggi risikonya.", image: "" }
+  ],
+  arrangeMid: { tokens: ["have", "more", "save", "more", "The", "you", "the", "you"], answer: "The more you save the more you have", pinyin: "", vi: "Bạn tiết kiệm càng nhiều, bạn càng có nhiều." },
+  arrangeEnd: { tokens: ["numbers", "check", "Let's", "the", "first"], answer: "Let's check the numbers first", pinyin: "", vi: "Hãy xem các con số trước đã." },
+  },
+  "l3-05": {
+  lines: [
+    line("Thomas", "Good morning, Neerja. Are you ready to talk about the future?", "", "Chào buổi sáng, Neerja. Cô đã sẵn sàng nói về tương lai chưa?", "早上好，妮尔佳。准备好谈谈未来了吗？␞सुप्रभात, नीरजा। क्या तुम भविष्य के बारे में बात करने के लिए तैयार हो?␞Selamat pagi, Neerja. Sudah siap membicarakan masa depan?"),
+    line("Neerja", "Yes, sir. I still can't believe you're going to retire!", "", "Vâng, thưa ông. Tôi vẫn không tin được là ông sắp nghỉ hưu!", "是的，先生。我还是不敢相信您要退休了！␞जी हाँ। मुझे अब भी यक़ीन नहीं हो रहा कि आप सेवानिवृत्त होने वाले हैं!␞Ya, Pak. Saya masih tidak percaya Bapak akan pensiun!"),
+    line("Thomas", "It's time. So, what is your first priority?", "", "Đến lúc rồi. Vậy ưu tiên hàng đầu của cô là gì?", "是时候了。那么，你的首要任务是什么？␞अब समय आ गया है। तो, तुम्हारी पहली प्राथमिकता क्या है?␞Sudah waktunya. Jadi, apa prioritas pertamamu?"),
+    line("Neerja", "The safety of our workers. I want to implement a new training initiative.", "", "Sự an toàn của công nhân chúng ta. Tôi muốn triển khai một sáng kiến đào tạo mới.", "我们工人的安全。我想推行一项新的培训计划。␞हमारे मज़दूरों की सुरक्षा। मैं एक नई प्रशिक्षण पहल लागू करना चाहती हूँ।␞Keselamatan para pekerja kita. Saya ingin menerapkan inisiatif pelatihan baru."),
+    line("Thomas", "Excellent. And what about the old machines?", "", "Tuyệt vời. Còn những chiếc máy cũ thì sao?", "很好。那些旧机器怎么办？␞बहुत बढ़िया। और पुरानी मशीनों का क्या?␞Bagus sekali. Lalu bagaimana dengan mesin-mesin lama?"),
+    line("Neerja", "I had two of them checked last week. We need to have them replaced.", "", "Tuần trước tôi đã cho kiểm tra hai chiếc. Chúng ta cần cho thay chúng.", "上周我请人检查了其中两台。我们得请人把它们换掉。␞मैंने पिछले हफ़्ते उनमें से दो की जाँच करवाई थी। हमें उन्हें बदलवाना होगा।␞Saya sudah meminta orang memeriksa dua mesin minggu lalu. Kita perlu menggantinya."),
+    line("Thomas", "Good. Remember, in every negotiation, listen more than you talk.", "", "Tốt. Hãy nhớ, trong mọi cuộc đàm phán, hãy lắng nghe nhiều hơn là nói.", "很好。记住，每次谈判都要多听少说。␞अच्छा। याद रखना, हर बातचीत में बोलने से ज़्यादा सुनना।␞Bagus. Ingat, dalam setiap negosiasi, lebih banyak mendengar daripada berbicara."),
+    line("Neerja", "Thank you, Thomas. I learned that from your leadership.", "", "Cảm ơn ông, Thomas. Tôi đã học được điều đó từ cách lãnh đạo của ông.", "谢谢您，托马斯。这是我从您的领导中学到的。␞धन्यवाद, थॉमस। मैंने यह आपके नेतृत्व से सीखा।␞Terima kasih, Thomas. Saya belajar itu dari kepemimpinan Bapak.")
+  ],
+  chips: [
+    chip("What's our first priority?", { vi: "Ưu tiên hàng đầu của chúng ta là gì?", th: "我们的首要任务是什么？␞हमारी पहली प्राथमिकता क्या है?␞Apa prioritas pertama kita?" }, 0),
+    chip("Let's make a plan.", { vi: "Chúng ta hãy lập kế hoạch.", th: "我们来制定计划吧。␞चलो एक योजना बनाते हैं।␞Ayo kita buat rencana." }, 1),
+    chip("I'll get it done.", { vi: "Tôi sẽ lo việc đó.", th: "我会把它办好。␞मैं यह करवा दूँगा।␞Akan kuselesaikan." }, 2),
+    chip("Great idea!", { vi: "Ý hay đấy!", th: "好主意！␞बढ़िया विचार!␞Ide bagus!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "I had my hair cut yesterday.", vi: "Hôm qua tôi đã đi cắt tóc.", th: "我昨天去理发了。␞मैंने कल अपने बाल कटवाए।␞Aku potong rambut kemarin.", image: "" },
+    { hanzi: "We are getting the old machines repaired.", vi: "Chúng tôi đang cho sửa những chiếc máy cũ.", th: "我们正在请人修理旧机器。␞हम पुरानी मशीनों की मरम्मत करवा रहे हैं।␞Kami sedang memperbaiki mesin-mesin lama.", image: "" }
+  ],
+  arrangeMid: { tokens: ["today", "machines", "having", "I'm", "the", "checked"], answer: "I'm having the machines checked today", pinyin: "", vi: "Hôm nay tôi cho người kiểm tra các máy móc." },
+  arrangeEnd: { tokens: ["first", "is", "What", "our", "priority"], answer: "What is our first priority", pinyin: "", vi: "Ưu tiên hàng đầu của chúng ta là gì?" },
+  },
+  "l3-06": {
+  lines: [
+    line("Yan", "Hello! Can I help you find something?", "", "Xin chào! Tôi có thể giúp anh tìm gì không?", "你好！需要帮您找点什么吗？␞नमस्ते! क्या मैं कुछ ढूँढने में आपकी मदद कर सकती हूँ?␞Halo! Ada yang bisa saya bantu carikan?"),
+    line("Luke", "Yes, please. I need shoes that are good for walking.", "", "Vâng. Tôi cần giày đi bộ cho tốt.", "好的。我需要一双适合走路的鞋。␞हाँ, कृपया। मुझे ऐसे जूते चाहिए जो चलने के लिए अच्छे हों।␞Ya, tolong. Saya butuh sepatu yang bagus untuk berjalan."),
+    line("Yan", "This brand, which is very popular, has a two-year guarantee.", "", "Thương hiệu này, rất được ưa chuộng, được bảo hành hai năm.", "这个品牌很受欢迎，保修两年。␞यह ब्रांड, जो बहुत लोकप्रिय है, दो साल की गारंटी के साथ आता है।␞Merek ini, yang sangat populer, bergaransi dua tahun."),
+    line("Luke", "It feels soft. Is there a discount?", "", "Nó êm quá. Có giảm giá không?", "穿着很软。有折扣吗？␞यह मुलायम लग रहा है। क्या कोई छूट है?␞Rasanya empuk. Apakah ada diskon?"),
+    line("Yan", "Not on shoes, but all shirts are twenty percent off this week.", "", "Giày thì không, nhưng tuần này tất cả áo sơ mi giảm hai mươi phần trăm.", "鞋子不打折，但这周所有衬衫打八折。␞जूतों पर नहीं, लेकिन इस हफ़्ते सभी कमीज़ों पर बीस प्रतिशत की छूट है।␞Sepatu tidak, tetapi semua kemeja diskon dua puluh persen minggu ini."),
+    line("Luke", "Great! I'll take the shoes and this white shirt.", "", "Tuyệt! Tôi lấy đôi giày và chiếc áo trắng này.", "太好了！我要这双鞋和这件白衬衫。␞बढ़िया! मैं ये जूते और यह सफ़ेद कमीज़ ले लूँगा।␞Bagus! Saya ambil sepatunya dan kemeja putih ini."),
+    line("Yan", "Would you like delivery to your hotel? It's free.", "", "Anh có muốn giao đến khách sạn không? Miễn phí đấy.", "需要送到您的酒店吗？免费的。␞क्या आप इसे अपने होटल पर डिलीवर करवाना चाहेंगे? यह मुफ़्त है।␞Mau dikirim ke hotel Anda? Gratis."),
+    line("Luke", "Yes, please! Your shop has a well-deserved reputation.", "", "Có chứ! Cửa hàng của cô thật xứng đáng với danh tiếng của mình.", "好啊！你们店真是名不虚传。␞हाँ, ज़रूर! आपकी दुकान सच में अपनी अच्छी प्रतिष्ठा के लायक़ है।␞Ya, tolong! Toko Anda memang pantas punya reputasi bagus.")
+  ],
+  chips: [
+    chip("Can I try it on?", { vi: "Tôi thử được không?", th: "我能试试吗？␞क्या मैं इसे पहनकर देख सकता हूँ?␞Boleh saya coba?" }, 0),
+    chip("Is there a discount?", { vi: "Có giảm giá không?", th: "有折扣吗？␞क्या कोई छूट है?␞Ada diskon?" }, 1),
+    chip("I'll take it.", { vi: "Tôi lấy cái này.", th: "我买了。␞मैं इसे ले लूँगा।␞Saya ambil." }, 2),
+    chip("Just looking, thanks.", { vi: "Tôi chỉ xem thôi, cảm ơn.", th: "我只是看看，谢谢。␞बस देख रहा हूँ, धन्यवाद।␞Cuma lihat-lihat, terima kasih." }, 3)
+  ],
+  grammar: [
+    { hanzi: "This coat, which is on sale, is very warm.", vi: "Chiếc áo khoác này, đang được giảm giá, rất ấm.", th: "这件外套正在打折，非常暖和。␞यह कोट, जो सेल में है, बहुत गर्म है।␞Mantel ini, yang sedang diskon, sangat hangat.", image: "" },
+    { hanzi: "My friend, whose brother is a designer, loves fashion.", vi: "Bạn tôi, người có anh trai là nhà thiết kế, rất mê thời trang.", th: "我的朋友很喜欢时尚，她哥哥是设计师。␞मेरी दोस्त, जिसका भाई डिज़ाइनर है, फ़ैशन की बहुत शौक़ीन है।␞Temanku, yang kakaknya seorang desainer, sangat suka mode.", image: "" }
+  ],
+  arrangeMid: { tokens: ["size", "a", "this", "you", "Do", "have", "in", "bigger"], answer: "Do you have this in a bigger size", pinyin: "", vi: "Bạn có cái này cỡ lớn hơn không?" },
+  arrangeEnd: { tokens: ["discount", "there", "Is", "a"], answer: "Is there a discount", pinyin: "", vi: "Có giảm giá không?" },
+  },
+  "l3-07": {
+  lines: [
+    line("James", "Thank you for seeing me. Someone stole money from my café.", "", "Cảm ơn chị đã gặp tôi. Có người đã lấy trộm tiền ở quán của tôi.", "谢谢你见我。有人偷了我咖啡馆的钱。␞मुझसे मिलने के लिए धन्यवाद। किसी ने मेरे कैफ़े से पैसे चुरा लिए।␞Terima kasih sudah menemui saya. Seseorang mencuri uang dari kafe saya."),
+    line("Rosa", "I'm sorry. Do you suspect anyone?", "", "Tôi rất tiếc. Anh có nghi ngờ ai không?", "很遗憾。你怀疑谁吗？␞मुझे अफ़सोस है। क्या आपको किसी पर शक है?␞Saya ikut prihatin. Apakah Anda mencurigai seseorang?"),
+    line("James", "My new waiter has a key, but he denies it.", "", "Người bồi bàn mới của tôi có chìa khóa, nhưng cậu ấy phủ nhận.", "我的新服务员有钥匙，但他不承认。␞मेरे नए वेटर के पास चाबी है, लेकिन वह इनकार करता है।␞Pelayan baru saya punya kunci, tetapi dia menyangkalnya."),
+    line("Rosa", "Then nobody should be blamed without proof.", "", "Vậy thì không ai nên bị đổ lỗi khi chưa có bằng chứng.", "那么没有证据就不应该责怪任何人。␞तो फिर बिना सबूत के किसी को दोष नहीं देना चाहिए।␞Kalau begitu, tidak ada yang boleh disalahkan tanpa bukti."),
+    line("James", "What should I do?", "", "Vậy tôi nên làm gì?", "那我该怎么办？␞मैं क्या करूँ?␞Apa yang harus saya lakukan?"),
+    line("Rosa", "The case must be investigated by the police. The camera outside can be checked.", "", "Vụ việc phải được cảnh sát điều tra. Có thể kiểm tra camera bên ngoài.", "这个案子必须由警方调查。可以查看外面的摄像头。␞इस मामले की जाँच पुलिस को करनी होगी। बाहर लगे कैमरे की जाँच की जा सकती है।␞Kasus ini harus diselidiki polisi. Kamera di luar bisa diperiksa."),
+    line("James", "And if they find the thief?", "", "Còn nếu họ tìm ra tên trộm thì sao?", "如果他们找到小偷呢？␞और अगर उन्हें चोर मिल गया तो?␞Lalu kalau mereka menemukan pencurinya?"),
+    line("Rosa", "Then justice will be done. Don't worry, James.", "", "Thì công lý sẽ được thực thi. Đừng lo, James.", "那么正义就会得到伸张。别担心，詹姆斯。␞तब न्याय होगा। चिंता मत करो, जेम्स।␞Maka keadilan akan ditegakkan. Jangan khawatir, James.")
+  ],
+  chips: [
+    chip("Can you help me?", { vi: "Chị giúp tôi được không?", th: "你能帮我吗？␞क्या आप मेरी मदद कर सकती हैं?␞Bisa bantu saya?" }, 0),
+    chip("It wasn't me!", { vi: "Không phải tôi!", th: "不是我！␞मैंने नहीं किया!␞Bukan saya!" }, 1),
+    chip("Call the police.", { vi: "Gọi cảnh sát đi.", th: "报警吧。␞पुलिस को बुलाओ।␞Panggil polisi." }, 2),
+    chip("Don't worry.", { vi: "Đừng lo.", th: "别担心。␞चिंता मत करो।␞Jangan khawatir." }, 3)
+  ],
+  grammar: [
+    { hanzi: "The thief must be found.", vi: "Phải tìm ra tên trộm.", th: "必须找到小偷。␞चोर को ढूँढना ही होगा।␞Pencuri itu harus ditemukan.", image: "" },
+    { hanzi: "Phones cannot be used in court.", vi: "Không được dùng điện thoại trong phòng xử án.", th: "法庭上不能使用手机。␞अदालत में फ़ोन का इस्तेमाल नहीं किया जा सकता।␞Ponsel tidak boleh digunakan di pengadilan.", image: "" }
+  ],
+  arrangeMid: { tokens: ["stopped", "must", "He", "be"], answer: "He must be stopped", pinyin: "", vi: "Phải ngăn anh ta lại." },
+  arrangeEnd: { tokens: ["fault", "wasn't", "It", "my"], answer: "It wasn't my fault", pinyin: "", vi: "Đó không phải lỗi của tôi." },
+  },
+  "l3-08": {
+  lines: [
+    line("Hana", "Mr. Ortiz, can I ask you a few questions for our newspaper?", "", "Ông Ortiz, tôi có thể hỏi ông vài câu cho tờ báo của chúng tôi không?", "奥尔蒂斯先生，我能为我们的报纸问您几个问题吗？␞मिस्टर ओर्टिज़, क्या मैं हमारे अख़बार के लिए आपसे कुछ सवाल पूछ सकती हूँ?␞Pak Ortiz, boleh saya bertanya beberapa hal untuk koran kami?"),
+    line("Mr. Ortiz", "Of course. What would you like to know?", "", "Tất nhiên. Cô muốn biết điều gì?", "当然可以。你想知道什么？␞ज़रूर। तुम क्या जानना चाहती हो?␞Tentu. Apa yang ingin kamu ketahui?"),
+    line("Hana", "Why did you become a politician?", "", "Tại sao ông trở thành chính trị gia?", "您为什么成为政治家？␞आप राजनेता क्यों बने?␞Mengapa Anda menjadi politikus?"),
+    line("Mr. Ortiz", "In my youth, I worked for civil rights. I wanted to help citizens.", "", "Thời trẻ, tôi làm việc vì quyền công dân. Tôi muốn giúp đỡ người dân.", "我年轻时为民权工作过。我想帮助公民。␞अपनी जवानी में मैंने नागरिक अधिकारों के लिए काम किया। मैं नागरिकों की मदद करना चाहता था।␞Di masa muda, saya bekerja untuk hak-hak sipil. Saya ingin membantu warga."),
+    line("Hana", "Are you worried about the protest outside?", "", "Ông có lo lắng về cuộc biểu tình bên ngoài không?", "您担心外面的抗议吗？␞क्या आप बाहर हो रहे विरोध प्रदर्शन को लेकर चिंतित हैं?␞Apakah Anda khawatir tentang protes di luar?"),
+    line("Mr. Ortiz", "Not at all. Protests are part of democracy.", "", "Không hề. Biểu tình là một phần của nền dân chủ.", "一点也不担心。抗议是民主的一部分。␞बिल्कुल नहीं। विरोध प्रदर्शन लोकतंत्र का हिस्सा हैं।␞Sama sekali tidak. Protes adalah bagian dari demokrasi."),
+    line("Hana", "Would you like to be a minister one day?", "", "Một ngày nào đó ông có muốn làm bộ trưởng không?", "您将来想当部长吗？␞क्या आप एक दिन मंत्री बनना चाहेंगे?␞Apakah suatu hari Anda ingin menjadi menteri?"),
+    line("Mr. Ortiz", "No! I'm happy here. Every vote in this district counts.", "", "Không! Tôi vui khi ở đây. Mỗi lá phiếu trong quận này đều có giá trị.", "不想！我在这里很开心。这个区的每一票都很重要。␞नहीं! मैं यहाँ ख़ुश हूँ। इस ज़िले का हर वोट मायने रखता है।␞Tidak! Saya senang di sini. Setiap suara di distrik ini berarti.")
+  ],
+  chips: [
+    chip("Can I ask you something?", { vi: "Tôi hỏi ông một chút được không?", th: "我能问您点事吗？␞क्या मैं आपसे कुछ पूछ सकती हूँ?␞Boleh saya tanya sesuatu?" }, 0),
+    chip("Good question!", { vi: "Câu hỏi hay!", th: "好问题！␞अच्छा सवाल!␞Pertanyaan bagus!" }, 1),
+    chip("I agree.", { vi: "Tôi đồng ý.", th: "我同意。␞मैं सहमत हूँ।␞Saya setuju." }, 2),
+    chip("Every vote counts.", { vi: "Mỗi lá phiếu đều có giá trị.", th: "每一票都很重要。␞हर वोट मायने रखता है।␞Setiap suara berarti." }, 3)
+  ],
+  grammar: [
+    { hanzi: "She asked me where I lived.", vi: "Cô ấy hỏi tôi sống ở đâu.", th: "她问我住在哪里。␞उसने मुझसे पूछा कि मैं कहाँ रहता हूँ।␞Dia bertanya di mana aku tinggal.", image: "" },
+    { hanzi: "He asked if I would vote.", vi: "Ông ấy hỏi liệu tôi có đi bầu không.", th: "他问我会不会去投票。␞उन्होंने पूछा कि क्या मैं वोट दूँगा।␞Dia bertanya apakah aku akan memilih.", image: "" }
+  ],
+  arrangeMid: { tokens: ["question", "you", "I", "Can", "ask", "a"], answer: "Can I ask you a question", pinyin: "", vi: "Tôi có thể hỏi ông một câu được không?" },
+  arrangeEnd: { tokens: ["vote", "Every", "counts"], answer: "Every vote counts", pinyin: "", vi: "Mỗi lá phiếu đều có giá trị." },
+  },
+  "l3-09": {
+  lines: [
+    line("Lan", "Welcome to the museum! Is this your first time in Huế?", "", "Chào mừng anh đến bảo tàng! Đây là lần đầu anh đến Huế phải không?", "欢迎来到博物馆！这是您第一次来顺化吗？␞संग्रहालय में आपका स्वागत है! क्या आप पहली बार ह्वे आए हैं?␞Selamat datang di museum! Apakah ini pertama kalinya Anda ke Huế?"),
+    line("William", "Yes! I had read about it, but I had never been here.", "", "Vâng! Tôi đã đọc về nó, nhưng tôi chưa bao giờ đến đây.", "是的！我读过关于它的书，但从来没来过。␞हाँ! मैंने इसके बारे में पढ़ा था, लेकिन मैं यहाँ कभी नहीं आया था।␞Ya! Saya sudah membaca tentangnya, tetapi belum pernah ke sini."),
+    line("Lan", "These robes belonged to the kings. They are very old.", "", "Những chiếc áo bào này thuộc về các vị vua. Chúng rất cổ.", "这些袍服是国王们的，非常古老。␞ये वस्त्र राजाओं के थे। ये बहुत पुराने हैं।␞Jubah-jubah ini milik para raja. Usianya sudah sangat tua."),
+    line("William", "Wow. And what about these weapons?", "", "Ồ. Còn những vũ khí này thì sao?", "哇。那这些兵器呢？␞वाह। और इन हथियारों के बारे में क्या?␞Wah. Lalu bagaimana dengan senjata-senjata ini?"),
+    line("Lan", "Soldiers carried them into battle. The army had marched for days before the victory.", "", "Binh lính đã mang chúng ra trận. Đội quân đã hành quân nhiều ngày trước khi chiến thắng.", "士兵们带着它们上战场。军队在胜利之前已经行军了好几天。␞सैनिक उन्हें लेकर युद्ध में गए थे। जीत से पहले सेना कई दिनों तक कूच करती रही थी।␞Para prajurit membawanya ke medan perang. Pasukan itu sudah berbaris berhari-hari sebelum menang."),
+    line("William", "What is the origin of this little bell?", "", "Chiếc chuông nhỏ này có nguồn gốc từ đâu?", "这个小铃铛是从哪里来的？␞इस छोटी-सी घंटी की उत्पत्ति क्या है?␞Dari mana asal lonceng kecil ini?"),
+    line("Lan", "It came from a temple by the river. Families still honor their ancestors there.", "", "Nó đến từ một ngôi chùa bên sông. Các gia đình vẫn thờ cúng tổ tiên ở đó.", "它来自河边的一座寺庙。人们至今仍在那里祭拜祖先。␞यह नदी किनारे के एक मंदिर से आई थी। परिवार आज भी वहाँ अपने पूर्वजों का सम्मान करते हैं।␞Lonceng itu berasal dari kuil di tepi sungai. Keluarga-keluarga masih menghormati leluhur di sana."),
+    line("William", "Thank you, Lan. This has been the best morning of my trip!", "", "Cảm ơn cô, Lan. Đây là buổi sáng tuyệt nhất trong chuyến đi của tôi!", "谢谢你，兰。这是我这次旅行中最棒的早上！␞धन्यवाद, लैन। यह मेरी यात्रा की सबसे अच्छी सुबह रही!␞Terima kasih, Lan. Ini pagi terbaik dalam perjalanan saya!")
+  ],
+  chips: [
+    chip("When did this happen?", { vi: "Chuyện này xảy ra khi nào?", th: "这是什么时候的事？␞यह कब हुआ?␞Kapan ini terjadi?" }, 0),
+    chip("How interesting!", { vi: "Thú vị quá!", th: "真有意思！␞कितना दिलचस्प!␞Menarik sekali!" }, 1),
+    chip("Can I take a photo?", { vi: "Tôi chụp ảnh được không?", th: "我能拍照吗？␞क्या मैं फ़ोटो ले सकता हूँ?␞Boleh saya memotret?" }, 2),
+    chip("Tell me more.", { vi: "Kể thêm cho tôi nghe đi.", th: "再多讲讲吧。␞मुझे और बताइए।␞Ceritakan lagi." }, 3)
+  ],
+  grammar: [
+    { hanzi: "When we arrived, the museum had closed.", vi: "Khi chúng tôi đến, bảo tàng đã đóng cửa.", th: "我们到的时候，博物馆已经关门了。␞जब हम पहुँचे, तब तक संग्रहालय बंद हो चुका था।␞Ketika kami tiba, museum sudah tutup.", image: "" },
+    { hanzi: "He had never visited Huế before.", vi: "Trước đó anh ấy chưa bao giờ đến Huế.", th: "他以前从没去过顺化。␞वह पहले कभी ह्वे नहीं गया था।␞Dia belum pernah mengunjungi Huế sebelumnya.", image: "" }
+  ],
+  arrangeMid: { tokens: ["before", "seen", "had", "I", "never", "it"], answer: "I had never seen it before", pinyin: "", vi: "Trước đây tôi chưa bao giờ thấy nó." },
+  arrangeEnd: { tokens: ["really", "That's", "interesting"], answer: "That's really interesting", pinyin: "", vi: "Thật là thú vị!" },
+  },
+  "l3-10": {
+  lines: [
+    line("Leah", "Welcome to the show, Baraka! The fans are so excited.", "", "Chào mừng anh đến với chương trình, Baraka! Người hâm mộ đang rất phấn khích.", "欢迎来到节目，巴拉卡！粉丝们太激动了。␞शो में आपका स्वागत है, बराका! प्रशंसक बहुत उत्साहित हैं।␞Selamat datang di acara ini, Baraka! Para penggemar sangat antusias."),
+    line("Baraka", "Thank you for having me, Leah. It's an honor.", "", "Cảm ơn chị đã mời tôi, Leah. Thật là vinh dự.", "谢谢你邀请我，莉亚。很荣幸。␞मुझे बुलाने के लिए धन्यवाद, लिया। यह मेरे लिए सम्मान की बात है।␞Terima kasih sudah mengundang saya, Leah. Suatu kehormatan."),
+    line("Leah", "Your new film has been watched by millions of people!", "", "Bộ phim mới của anh đã được hàng triệu người xem!", "你的新电影已经被数百万人看过了！␞आपकी नई फ़िल्म लाखों लोग देख चुके हैं!␞Film baru Anda sudah ditonton oleh jutaan orang!"),
+    line("Baraka", "I know! But it was a creation of many people, not only me.", "", "Tôi biết! Nhưng đó là sáng tạo của nhiều người, không chỉ riêng tôi.", "我知道！不过这是很多人共同创作的，不只是我。␞मुझे पता है! लेकिन यह कई लोगों की रचना थी, सिर्फ़ मेरी नहीं।␞Saya tahu! Tetapi itu ciptaan banyak orang, bukan hanya saya."),
+    line("Leah", "One critic called it beautiful. But some people said the ending was too dramatic.", "", "Một nhà phê bình gọi nó là tuyệt đẹp. Nhưng có người nói cái kết quá kịch tính.", "一位评论家说它很美。但也有人说结局太戏剧化了。␞एक आलोचक ने इसे सुंदर कहा। लेकिन कुछ लोगों ने कहा कि अंत बहुत ज़्यादा नाटकीय था।␞Seorang kritikus menyebutnya indah. Tetapi ada yang bilang akhirnya terlalu dramatis."),
+    line("Baraka", "That's fine. Criticism helps me grow.", "", "Không sao cả. Lời phê bình giúp tôi trưởng thành.", "没关系。批评能帮助我成长。␞कोई बात नहीं। आलोचना मुझे आगे बढ़ने में मदद करती है।␞Tidak apa-apa. Kritik membantu saya berkembang."),
+    line("Leah", "Do you have any advice for young actors?", "", "Anh có lời khuyên nào cho các diễn viên trẻ không?", "你对年轻演员有什么建议吗？␞क्या आपके पास युवा अभिनेताओं के लिए कोई सलाह है?␞Apakah Anda punya nasihat untuk aktor muda?"),
+    line("Baraka", "Talent is important, but hard work is more important.", "", "Tài năng quan trọng, nhưng sự chăm chỉ còn quan trọng hơn.", "天赋很重要，但努力更重要。␞प्रतिभा ज़रूरी है, लेकिन मेहनत उससे भी ज़्यादा ज़रूरी है।␞Bakat itu penting, tetapi kerja keras lebih penting.")
+  ],
+  chips: [
+    chip("Welcome to the show!", { vi: "Chào mừng đến với chương trình!", th: "欢迎来到节目！␞शो में आपका स्वागत है!␞Selamat datang di acara!" }, 0),
+    chip("I'm a big fan!", { vi: "Tôi là fan cuồng đấy!", th: "我是你的铁粉！␞मैं आपका बहुत बड़ा प्रशंसक हूँ!␞Saya penggemar berat!" }, 1),
+    chip("It's an honor.", { vi: "Thật vinh dự.", th: "很荣幸。␞यह सम्मान की बात है।␞Suatu kehormatan." }, 2),
+    chip("Well done!", { vi: "Làm tốt lắm!", th: "干得好！␞शाबाश!␞Bagus sekali!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "All the tickets have been sold.", vi: "Tất cả vé đã được bán hết.", th: "所有的票都已经卖完了。␞सारे टिकट बिक चुके हैं।␞Semua tiket sudah terjual.", image: "" },
+    { hanzi: "The film has been watched by millions.", vi: "Bộ phim đã được hàng triệu người xem.", th: "这部电影已经被数百万人观看过。␞यह फ़िल्म लाखों लोग देख चुके हैं।␞Film itu sudah ditonton oleh jutaan orang.", image: "" }
+  ],
+  arrangeMid: { tokens: ["millions", "watched", "has", "It", "been", "by"], answer: "It has been watched by millions", pinyin: "", vi: "Nó đã được hàng triệu người xem." },
+  arrangeEnd: { tokens: ["having", "you", "Thank", "for", "me"], answer: "Thank you for having me", pinyin: "", vi: "Cảm ơn vì đã mời tôi." },
+  },
+  "l3-11": {
+  lines: [
+    line("Clara", "Welcome, Elimu! This is the scooter we built to carry food across the city.", "", "Chào mừng Elimu! Đây là chiếc xe chúng tôi chế tạo để chở đồ ăn khắp thành phố.", "欢迎你，埃利穆！这就是我们为了在城里送餐而造的滑板车。␞स्वागत है, एलिमु! यह वह स्कूटर है जो हमने पूरे शहर में खाना पहुँचाने के लिए बनाया है।␞Selamat datang, Elimu! Ini skuter yang kami buat untuk mengantar makanan ke seluruh kota."),
+    line("Elimu", "Wow! Why does it have a solar panel?", "", "Ồ! Sao nó lại có tấm pin mặt trời vậy?", "哇！它为什么有一块太阳能板？␞वाह! इसमें सोलर पैनल क्यों लगा है?␞Wah! Kenapa ada panel suryanya?"),
+    line("Clara", "We added it so that the battery lasts longer.", "", "Chúng tôi lắp nó để pin dùng được lâu hơn.", "我们装上它，好让电池用得更久。␞हमने इसे इसलिए लगाया ताकि बैटरी ज़्यादा देर चले।␞Kami menambahkannya supaya baterainya tahan lebih lama."),
+    line("Elimu", "And what does this little chip do?", "", "Còn con chip nhỏ này làm gì?", "那这个小芯片是干什么的？␞और यह छोटी-सी चिप क्या करती है?␞Lalu cip kecil ini untuk apa?"),
+    line("Clara", "It sends a signal to our computers in order to show where the scooter is.", "", "Nó gửi tín hiệu đến máy tính của chúng tôi để cho biết chiếc xe đang ở đâu.", "它向我们的电脑发送信号，用来显示车在哪里。␞यह हमारे कंप्यूटरों को सिग्नल भेजती है ताकि पता चले कि स्कूटर कहाँ है।␞Cip itu mengirim sinyal ke komputer kami untuk menunjukkan di mana skuternya."),
+    line("Elimu", "Cool! Can I help with the code?", "", "Hay quá! Tôi giúp viết mã được không?", "太酷了！我能帮忙写代码吗？␞बढ़िया! क्या मैं कोड लिखने में मदद कर सकता हूँ?␞Keren! Boleh saya bantu menulis kodenya?"),
+    line("Clara", "Sure. We need an update so that the engine uses less energy.", "", "Được chứ. Chúng tôi cần một bản cập nhật để động cơ dùng ít năng lượng hơn.", "当然。我们需要一个更新，好让引擎少耗点电。␞ज़रूर। हमें एक अपडेट चाहिए ताकि इंजन कम ऊर्जा खर्च करे।␞Tentu. Kami butuh pembaruan supaya mesinnya memakai lebih sedikit energi."),
+    line("Elimu", "Great! I'll install it tonight so that we can test it tomorrow.", "", "Tuyệt! Tối nay tôi sẽ cài nó để ngày mai chúng ta có thể thử.", "太好了！我今晚就装好，这样我们明天就能测试。␞बहुत बढ़िया! मैं इसे आज रात इंस्टॉल कर दूँगा ताकि हम कल इसका परीक्षण कर सकें।␞Bagus! Saya akan memasangnya malam ini supaya kita bisa mengujinya besok.")
+  ],
+  chips: [
+    chip("That's so cool!", { vi: "Hay quá!", th: "太酷了！␞यह तो बहुत बढ़िया है!␞Keren sekali!" }, 0),
+    chip("How does it work?", { vi: "Nó hoạt động thế nào?", th: "它是怎么工作的？␞यह कैसे काम करता है?␞Bagaimana cara kerjanya?" }, 1),
+    chip("Let me try.", { vi: "Để tôi thử.", th: "让我试试。␞मुझे आज़माने दो।␞Biar saya coba." }, 2),
+    chip("Good idea!", { vi: "Ý hay đấy!", th: "好主意！␞अच्छा विचार है!␞Ide bagus!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "We built the scooter to carry food.", vi: "Chúng tôi chế tạo chiếc xe để chở đồ ăn.", th: "我们造这辆滑板车是为了送餐。␞हमने यह स्कूटर खाना पहुँचाने के लिए बनाया।␞Kami membuat skuter ini untuk mengantar makanan.", image: "" },
+    { hanzi: "He saved a copy in order not to lose his work.", vi: "Anh ấy lưu một bản sao để không bị mất bài làm.", th: "他存了一份副本，以免丢失工作成果。␞उसने एक कॉपी सेव कर ली ताकि उसका काम खो न जाए।␞Dia menyimpan salinan agar tidak kehilangan pekerjaannya.", image: "" }
+  ],
+  arrangeMid: { tokens: ["lasts", "the", "so", "added", "We", "it", "that", "battery", "longer"], answer: "We added it so that the battery lasts longer", pinyin: "", vi: "Chúng tôi lắp nó để pin dùng được lâu hơn." },
+  arrangeEnd: { tokens: ["tonight", "install", "I'll", "it"], answer: "I'll install it tonight", pinyin: "", vi: "Tối nay tôi sẽ cài nó." },
+  },
+  "l3-12": {
+  lines: [
+    line("Mitchell", "Welcome to Fiordland, Emily! Did you have a good trip?", "", "Chào mừng cô đến Fiordland, Emily! Chuyến đi của cô ổn chứ?", "欢迎来到峡湾国家公园，艾米莉！一路还顺利吗？␞फ़ियोर्डलैंड में आपका स्वागत है, एमिली! आपकी यात्रा अच्छी रही?␞Selamat datang di Fiordland, Emily! Perjalananmu lancar?"),
+    line("Emily", "Yes, but a storm almost stopped our boat!", "", "Ổn ạ, nhưng một cơn bão suýt nữa làm thuyền của chúng tôi phải dừng lại!", "顺利，不过一场暴风雨差点让我们的船开不了！␞हाँ, लेकिन एक तूफ़ान ने हमारी नाव को लगभग रोक ही दिया था!␞Lancar, tapi badai hampir menghentikan perahu kami!"),
+    line("Mitchell", "You were lucky. If the wind had blown harder, the trip would have been cancelled.", "", "Cô may đấy. Nếu gió thổi mạnh hơn thì chuyến đi đã bị hủy rồi.", "你运气好。要是风再大一点，这趟行程就取消了。␞आप भाग्यशाली थीं। अगर हवा और तेज़ चली होती, तो यात्रा रद्द हो गई होती।␞Kamu beruntung. Kalau anginnya bertiup lebih kencang, perjalanannya pasti dibatalkan."),
+    line("Emily", "Look at those hills. There's almost no snow on them.", "", "Nhìn những ngọn đồi kia kìa. Gần như không còn tuyết trên đó.", "看那些山，上面几乎没有雪了。␞उन पहाड़ियों को देखो। उन पर लगभग बिल्कुल बर्फ़ नहीं है।␞Lihat bukit-bukit itu. Hampir tidak ada salju di sana."),
+    line("Mitchell", "Twenty years ago, they were white all winter. The climate is changing fast.", "", "Hai mươi năm trước, chúng trắng xóa suốt mùa đông. Khí hậu đang thay đổi rất nhanh.", "二十年前，它们整个冬天都是白的。气候变化得很快。␞बीस साल पहले वे पूरी सर्दी सफ़ेद रहती थीं। जलवायु तेज़ी से बदल रही है।␞Dua puluh tahun lalu, bukit-bukit itu putih sepanjang musim dingin. Iklim berubah dengan cepat."),
+    line("Emily", "What would have happened if people hadn't protected this forest?", "", "Chuyện gì sẽ xảy ra nếu con người không bảo vệ khu rừng này?", "要是人们当初没有保护这片森林，会发生什么？␞अगर लोगों ने इस जंगल की रक्षा न की होती, तो क्या होता?␞Apa yang akan terjadi kalau orang-orang tidak melindungi hutan ini?"),
+    line("Mitchell", "Many wild birds would have disappeared. We have to preserve what's left.", "", "Nhiều loài chim hoang dã đã biến mất rồi. Chúng ta phải bảo tồn những gì còn lại.", "很多野生鸟类早就消失了。我们必须保护剩下的一切。␞कई जंगली पक्षी गायब हो गए होते। जो बचा है, हमें उसे संरक्षित करना होगा।␞Banyak burung liar pasti sudah punah. Kita harus melestarikan yang masih tersisa."),
+    line("Emily", "Then let's start today. Where can I plant these seeds?", "", "Vậy thì bắt đầu ngay hôm nay đi. Tôi có thể gieo những hạt giống này ở đâu?", "那我们今天就开始吧。这些种子我可以种在哪儿？␞तो चलिए आज ही शुरू करते हैं। मैं ये बीज कहाँ बो सकती हूँ?␞Kalau begitu, ayo mulai hari ini. Di mana saya bisa menanam biji-biji ini?")
+  ],
+  chips: [
+    chip("What a view!", { vi: "Cảnh đẹp quá!", th: "风景真美！␞क्या नज़ारा है!␞Pemandangannya indah sekali!" }, 0),
+    chip("It's freezing!", { vi: "Lạnh cóng luôn!", th: "冻死了！␞बहुत ठंड है!␞Dingin sekali!" }, 1),
+    chip("Let's protect it.", { vi: "Hãy cùng bảo vệ nó.", th: "我们一起保护它吧。␞आइए इसकी रक्षा करें।␞Ayo kita lindungi." }, 2),
+    chip("I love nature.", { vi: "Tôi yêu thiên nhiên.", th: "我热爱大自然。␞मुझे प्रकृति से प्यार है।␞Aku cinta alam." }, 3)
+  ],
+  grammar: [
+    { hanzi: "If it had snowed, we would have stayed at home.", vi: "Nếu hôm đó trời có tuyết thì chúng tôi đã ở nhà rồi.", th: "如果那天下了雪，我们就待在家里了。␞अगर बर्फ़ गिरी होती, तो हम घर पर ही रुक जाते।␞Kalau waktu itu salju turun, kami pasti tinggal di rumah.", image: "" },
+    { hanzi: "If people hadn't protected the forest, it would have been destroyed.", vi: "Nếu con người không bảo vệ khu rừng thì nó đã bị phá hủy.", th: "如果人们没有保护这片森林，它早就被毁了。␞अगर लोगों ने जंगल की रक्षा न की होती, तो वह नष्ट हो गया होता।␞Kalau orang-orang tidak melindungi hutan itu, hutan itu pasti sudah hancur.", image: "" }
+  ],
+  arrangeMid: { tokens: ["cancelled", "have", "trip", "harder", "had", "the", "If", "wind", "blown", "the", "would", "been"], answer: "If the wind had blown harder the trip would have been cancelled", pinyin: "", vi: "Nếu gió thổi mạnh hơn thì chuyến đi đã bị hủy rồi." },
+  arrangeEnd: { tokens: ["seeds", "plant", "can", "Where", "I", "these"], answer: "Where can I plant these seeds", pinyin: "", vi: "Tôi có thể gieo những hạt giống này ở đâu?" },
+  },
+  "l3-13": {
+  lines: [
+    line("Imani", "Welcome to our farm, Ryan! Did you sleep well?", "", "Chào mừng anh đến nông trại của chúng tôi, Ryan! Anh ngủ ngon chứ?", "欢迎来到我们的农场，瑞安！你睡得好吗？␞हमारे फ़ार्म में तुम्हारा स्वागत है, रायन! नींद अच्छी आई?␞Selamat datang di kebun kami, Ryan! Tidurmu nyenyak?"),
+    line("Ryan", "Very well, thanks. Something smells wonderful!", "", "Ngon lắm, cảm ơn chị. Có gì thơm quá!", "很好，谢谢。什么东西这么香！␞बहुत अच्छी, धन्यवाद। कुछ बहुत अच्छी ख़ुशबू आ रही है!␞Nyenyak sekali, terima kasih. Ada yang harum sekali!"),
+    line("Imani", "That's fresh coffee. My grandmother used to roast it in this kitchen.", "", "Đó là cà phê mới rang. Ngày xưa bà tôi thường rang nó trong căn bếp này.", "那是新鲜的咖啡。我奶奶以前就在这个厨房里烘咖啡。␞यह ताज़ी कॉफ़ी है। मेरी दादी पहले इसे इसी रसोई में भूना करती थीं।␞Itu kopi segar. Nenekku dulu memanggangnya di dapur ini."),
+    line("Ryan", "Did your family use to sell all the coffee?", "", "Ngày xưa gia đình chị có bán hết cà phê không?", "你们家以前会把咖啡全卖掉吗？␞क्या तुम्हारा परिवार पहले सारी कॉफ़ी बेच देता था?␞Dulu apakah keluargamu menjual semua kopinya?"),
+    line("Imani", "No, we used to drink a lot of it! Now we sell almost all of our crop.", "", "Không, ngày xưa chúng tôi uống nhiều lắm! Giờ thì chúng tôi bán gần hết vụ mùa.", "没有，我们以前自己喝了很多！现在我们几乎把所有收成都卖掉了。␞नहीं, पहले हम ख़ुद ही बहुत सारी पी जाते थे! अब हम अपनी लगभग पूरी फ़सल बेच देते हैं।␞Tidak, dulu kami banyak meminumnya! Sekarang kami menjual hampir seluruh hasil panen kami."),
+    line("Ryan", "Can I taste a cup?", "", "Tôi nếm thử một tách được không?", "我能尝一杯吗？␞क्या मैं एक कप चखकर देख सकता हूँ?␞Boleh saya mencicipi secangkir?"),
+    line("Imani", "Of course. Try it with a little milk and a sweet banana.", "", "Tất nhiên rồi. Anh thử với một chút sữa và một quả chuối ngọt nhé.", "当然。配一点牛奶和一根甜香蕉试试。␞ज़रूर। इसे थोड़े दूध और एक मीठे केले के साथ आज़माओ।␞Tentu. Coba dengan sedikit susu dan pisang manis."),
+    line("Ryan", "Wow. It tastes like fruit! I'll put it on my menu in London.", "", "Ồ. Nó có vị như trái cây! Tôi sẽ đưa nó vào thực đơn ở London.", "哇，有水果的味道！我要把它放进我在伦敦的菜单。␞वाह। इसका स्वाद फलों जैसा है! मैं इसे लंदन में अपने मेन्यू में रखूँगा।␞Wah. Rasanya seperti buah! Saya akan memasukkannya ke menu saya di London.")
+  ],
+  chips: [
+    chip("It smells amazing!", { vi: "Thơm quá!", th: "好香啊！␞इसकी ख़ुशबू कमाल की है!␞Harum sekali!" }, 0),
+    chip("Delicious!", { vi: "Ngon tuyệt!", th: "太好吃了！␞स्वादिष्ट!␞Enak sekali!" }, 1),
+    chip("A little more, please.", { vi: "Cho tôi thêm một chút nhé.", th: "请再来一点。␞थोड़ा और दीजिए।␞Tambah sedikit lagi, ya." }, 2),
+    chip("I used to love this.", { vi: "Tôi từng rất thích món này.", th: "我以前很喜欢这个。␞मुझे यह पहले बहुत पसंद था।␞Dulu aku suka sekali ini." }, 3)
+  ],
+  grammar: [
+    { hanzi: "My grandmother used to roast coffee in the kitchen.", vi: "Ngày xưa bà tôi thường rang cà phê trong bếp.", th: "我奶奶以前在厨房里烘咖啡。␞मेरी दादी पहले रसोई में कॉफ़ी भूना करती थीं।␞Nenekku dulu memanggang kopi di dapur.", image: "" },
+    { hanzi: "We didn't use to sell much coffee.", vi: "Trước đây chúng tôi không bán nhiều cà phê.", th: "我们以前不怎么卖咖啡。␞पहले हम ज़्यादा कॉफ़ी नहीं बेचते थे।␞Dulu kami tidak banyak menjual kopi.", image: "" }
+  ],
+  arrangeMid: { tokens: ["this", "it", "to", "grandmother", "My", "used", "roast", "in", "kitchen"], answer: "My grandmother used to roast it in this kitchen", pinyin: "", vi: "Ngày xưa bà tôi thường rang nó trong căn bếp này." },
+  arrangeEnd: { tokens: ["fruit", "tastes", "It", "like"], answer: "It tastes like fruit", pinyin: "", vi: "Nó có vị như trái cây!" },
+  },
+  "l3-14": {
+  lines: [
+    line("Natasha", "Welcome, Brian! Come and see the model of our new neighborhood.", "", "Chào anh Brian! Lại đây xem mô hình khu phố mới của chúng tôi nhé.", "欢迎你，布赖恩！来看看我们新社区的模型。␞स्वागत है, ब्रायन! आइए, हमारे नए मोहल्ले का मॉडल देखिए।␞Selamat datang, Brian! Ayo lihat maket kawasan baru kami."),
+    line("Brian", "Wow, it's vast! Where is the school?", "", "Ồ, rộng quá! Trường học ở đâu vậy?", "哇，好大！学校在哪儿？␞वाह, यह तो विशाल है! स्कूल कहाँ है?␞Wah, luas sekali! Di mana sekolahnya?"),
+    line("Natasha", "It's here, next to the square where the market is.", "", "Ở đây, cạnh quảng trường nơi có chợ.", "在这儿，就在有市场的那个广场旁边。␞यह यहाँ है, उस चौक के बगल में जहाँ बाज़ार लगता है।␞Di sini, di sebelah alun-alun tempat pasar berada."),
+    line("Brian", "And what's this old building?", "", "Còn tòa nhà cũ này là gì?", "那这栋老建筑是什么？␞और यह पुरानी इमारत क्या है?␞Lalu bangunan tua ini apa?"),
+    line("Natasha", "That's the hall where the factory workers used to meet. We kept its old frame.", "", "Đó là hội trường nơi công nhân nhà máy từng họp. Chúng tôi giữ lại khung cũ của nó.", "那是工厂工人以前开会的礼堂。我们保留了它的旧框架。␞यह वह हॉल है जहाँ फ़ैक्ट्री के मज़दूर मिला करते थे। हमने इसका पुराना ढाँचा बचाकर रखा है।␞Itu aula tempat para pekerja pabrik dulu berkumpul. Kami mempertahankan rangka lamanya."),
+    line("Brian", "I love it. Is there a house with a yard for my kids?", "", "Tôi thích lắm. Có căn nhà nào có sân cho bọn trẻ nhà tôi không?", "我很喜欢。有带院子的房子给我的孩子们吗？␞मुझे यह बहुत पसंद है। क्या मेरे बच्चों के लिए आँगन वाला कोई घर है?␞Saya suka sekali. Apakah ada rumah dengan halaman untuk anak-anak saya?"),
+    line("Natasha", "Yes, this row by the river. You won't find a better location anywhere.", "", "Có, dãy nhà này cạnh sông. Anh sẽ không tìm được vị trí nào tốt hơn đâu.", "有，河边的这一排。你在哪儿都找不到更好的位置了。␞हाँ, नदी के किनारे वाली यह कतार। आपको इससे अच्छी जगह कहीं नहीं मिलेगी।␞Ada, deretan rumah di tepi sungai ini. Anda tidak akan menemukan lokasi yang lebih baik di mana pun."),
+    line("Brian", "Perfect. Tell me when we can move in!", "", "Tuyệt vời. Cho tôi biết khi nào chúng tôi có thể dọn vào nhé!", "太好了。告诉我我们什么时候能搬进去！␞बढ़िया। मुझे बताइए कि हम कब रहने आ सकते हैं!␞Sempurna. Beri tahu saya kapan kami bisa pindah!")
+  ],
+  chips: [
+    chip("What a great view!", { vi: "Cảnh đẹp quá!", th: "景色真好！␞क्या शानदार नज़ारा है!␞Pemandangannya bagus sekali!" }, 0),
+    chip("How far is it?", { vi: "Nó cách bao xa?", th: "有多远？␞यह कितनी दूर है?␞Seberapa jauh?" }, 1),
+    chip("Is it near here?", { vi: "Có gần đây không?", th: "离这儿近吗？␞क्या यह यहाँ से पास है?␞Apakah dekat dari sini?" }, 2),
+    chip("I'd love to live here.", { vi: "Tôi rất muốn sống ở đây.", th: "我很想住在这里。␞मुझे यहाँ रहना बहुत अच्छा लगेगा।␞Aku ingin sekali tinggal di sini." }, 3)
+  ],
+  grammar: [
+    { hanzi: "This is the hall where the workers used to meet.", vi: "Đây là hội trường nơi công nhân từng họp.", th: "这是工人们以前开会的礼堂。␞यह वह हॉल है जहाँ मज़दूर मिला करते थे।␞Ini aula tempat para pekerja dulu berkumpul.", image: "" },
+    { hanzi: "I remember the day when we moved in.", vi: "Tôi nhớ cái ngày chúng tôi dọn vào.", th: "我记得我们搬进来的那一天。␞मुझे वह दिन याद है जब हम यहाँ रहने आए थे।␞Aku ingat hari ketika kami pindah ke sini.", image: "" }
+  ],
+  arrangeMid: { tokens: ["market", "where", "the", "next", "It's", "to", "square", "the", "is"], answer: "It's next to the square where the market is", pinyin: "", vi: "Nó ở cạnh quảng trường nơi có chợ." },
+  arrangeEnd: { tokens: ["move", "we", "me", "Tell", "when", "can", "in"], answer: "Tell me when we can move in", pinyin: "", vi: "Cho tôi biết khi nào chúng tôi có thể dọn vào nhé!" },
+  },
+  "l3-15": {
+  lines: [
+    line("Sonia", "Hello, Liam. Please sit down. Why do you want to volunteer here?", "", "Chào Liam. Mời cậu ngồi. Vì sao cậu muốn làm tình nguyện ở đây?", "你好，利亚姆。请坐。你为什么想来这里做志愿者？␞नमस्ते, लियाम। बैठो। तुम यहाँ स्वयंसेवक क्यों बनना चाहते हो?␞Halo, Liam. Silakan duduk. Mengapa kamu ingin menjadi relawan di sini?"),
+    line("Liam", "I enjoy coaching football, and I love working with teenagers.", "", "Em thích huấn luyện bóng đá, và em rất thích làm việc với thanh thiếu niên.", "我喜欢当足球教练，也很喜欢和青少年一起工作。␞मुझे फ़ुटबॉल की कोचिंग करना अच्छा लगता है, और मुझे किशोरों के साथ काम करना बहुत पसंद है।␞Saya suka melatih sepak bola, dan saya senang bekerja dengan remaja."),
+    line("Sonia", "Good. Can you commit to two afternoons a week?", "", "Tốt. Cậu có thể cam kết hai buổi chiều mỗi tuần không?", "很好。你能保证每周来两个下午吗？␞अच्छा। क्या तुम हफ़्ते में दो दोपहर देने का वादा कर सकते हो?␞Bagus. Bisakah kamu berkomitmen dua sore setiap minggu?"),
+    line("Liam", "Yes. I promise to come every week, even in the rain.", "", "Dạ được. Em hứa sẽ đến mỗi tuần, kể cả khi trời mưa.", "可以。我保证每周都来，下雨也来。␞हाँ। मैं वादा करता हूँ कि हर हफ़्ते आऊँगा, बारिश में भी।␞Bisa. Saya berjanji datang setiap minggu, bahkan saat hujan."),
+    line("Sonia", "The job is temporary at first. Then we'll do an assessment.", "", "Lúc đầu công việc chỉ là tạm thời. Sau đó chúng tôi sẽ đánh giá.", "这份工作一开始是临时的。之后我们会做一次评估。␞शुरुआत में यह नौकरी अस्थायी है। फिर हम मूल्यांकन करेंगे।␞Awalnya pekerjaan ini sementara. Lalu kami akan melakukan penilaian."),
+    line("Liam", "I don't mind waiting. I want to become a real teacher.", "", "Em không ngại chờ đợi. Em muốn trở thành một giáo viên thực thụ.", "我不介意等。我想成为一名真正的老师。␞मुझे इंतज़ार करने में कोई दिक़्क़त नहीं है। मैं एक असली शिक्षक बनना चाहता हूँ।␞Saya tidak keberatan menunggu. Saya ingin menjadi guru sungguhan."),
+    line("Sonia", "Then you need to register and qualify as a school coach.", "", "Vậy thì cậu cần đăng ký và lấy chứng chỉ huấn luyện viên trường học.", "那你需要先注册，并取得学校教练的资格。␞तो तुम्हें पंजीकरण कराना होगा और स्कूल कोच की योग्यता हासिल करनी होगी।␞Kalau begitu, kamu perlu mendaftar dan memenuhi syarat sebagai pelatih sekolah."),
+    line("Liam", "Great! I can't wait to start training the team.", "", "Tuyệt quá! Em nóng lòng được bắt đầu tập luyện cho đội.", "太好了！我等不及要开始训练球队了。␞बढ़िया! मैं टीम को प्रशिक्षण देना शुरू करने के लिए बेताब हूँ।␞Hebat! Saya tidak sabar untuk mulai melatih tim.")
+  ],
+  chips: [
+    chip("Nice to meet you.", { vi: "Rất vui được gặp bạn.", th: "很高兴认识你。␞आपसे मिलकर ख़ुशी हुई।␞Senang bertemu denganmu." }, 0),
+    chip("I'm ready to start.", { vi: "Tôi sẵn sàng bắt đầu.", th: "我准备好开始了。␞मैं शुरू करने के लिए तैयार हूँ।␞Saya siap mulai." }, 1),
+    chip("When do I start?", { vi: "Khi nào tôi bắt đầu?", th: "我什么时候开始？␞मैं कब शुरू करूँ?␞Kapan saya mulai?" }, 2),
+    chip("Thank you for the chance.", { vi: "Cảm ơn vì đã cho tôi cơ hội.", th: "谢谢你给我这个机会。␞मौक़ा देने के लिए धन्यवाद।␞Terima kasih atas kesempatannya." }, 3)
+  ],
+  grammar: [
+    { hanzi: "I enjoy coaching football.", vi: "Tôi thích huấn luyện bóng đá.", th: "我喜欢当足球教练。␞मुझे फ़ुटबॉल की कोचिंग करना अच्छा लगता है।␞Saya suka melatih sepak bola.", image: "" },
+    { hanzi: "She decided to become a teacher.", vi: "Cô ấy quyết định trở thành giáo viên.", th: "她决定成为一名老师。␞उसने शिक्षक बनने का फ़ैसला किया।␞Dia memutuskan untuk menjadi guru.", image: "" }
+  ],
+  arrangeMid: { tokens: ["week", "afternoons", "to", "you", "Can", "commit", "two", "a"], answer: "Can you commit to two afternoons a week", pinyin: "", vi: "Bạn có thể cam kết hai buổi chiều mỗi tuần không?" },
+  arrangeEnd: { tokens: ["to", "can't", "I", "wait", "start"], answer: "I can't wait to start", pinyin: "", vi: "Tôi nóng lòng muốn bắt đầu!" },
+  },
+  "l3-16": {
+  lines: [
+    line("Michelle", "Hi, Sam. Come in and relax. Would you like some tea?", "", "Chào Sam. Vào đây và thư giãn nhé. Em có muốn uống chút trà không?", "你好，萨姆。进来放松一下。要喝点茶吗？␞नमस्ते, सैम। अंदर आओ और आराम से बैठो। क्या तुम थोड़ी चाय लोगे?␞Hai, Sam. Masuk dan bersantailah. Mau teh?"),
+    line("Sam", "Yes, please. I'm a bit nervous.", "", "Dạ, cho em xin. Em hơi lo lắng.", "好的，谢谢。我有点紧张。␞जी, ज़रूर। मैं थोड़ा घबराया हुआ हूँ।␞Ya, terima kasih. Saya agak gugup."),
+    line("Michelle", "That's okay. How do you feel about your classes?", "", "Không sao đâu. Em thấy các lớp học thế nào?", "没关系。你觉得你的课怎么样？␞कोई बात नहीं। तुम्हें अपनी कक्षाएँ कैसी लगती हैं?␞Tidak apa-apa. Bagaimana perasaanmu tentang kelas-kelasmu?"),
+    line("Sam", "They're confusing. I'm always confused, and I'm afraid of failing.", "", "Chúng khó hiểu lắm. Em lúc nào cũng bối rối, và em sợ bị trượt.", "课很难懂。我总是很困惑，我怕考不及格。␞वे उलझाने वाली हैं। मैं हमेशा उलझन में रहता हूँ, और मुझे फ़ेल होने का डर है।␞Membingungkan. Saya selalu bingung, dan saya takut gagal."),
+    line("Michelle", "Those emotions are normal. You're not alone.", "", "Những cảm xúc đó là bình thường. Em không đơn độc đâu.", "这些情绪很正常。你并不孤单。␞ऐसी भावनाएँ सामान्य हैं। तुम अकेले नहीं हो।␞Perasaan seperti itu wajar. Kamu tidak sendirian."),
+    line("Sam", "My weekends are boring too. I just stay in my room.", "", "Cuối tuần của em cũng chán lắm. Em chỉ ở trong phòng thôi.", "我的周末也很无聊。我就待在房间里。␞मेरे सप्ताहांत भी उबाऊ होते हैं। मैं बस अपने कमरे में रहता हूँ।␞Akhir pekan saya juga membosankan. Saya hanya diam di kamar."),
+    line("Michelle", "You play the guitar, right? Why not join the music club?", "", "Em chơi guitar đúng không? Sao em không tham gia câu lạc bộ âm nhạc?", "你会弹吉他，对吧？为什么不参加音乐社呢？␞तुम गिटार बजाते हो, है न? संगीत क्लब में शामिल क्यों नहीं हो जाते?␞Kamu main gitar, kan? Kenapa tidak ikut klub musik?"),
+    line("Sam", "That's a great idea. I already feel calmer. Thank you!", "", "Ý hay quá. Em thấy bình tĩnh hơn rồi. Em cảm ơn cô!", "这是个好主意。我已经觉得平静多了。谢谢你！␞यह बढ़िया विचार है। मुझे अब पहले से ज़्यादा शांति महसूस हो रही है। धन्यवाद!␞Ide yang bagus. Saya sudah merasa lebih tenang. Terima kasih!")
+  ],
+  chips: [
+    chip("How are you feeling?", { vi: "Bạn thấy thế nào?", th: "你感觉怎么样？␞आप कैसा महसूस कर रहे हैं?␞Bagaimana perasaanmu?" }, 0),
+    chip("I'm so happy for you!", { vi: "Mình mừng cho bạn quá!", th: "我真为你高兴！␞मैं तुम्हारे लिए बहुत ख़ुश हूँ!␞Aku ikut senang untukmu!" }, 1),
+    chip("Don't worry.", { vi: "Đừng lo.", th: "别担心。␞चिंता मत करो।␞Jangan khawatir." }, 2),
+    chip("Take a deep breath.", { vi: "Hít thở sâu nào.", th: "深呼吸。␞गहरी साँस लो।␞Tarik napas dalam-dalam." }, 3)
+  ],
+  grammar: [
+    { hanzi: "The film was boring, so I was bored.", vi: "Bộ phim chán nên tôi thấy chán.", th: "电影很无聊，所以我觉得很无聊。␞फ़िल्म उबाऊ थी, इसलिए मैं ऊब गया।␞Filmnya membosankan, jadi aku bosan.", image: "" },
+    { hanzi: "The class was confusing, so I was confused.", vi: "Lớp học khó hiểu nên tôi bối rối.", th: "课很难懂，所以我很困惑。␞कक्षा उलझाने वाली थी, इसलिए मैं उलझन में था।␞Kelasnya membingungkan, jadi aku bingung.", image: "" }
+  ],
+  arrangeMid: { tokens: ["always", "I'm", "confused"], answer: "I'm always confused", pinyin: "", vi: "Tôi lúc nào cũng bối rối." },
+  arrangeEnd: { tokens: ["calmer", "already", "I", "feel"], answer: "I already feel calmer", pinyin: "", vi: "Tôi thấy bình tĩnh hơn rồi." },
+  },
+  "l3-17": {
+  lines: [
+    line("Ava", "There you are! Did you enjoy yourself today?", "", "Anh đây rồi! Hôm nay anh có vui không?", "你在这儿呀！你今天玩得开心吗？␞तुम यहाँ हो! क्या आज तुम्हें मज़ा आया?␞Ternyata kamu di sini! Kamu senang hari ini?"),
+    line("Andrew", "I really did. Your family is so friendly.", "", "Thật sự rất vui. Gia đình em thân thiện quá.", "真的很开心。你的家人都很友好。␞सच में बहुत मज़ा आया। तुम्हारा परिवार बहुत मिलनसार है।␞Senang sekali. Keluargamu ramah sekali."),
+    line("Ava", "Sorry about my uncle's jokes. He tells them to everyone!", "", "Xin lỗi về mấy câu đùa của chú em nhé. Chú ấy kể cho ai cũng thế!", "抱歉，我叔叔老讲笑话。他对谁都这样！␞मेरे चाचा के चुटकुलों के लिए माफ़ करना। वे सबको सुनाते हैं!␞Maaf soal lelucon pamanku. Dia menceritakannya ke semua orang!"),
+    line("Andrew", "I loved them. And your grandpa took me out in his boat.", "", "Anh thích lắm. Còn ông em đã chở anh đi thuyền nữa.", "我很喜欢。而且你爷爷还带我坐了他的船。␞मुझे वे बहुत अच्छी लगीं। और तुम्हारे दादाजी मुझे अपनी नाव में घुमाने ले गए।␞Aku suka kok. Dan kakekmu mengajakku naik perahunya."),
+    line("Ava", "Really? What did you talk about?", "", "Thật à? Hai người đã nói chuyện gì?", "真的吗？你们聊了什么？␞सच में? तुम लोगों ने किस बारे में बात की?␞Oh ya? Kalian ngobrol apa?"),
+    line("Andrew", "He said a family should take care of each other.", "", "Ông nói rằng người trong gia đình nên chăm sóc lẫn nhau.", "他说一家人应该互相照顾。␞उन्होंने कहा कि परिवार को एक-दूसरे का ख़्याल रखना चाहिए।␞Dia bilang keluarga harus saling menjaga."),
+    line("Ava", "That's our family rule. We look after ourselves and each other.", "", "Đó là quy tắc của nhà em. Bọn em tự chăm sóc bản thân và chăm sóc lẫn nhau.", "这是我们家的规矩。我们照顾好自己，也互相照顾。␞यही हमारे परिवार का नियम है। हम अपना भी ख़्याल रखते हैं और एक-दूसरे का भी।␞Itu aturan keluarga kami. Kami menjaga diri sendiri dan satu sama lain."),
+    line("Andrew", "Then I think I belong here too.", "", "Vậy thì anh nghĩ anh cũng thuộc về nơi này rồi.", "那我觉得我也属于这里了。␞तो मुझे लगता है कि मैं भी यहीं का हूँ।␞Kalau begitu, kurasa aku juga bagian dari keluarga ini.")
+  ],
+  chips: [
+    chip("It's so nice to see you!", { vi: "Gặp bạn vui quá!", th: "见到你真好！␞आपसे मिलकर बहुत अच्छा लगा!␞Senang sekali bertemu denganmu!" }, 0),
+    chip("Make yourself at home.", { vi: "Cứ tự nhiên như ở nhà nhé.", th: "别客气，就当在自己家。␞इसे अपना ही घर समझिए।␞Anggap saja rumah sendiri." }, 1),
+    chip("Help yourself!", { vi: "Cứ tự nhiên dùng nhé!", th: "请随便吃！␞ख़ुद ले लीजिए!␞Silakan ambil sendiri!" }, 2),
+    chip("Take care of yourself.", { vi: "Giữ gìn sức khỏe nhé.", th: "照顾好自己。␞अपना ख़्याल रखना।␞Jaga dirimu baik-baik." }, 3)
+  ],
+  grammar: [
+    { hanzi: "He enjoyed himself at the party.", vi: "Anh ấy đã rất vui ở bữa tiệc.", th: "他在聚会上玩得很开心。␞उसने पार्टी में ख़ूब मज़ा किया।␞Dia bersenang-senang di pesta itu.", image: "" },
+    { hanzi: "They wrote letters to each other.", vi: "Họ viết thư cho nhau.", th: "他们互相写信。␞उन्होंने एक-दूसरे को चिट्ठियाँ लिखीं।␞Mereka saling menulis surat.", image: "" }
+  ],
+  arrangeMid: { tokens: ["so", "family", "Your", "is", "friendly"], answer: "Your family is so friendly", pinyin: "", vi: "Gia đình bạn thân thiện quá." },
+  arrangeEnd: { tokens: ["each", "ourselves", "look", "We", "after", "and", "other"], answer: "We look after ourselves and each other", pinyin: "", vi: "Chúng tôi tự chăm sóc bản thân và chăm sóc lẫn nhau." },
+  },
+  "l3-18": {
+  lines: [
+    line("Emma", "Christopher, can I practice my speech for you?", "", "Thầy Christopher, em tập bài nói trước mặt thầy được không ạ?", "克里斯托弗，我能给你练一下我的演讲吗？␞क्रिस्टोफ़र, क्या मैं आपके सामने अपने भाषण का अभ्यास कर सकती हूँ?␞Christopher, boleh saya berlatih pidato di depan Anda?"),
+    line("Christopher", "Of course. But first, what's your main point?", "", "Tất nhiên rồi. Nhưng trước tiên, ý chính của em là gì?", "当然可以。不过先说说，你的主要观点是什么？␞बिल्कुल। लेकिन पहले बताओ, तुम्हारी मुख्य बात क्या है?␞Tentu. Tapi pertama, apa poin utamamu?"),
+    line("Emma", "Cars should be banned from the city center.", "", "Ô tô nên bị cấm vào trung tâm thành phố.", "市中心应该禁止汽车通行。␞शहर के केंद्र में कारों पर पाबंदी लगनी चाहिए।␞Mobil seharusnya dilarang masuk pusat kota."),
+    line("Christopher", "Good. You ought to start with one clear fact.", "", "Tốt. Em nên bắt đầu bằng một sự thật rõ ràng.", "很好。你应该先用一个清楚的事实开头。␞अच्छा। तुम्हें एक साफ़ तथ्य से शुरुआत करनी चाहिए।␞Bagus. Sebaiknya kamu mulai dengan satu fakta yang jelas."),
+    line("Emma", "Should I use a lot of numbers?", "", "Em có nên dùng nhiều con số không ạ?", "我应该用很多数字吗？␞क्या मुझे बहुत सारे आंकड़ों का इस्तेमाल करना चाहिए?␞Apakah saya harus memakai banyak angka?"),
+    line("Christopher", "You'd better choose only the relevant ones.", "", "Em nên chỉ chọn những con số liên quan thôi.", "你最好只选相关的数字。␞बेहतर होगा कि तुम सिर्फ़ प्रासंगिक वाले ही चुनो।␞Sebaiknya kamu pilih yang relevan saja."),
+    line("Emma", "And what about people who need their cars?", "", "Thế còn những người cần ô tô thì sao ạ?", "那需要开车的人怎么办呢？␞और उन लोगों का क्या जिन्हें अपनी कारों की ज़रूरत है?␞Lalu bagaimana dengan orang yang membutuhkan mobil?"),
+    line("Christopher", "You must acknowledge their perspective. Then explain your plan.", "", "Em phải thừa nhận quan điểm của họ. Sau đó giải thích kế hoạch của em.", "你必须承认他们的观点，然后再解释你的计划。␞तुम्हें उनका दृष्टिकोण स्वीकार करना होगा। फिर अपनी योजना समझाओ।␞Kamu harus mengakui sudut pandang mereka. Lalu jelaskan rencanamu.")
+  ],
+  chips: [
+    chip("I see your point.", { vi: "Tôi hiểu ý bạn.", th: "我明白你的意思。␞मैं आपकी बात समझता हूँ।␞Aku mengerti maksudmu." }, 0),
+    chip("I'm not so sure.", { vi: "Tôi không chắc lắm.", th: "我不太确定。␞मुझे पक्का नहीं पता।␞Aku tidak begitu yakin." }, 1),
+    chip("That's a good point.", { vi: "Ý đó hay đấy.", th: "这个观点很好。␞यह अच्छी बात है।␞Itu poin yang bagus." }, 2),
+    chip("Let me explain.", { vi: "Để tôi giải thích.", th: "让我解释一下。␞मुझे समझाने दीजिए।␞Biar aku jelaskan." }, 3)
+  ],
+  grammar: [
+    { hanzi: "You should start with a fact.", vi: "Bạn nên bắt đầu bằng một sự thật.", th: "你应该先用一个事实开头。␞तुम्हें एक तथ्य से शुरुआत करनी चाहिए।␞Kamu sebaiknya mulai dengan satu fakta.", image: "" },
+    { hanzi: "You'd better leave now, or you'll miss the train.", vi: "Bạn nên đi ngay đi, không thì sẽ lỡ tàu đấy.", th: "你最好现在就走，不然会赶不上火车。␞बेहतर होगा कि तुम अभी निकल जाओ, वरना तुम्हारी ट्रेन छूट जाएगी।␞Sebaiknya kamu berangkat sekarang, atau kamu akan ketinggalan kereta.", image: "" }
+  ],
+  arrangeMid: { tokens: ["fact", "one", "start", "ought", "You", "to", "with", "clear"], answer: "You ought to start with one clear fact", pinyin: "", vi: "Bạn nên bắt đầu bằng một sự thật rõ ràng." },
+  arrangeEnd: { tokens: ["relevant", "only", "better", "You'd", "choose", "the", "ones"], answer: "You'd better choose only the relevant ones", pinyin: "", vi: "Bạn nên chỉ chọn những cái liên quan thôi." },
+  },
+  "l3-19": {
+  lines: [
+    line("Priya", "Daniel, my monthly report is ready.", "", "Anh Daniel, báo cáo hằng tháng của em xong rồi.", "丹尼尔，我的月度报告准备好了。␞डैनियल, मेरी मासिक रिपोर्ट तैयार है।␞Daniel, laporan bulanan saya sudah siap."),
+    line("Daniel", "Great. What does this chart show?", "", "Tuyệt. Biểu đồ này cho thấy gì vậy?", "太好了。这张图表显示了什么？␞बढ़िया। यह चार्ट क्या दिखाता है?␞Bagus. Grafik ini menunjukkan apa?"),
+    line("Priya", "We now carry twice as many passengers as in January.", "", "Giờ chúng ta chở số hành khách gấp đôi so với tháng Một.", "我们现在的乘客是一月份的两倍。␞अब हम जनवरी के मुक़ाबले दोगुने यात्रियों को सफ़र कराते हैं।␞Sekarang kita mengangkut dua kali lebih banyak penumpang daripada bulan Januari."),
+    line("Daniel", "Wow. Why have the numbers risen so much?", "", "Chà. Sao con số lại tăng nhiều vậy?", "哇，为什么数字涨了这么多？␞वाह। आंकड़े इतने ज़्यादा क्यों बढ़ गए हैं?␞Wah. Mengapa angkanya naik begitu banyak?"),
+    line("Priya", "Mainly because of the new line, and partly because of cheaper tickets.", "", "Chủ yếu là nhờ tuyến mới, và một phần là nhờ vé rẻ hơn.", "主要是因为新线路，部分是因为票价更便宜了。␞मुख्य रूप से नई लाइन की वजह से, और कुछ हद तक सस्ते टिकटों की वजह से।␞Terutama karena jalur baru, dan sebagian karena tiket yang lebih murah."),
+    line("Daniel", "Is the new line as busy as the old one?", "", "Tuyến mới có đông bằng tuyến cũ không?", "新线路和老线路一样繁忙吗？␞क्या नई लाइन पुरानी लाइन जितनी ही व्यस्त है?␞Apakah jalur baru seramai jalur lama?"),
+    line("Priya", "No, it carries only half as many people.", "", "Không, nó chỉ chở được một nửa số người thôi.", "不，它的乘客只有一半。␞नहीं, इसमें सिर्फ़ आधे लोग ही सफ़र करते हैं।␞Tidak, jalur itu hanya mengangkut setengahnya."),
+    line("Daniel", "Then we need more buses to the new stations.", "", "Vậy chúng ta cần thêm xe buýt đến các ga mới.", "那我们需要增加去新车站的公交车。␞तो हमें नए स्टेशनों तक और बसों की ज़रूरत है।␞Kalau begitu kita butuh lebih banyak bus ke stasiun baru.")
+  ],
+  chips: [
+    chip("The numbers look good.", { vi: "Các con số trông khả quan.", th: "这些数字看起来不错。␞आंकड़े अच्छे लग रहे हैं।␞Angkanya terlihat bagus." }, 0),
+    chip("Let me check the data.", { vi: "Để tôi kiểm tra dữ liệu.", th: "让我查一下数据。␞मुझे डेटा देखने दीजिए।␞Biar aku cek datanya." }, 1),
+    chip("It has gone up a lot.", { vi: "Nó đã tăng rất nhiều.", th: "它涨了很多。␞यह बहुत बढ़ गया है।␞Angkanya naik banyak." }, 2),
+    chip("Can you explain this part?", { vi: "Bạn giải thích phần này được không?", th: "你能解释一下这部分吗？␞क्या आप यह हिस्सा समझा सकते हैं?␞Bisakah kamu menjelaskan bagian ini?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "This bag is twice as heavy as that one.", vi: "Cái túi này nặng gấp đôi cái kia.", th: "这个包是那个包的两倍重。␞यह बैग उस बैग से दोगुना भारी है।␞Tas ini dua kali lebih berat daripada tas itu.", image: "" },
+    { hanzi: "The new phone is three times faster than the old one.", vi: "Điện thoại mới nhanh gấp ba lần điện thoại cũ.", th: "新手机比旧手机快三倍。␞नया फ़ोन पुराने फ़ोन से तीन गुना तेज़ है।␞Ponsel baru tiga kali lebih cepat daripada yang lama.", image: "" }
+  ],
+  arrangeMid: { tokens: ["January", "as", "many", "twice", "now", "We", "carry", "as", "passengers", "in"], answer: "We now carry twice as many passengers as in January", pinyin: "", vi: "Giờ chúng ta chở số hành khách gấp đôi so với tháng Một." },
+  arrangeEnd: { tokens: ["many", "half", "carries", "It", "only", "as", "people"], answer: "It carries only half as many people", pinyin: "", vi: "Nó chỉ chở được một nửa số người thôi." },
+  },
+  "l3-20": {
+  lines: [
+    line("Lily", "Dad, why did our tomato plants turn yellow?", "", "Bố ơi, sao cây cà chua của mình lại vàng hết vậy?", "爸爸，为什么我们的番茄苗变黄了？␞पापा, हमारे टमाटर के पौधे पीले क्यों हो गए?␞Ayah, kenapa tanaman tomat kita menguning?"),
+    line("Mark", "Good question. Problems like this usually have more than one cause.", "", "Câu hỏi hay đấy. Những vấn đề như thế này thường có nhiều nguyên nhân.", "问得好。这样的问题通常不止一个原因。␞अच्छा सवाल है। ऐसी समस्याओं के आमतौर पर एक से ज़्यादा कारण होते हैं।␞Pertanyaan bagus. Masalah seperti ini biasanya punya lebih dari satu penyebab."),
+    line("Lily", "The door was closed because of the cold, so no bees came in.", "", "Cửa bị đóng vì trời lạnh, nên không có con ong nào vào được.", "门因为天冷一直关着，所以没有蜜蜂进来。␞ठंड की वजह से दरवाज़ा बंद था, इसलिए कोई मधुमक्खी अंदर नहीं आई।␞Pintunya ditutup karena dingin, jadi tidak ada lebah yang masuk."),
+    line("Mark", "That's true. But what about the heat?", "", "Đúng vậy. Nhưng còn hơi nóng thì sao?", "没错。但是热的问题呢？␞यह सच है। लेकिन गर्मी का क्या?␞Benar. Tapi bagaimana dengan panasnya?"),
+    line("Lily", "My thermometer showed over forty degrees!", "", "Nhiệt kế của con chỉ hơn bốn mươi độ!", "我的温度计显示超过四十度！␞मेरे थर्मामीटर ने चालीस डिग्री से ज़्यादा दिखाया!␞Termometerku menunjukkan lebih dari empat puluh derajat!"),
+    line("Mark", "As a result, the plants got too hot.", "", "Vì thế mà cây bị quá nóng.", "结果，植物就太热了。␞इसके परिणामस्वरूप, पौधे बहुत गर्म हो गए।␞Akibatnya, tanamannya kepanasan."),
+    line("Lily", "So it was partly your fault, Dad!", "", "Vậy là một phần lỗi của bố rồi!", "所以这有一部分是你的错，爸爸！␞तो इसमें कुछ हद तक आपकी गलती थी, पापा!␞Jadi itu sebagian salah Ayah!"),
+    line("Mark", "You're right. From now on, the windows stay open!", "", "Con nói đúng. Từ giờ trở đi, cửa sổ sẽ luôn mở!", "你说得对。从现在起，窗户一直开着！␞तुम सही हो। अब से खिड़कियाँ खुली रहेंगी!␞Kamu benar. Mulai sekarang, jendelanya tetap terbuka!")
+  ],
+  chips: [
+    chip("What caused it?", { vi: "Điều gì đã gây ra nó?", th: "是什么造成的？␞इसकी वजह क्या थी?␞Apa penyebabnya?" }, 0),
+    chip("That makes sense.", { vi: "Điều đó hợp lý đấy.", th: "这说得通。␞यह बात समझ में आती है।␞Itu masuk akal." }, 1),
+    chip("It's nobody's fault.", { vi: "Không phải lỗi của ai cả.", th: "这不是任何人的错。␞इसमें किसी की गलती नहीं है।␞Itu bukan salah siapa-siapa." }, 2),
+    chip("Let's find out why.", { vi: "Cùng tìm hiểu xem tại sao nhé.", th: "我们来找找原因吧。␞चलो पता लगाते हैं क्यों।␞Ayo kita cari tahu sebabnya." }, 3)
+  ],
+  grammar: [
+    { hanzi: "The game was cancelled because of the rain.", vi: "Trận đấu bị hủy vì trời mưa.", th: "比赛因为下雨取消了。␞बारिश की वजह से मैच रद्द कर दिया गया।␞Pertandingan dibatalkan karena hujan.", image: "" },
+    { hanzi: "He missed the bus. As a result, he was late for work.", vi: "Anh ấy lỡ xe buýt. Kết quả là anh ấy đi làm muộn.", th: "他错过了公交车，结果上班迟到了。␞उसकी बस छूट गई। इसके परिणामस्वरूप, उसे काम पर पहुँचने में देर हो गई।␞Dia ketinggalan bus. Akibatnya, dia terlambat ke kantor.", image: "" }
+  ],
+  arrangeMid: { tokens: ["cold", "of", "closed", "door", "The", "was", "because", "the"], answer: "The door was closed because of the cold", pinyin: "", vi: "Cửa bị đóng vì trời lạnh." },
+  arrangeEnd: { tokens: ["your", "was", "It", "partly", "fault"], answer: "It was partly your fault", pinyin: "", vi: "Một phần là lỗi của bạn." },
+  },
+  "l3-21": {
+  lines: [
+    line("Marisol", "Jack, we have only one night to make this cake.", "", "Jack, chúng ta chỉ có một đêm để làm chiếc bánh này.", "杰克，我们只有一个晚上来做这个蛋糕。␞जैक, इस केक को बनाने के लिए हमारे पास सिर्फ़ एक रात है।␞Jack, kita hanya punya satu malam untuk membuat kue ini."),
+    line("Jack", "Then let's not waste time. What's the plan?", "", "Vậy đừng phí thời gian. Kế hoạch là gì?", "那我们别浪费时间了。计划是什么？␞तो चलो समय बर्बाद न करें। योजना क्या है?␞Kalau begitu jangan buang waktu. Apa rencananya?"),
+    line("Marisol", "By midnight, we will have baked all three layers.", "", "Đến nửa đêm, chúng ta sẽ nướng xong cả ba tầng bánh.", "到午夜，我们就会烤好全部三层。␞आधी रात तक, हम तीनों परतें बेक कर चुके होंगे।␞Sebelum tengah malam, kita sudah memanggang ketiga lapisan."),
+    line("Jack", "Oh no! The oven has suddenly stopped working.", "", "Ôi không! Lò nướng đột nhiên ngừng hoạt động rồi.", "哦不！烤箱突然坏了。␞अरे नहीं! ओवन ने अचानक काम करना बंद कर दिया है।␞Oh tidak! Ovennya tiba-tiba mati."),
+    line("Marisol", "Don't panic. My friend Ana will lend us her oven.", "", "Đừng hoảng. Bạn em là Ana sẽ cho mình mượn lò.", "别慌。我的朋友安娜会把她的烤箱借给我们。␞घबराओ मत। मेरी दोस्त आना हमें अपना ओवन दे देगी।␞Jangan panik. Temanku Ana akan meminjamkan ovennya."),
+    line("Jack", "Okay. I'll carry the cakes there slowly.", "", "Được. Anh sẽ mang bánh qua đó thật chậm.", "好的。我会慢慢地把蛋糕端过去。␞ठीक है। मैं केक धीरे-धीरे वहाँ ले जाऊँगा।␞Oke. Aku akan membawa kuenya ke sana pelan-pelan."),
+    line("Marisol", "Will we have finished by six?", "", "Đến sáu giờ chúng ta đã làm xong chưa nhỉ?", "到六点我们能做完吗？␞क्या हम छह बजे तक काम ख़त्म कर चुके होंगे?␞Apakah kita sudah selesai sebelum jam enam?"),
+    line("Jack", "Yes. Look, it's finished, and it's beautiful!", "", "Rồi. Nhìn này, xong rồi, và nó đẹp quá!", "是的。你看，做好了，而且真漂亮！␞हाँ। देखो, यह तैयार हो गया, और यह बहुत सुंदर है!␞Ya. Lihat, sudah selesai, dan cantik sekali!")
+  ],
+  chips: [
+    chip("Don't panic.", { vi: "Đừng hoảng.", th: "别慌。␞घबराओ मत।␞Jangan panik." }, 0),
+    chip("We're running out of time.", { vi: "Chúng ta sắp hết thời gian rồi.", th: "我们快没时间了。␞हमारा समय ख़त्म हो रहा है।␞Waktu kita hampir habis." }, 1),
+    chip("Just a moment.", { vi: "Đợi một chút.", th: "稍等一下。␞बस एक पल।␞Sebentar." }, 2),
+    chip("Right on time!", { vi: "Vừa kịp giờ!", th: "正好准时！␞बिल्कुल समय पर!␞Tepat waktu!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "By next year, I will have saved enough money.", vi: "Đến năm sau, tôi sẽ tiết kiệm đủ tiền.", th: "到明年，我就会存够钱了。␞अगले साल तक, मैं काफ़ी पैसे बचा चुका होऊँगा।␞Tahun depan, aku sudah menabung cukup uang.", image: "" },
+    { hanzi: "The film will have started by the time we arrive.", vi: "Phim sẽ bắt đầu trước khi chúng ta đến.", th: "等我们到的时候，电影就已经开始了。␞हमारे पहुँचने तक फ़िल्म शुरू हो चुकी होगी।␞Filmnya sudah mulai saat kita tiba.", image: "" }
+  ],
+  arrangeMid: { tokens: ["six", "finished", "we", "Will", "have", "by"], answer: "Will we have finished by six", pinyin: "", vi: "Đến sáu giờ chúng ta đã làm xong chưa?" },
+  arrangeEnd: { tokens: ["slowly", "cakes", "carry", "I'll", "the", "there"], answer: "I'll carry the cakes there slowly", pinyin: "", vi: "Tôi sẽ mang bánh qua đó thật chậm." },
+  },
+  "l3-22": {
+  lines: [
+    line("Siobhan", "Good morning, Ravi. How is your hand today?", "", "Chào buổi sáng, Ravi. Hôm nay tay anh thế nào?", "早上好，拉维。你的手今天怎么样？␞सुप्रभात, रवि। आज तुम्हारा हाथ कैसा है?␞Selamat pagi, Ravi. Bagaimana tanganmu hari ini?"),
+    line("Ravi", "Better. At first, I couldn't even hold a cup.", "", "Đỡ hơn rồi. Lúc đầu, tôi còn không cầm nổi một cái cốc.", "好多了。一开始，我连杯子都拿不住。␞बेहतर है। शुरू में, मैं एक कप भी नहीं पकड़ पाता था।␞Lebih baik. Awalnya, aku bahkan tidak bisa memegang cangkir."),
+    line("Siobhan", "And now? Were you able to practice this week?", "", "Còn bây giờ? Tuần này anh có tập được không?", "那现在呢？这周你能练习吗？␞और अब? क्या तुम इस हफ़्ते अभ्यास कर पाए?␞Lalu sekarang? Apa kamu bisa berlatih minggu ini?"),
+    line("Ravi", "Yes. I managed to play a whole song with both hands!", "", "Có. Tôi đã chơi được trọn một bài bằng cả hai tay!", "能。我已经能用两只手弹完一整首曲子了！␞हाँ। मैंने दोनों हाथों से पूरा एक गाना बजा लिया!␞Ya. Aku berhasil memainkan satu lagu penuh dengan kedua tangan!"),
+    line("Siobhan", "That's wonderful. Can you show me?", "", "Tuyệt quá. Anh chơi cho tôi xem được không?", "太棒了。你能弹给我听吗？␞यह तो बहुत बढ़िया है। क्या तुम मुझे सुना सकते हो?␞Hebat sekali. Bisa tunjukkan padaku?"),
+    line("Ravi", "I'll try. It's still somewhat slow.", "", "Tôi sẽ thử. Vẫn còn hơi chậm.", "我试试。还是有点慢。␞कोशिश करूँगा। अभी भी थोड़ा धीमा है।␞Akan kucoba. Masih agak lambat."),
+    line("Siobhan", "Slow is perfectly fine. Just enjoy it.", "", "Chậm cũng hoàn toàn ổn. Cứ tận hưởng thôi.", "慢一点完全没问题。好好享受吧。␞धीमा होना बिल्कुल ठीक है। बस इसका आनंद लो।␞Pelan juga tidak apa-apa. Nikmati saja."),
+    line("Ravi", "Thank you, Siobhan. I couldn't have done it without you.", "", "Cảm ơn chị, Siobhan. Không có chị thì tôi đã không làm được.", "谢谢你，希冯。没有你我做不到。␞धन्यवाद, सिओभान। तुम्हारे बिना मैं यह नहीं कर पाता।␞Terima kasih, Siobhan. Aku tidak akan bisa tanpamu.")
+  ],
+  chips: [
+    chip("I'll give it a try.", { vi: "Tôi sẽ thử xem.", th: "我试一试。␞मैं कोशिश करूँगा।␞Akan kucoba." }, 0),
+    chip("Take your time.", { vi: "Cứ từ từ.", th: "慢慢来。␞आराम से करो।␞Pelan-pelan saja." }, 1),
+    chip("You're doing great.", { vi: "Bạn đang làm rất tốt.", th: "你做得很好。␞आप बहुत अच्छा कर रहे हैं।␞Kamu hebat." }, 2),
+    chip("I can't do it yet.", { vi: "Tôi chưa làm được.", th: "我还做不到。␞मैं अभी यह नहीं कर सकता।␞Aku belum bisa." }, 3)
+  ],
+  grammar: [
+    { hanzi: "She managed to finish the race.", vi: "Cô ấy đã cố gắng về đích được.", th: "她终于跑完了比赛。␞वह दौड़ पूरी करने में कामयाब रही।␞Dia berhasil menyelesaikan lomba itu.", image: "" },
+    { hanzi: "I couldn't sleep last night.", vi: "Đêm qua tôi không ngủ được.", th: "我昨晚睡不着。␞कल रात मुझे नींद नहीं आई।␞Aku tidak bisa tidur tadi malam.", image: "" }
+  ],
+  arrangeMid: { tokens: ["this", "to", "you", "Were", "able", "practice", "week"], answer: "Were you able to practice this week", pinyin: "", vi: "Tuần này bạn có tập được không?" },
+  arrangeEnd: { tokens: ["fine", "is", "Slow", "perfectly"], answer: "Slow is perfectly fine", pinyin: "", vi: "Chậm cũng hoàn toàn ổn." },
+  },
+  "l3-23": {
+  lines: [
+    line("Mia", "Excuse me, I lost my glove. Can you help me?", "", "Chú ơi, cháu bị mất găng tay. Chú giúp cháu được không ạ?", "打扰一下，我把手套弄丢了。您能帮我吗？␞माफ़ कीजिए, मेरा दस्ताना खो गया। क्या आप मेरी मदद कर सकते हैं?␞Permisi, sarung tanganku hilang. Bisa bantu aku?"),
+    line("Tom", "Of course. Take this spare one, in case your hand gets cold.", "", "Tất nhiên rồi. Cầm chiếc dự phòng này đi, phòng khi tay cháu bị lạnh.", "当然。拿着这只备用的，免得你的手冻着。␞बिल्कुल। यह फ़ालतू वाला ले लो, कहीं तुम्हारा हाथ ठंडा न हो जाए।␞Tentu. Pakai sarung tangan cadangan ini, siapa tahu tanganmu kedinginan."),
+    line("Mia", "Thank you! Why is there a rope across that run?", "", "Cháu cảm ơn! Sao lại có sợi dây chắn ngang đường trượt kia ạ?", "谢谢！为什么那条雪道上拉着绳子？␞धन्यवाद! उस रास्ते के आर-पार रस्सी क्यों लगी है?␞Terima kasih! Kenapa ada tali melintang di lintasan itu?"),
+    line("Tom", "That area is shut. The snow there could collapse.", "", "Khu đó bị đóng rồi. Tuyết ở đó có thể sụp xuống.", "那一片关闭了。那里的雪可能会塌下来。␞वह इलाक़ा बंद है। वहाँ की बर्फ़ ढह सकती है।␞Area itu ditutup. Salju di sana bisa runtuh."),
+    line("Mia", "So I shouldn't go there?", "", "Vậy cháu không nên đến đó ạ?", "所以我不应该去那里吗？␞तो मुझे वहाँ नहीं जाना चाहिए?␞Jadi aku tidak boleh ke sana?"),
+    line("Tom", "Never go off the run unless a patroller says it's safe.", "", "Đừng bao giờ ra khỏi đường trượt trừ khi người tuần tra nói là an toàn.", "除非巡逻员说安全，否则绝对不要离开雪道。␞जब तक गश्ती दल का कोई सदस्य सुरक्षित न कहे, कभी रास्ते से बाहर मत जाना।␞Jangan pernah keluar lintasan kecuali petugas patroli bilang aman."),
+    line("Mia", "I promise. I'll stay with my dad.", "", "Cháu hứa ạ. Cháu sẽ ở cùng bố.", "我保证。我会跟着爸爸。␞मैं वादा करती हूँ। मैं अपने पापा के साथ रहूँगी।␞Aku janji. Aku akan tetap bersama ayahku."),
+    line("Tom", "Good girl. Ski carefully and have fun!", "", "Ngoan lắm. Trượt cẩn thận và chơi vui nhé!", "好孩子。小心滑，玩得开心！␞शाबाश बेटी। सावधानी से स्की करना और मज़े करना!␞Anak pintar. Main ski hati-hati dan bersenang-senanglah!")
+  ],
+  chips: [
+    chip("Better safe than sorry.", { vi: "Cẩn tắc vô áy náy.", th: "小心驶得万年船。␞सावधानी में ही भलाई है।␞Lebih baik berjaga-jaga." }, 0),
+    chip("Watch your step.", { vi: "Cẩn thận bước chân.", th: "小心脚下。␞संभलकर चलो।␞Hati-hati melangkah." }, 1),
+    chip("Look out!", { vi: "Coi chừng!", th: "小心！␞सावधान!␞Awas!" }, 2),
+    chip("Are you okay?", { vi: "Bạn có sao không?", th: "你没事吧？␞क्या आप ठीक हैं?␞Kamu tidak apa-apa?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Take an umbrella in case it rains.", vi: "Mang theo ô phòng khi trời mưa.", th: "带把伞，以防下雨。␞छाता ले लो, कहीं बारिश न हो जाए।␞Bawa payung, siapa tahu hujan.", image: "" },
+    { hanzi: "I won't go unless you come with me.", vi: "Tôi sẽ không đi trừ khi bạn đi cùng tôi.", th: "除非你跟我一起去，否则我不去。␞जब तक तुम मेरे साथ नहीं चलोगे, मैं नहीं जाऊँगा।␞Aku tidak akan pergi kecuali kamu ikut denganku.", image: "" }
+  ],
+  arrangeMid: { tokens: ["shut", "area", "That", "is"], answer: "That area is shut", pinyin: "", vi: "Khu đó bị đóng rồi." },
+  arrangeEnd: { tokens: ["have", "carefully", "Ski", "and", "fun"], answer: "Ski carefully and have fun", pinyin: "", vi: "Trượt cẩn thận và chơi vui nhé!" },
+  },
+  "l3-24": {
+  lines: [
+    line("Grace", "Diego, my hands are shaking. I'm too nervous to swim.", "", "Diego ơi, tay tôi run quá. Tôi lo đến mức không bơi nổi.", "迭戈，我的手在发抖。我紧张得游不了泳。␞डिएगो, मेरे हाथ काँप रहे हैं। मैं इतनी घबराई हुई हूँ कि तैर नहीं सकती।␞Diego, tanganku gemetar. Aku terlalu gugup untuk berenang."),
+    line("Diego", "That's normal. You've trained hard enough for this.", "", "Bình thường thôi. Chị đã tập đủ chăm chỉ cho việc này rồi.", "这很正常。你为此训练得够刻苦了。␞यह सामान्य है। तुमने इसके लिए काफ़ी मेहनत से अभ्यास किया है।␞Itu wajar. Kamu sudah berlatih cukup keras untuk ini."),
+    line("Grace", "But the lake looks too big.", "", "Nhưng cái hồ trông rộng quá.", "可是这个湖看起来太大了。␞लेकिन झील बहुत बड़ी लग रही है।␞Tapi danaunya kelihatan terlalu besar."),
+    line("Diego", "Don't think about the whole race. Split it into small parts.", "", "Đừng nghĩ về cả cuộc đua. Hãy chia nó thành từng phần nhỏ.", "别想整场比赛。把它分成几个小部分。␞पूरी दौड़ के बारे में मत सोचो। इसे छोटे-छोटे हिस्सों में बाँट लो।␞Jangan pikirkan seluruh lomba. Bagi menjadi bagian-bagian kecil."),
+    line("Grace", "Okay. First the swim, then the bike, then the run.", "", "Được rồi. Bơi trước, rồi đạp xe, rồi chạy.", "好的。先游泳，再骑车，然后跑步。␞ठीक है। पहले तैराकी, फिर साइकिल, फिर दौड़।␞Oke. Renang dulu, lalu sepeda, lalu lari."),
+    line("Diego", "Exactly. And on the hills, lean forward and keep going.", "", "Đúng vậy. Và lên dốc thì nghiêng người về trước và cứ tiếp tục.", "没错。上坡时身体前倾，继续骑。␞बिल्कुल। और चढ़ाई पर, आगे झुको और चलती रहो।␞Tepat. Dan di tanjakan, condongkan badan ke depan dan terus kayuh."),
+    line("Grace", "What if I'm not fast enough?", "", "Nếu tôi không đủ nhanh thì sao?", "如果我不够快怎么办？␞अगर मैं काफ़ी तेज़ नहीं हुई तो?␞Bagaimana kalau aku tidak cukup cepat?"),
+    line("Diego", "It doesn't matter. Just enjoy it and finish!", "", "Không sao cả. Cứ tận hưởng và về đích là được!", "没关系。好好享受，跑完就行！␞कोई बात नहीं। बस इसका आनंद लो और दौड़ पूरी करो!␞Tidak masalah. Nikmati saja dan selesaikan!")
+  ],
+  chips: [
+    chip("You can do it!", { vi: "Bạn làm được mà!", th: "你能行的！␞आप कर सकते हैं!␞Kamu pasti bisa!" }, 0),
+    chip("Keep going!", { vi: "Cố lên, tiếp tục nào!", th: "坚持下去！␞चलते रहो!␞Terus!" }, 1),
+    chip("I'm out of breath.", { vi: "Tôi hết hơi rồi.", th: "我喘不过气了。␞मेरी साँस फूल गई है।␞Aku kehabisan napas." }, 2),
+    chip("Well done!", { vi: "Làm tốt lắm!", th: "干得好！␞शाबाश!␞Bagus sekali!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "The water is too cold to swim in.", vi: "Nước lạnh quá không bơi được.", th: "水太冷了，不能游泳。␞पानी इतना ठंडा है कि उसमें तैरा नहीं जा सकता।␞Airnya terlalu dingin untuk berenang.", image: "" },
+    { hanzi: "He isn't tall enough to reach the shelf.", vi: "Cậu ấy không đủ cao để với tới kệ.", th: "他不够高，够不着架子。␞वह इतना लंबा नहीं है कि शेल्फ़ तक पहुँच सके।␞Dia tidak cukup tinggi untuk mencapai rak itu.", image: "" }
+  ],
+  arrangeMid: { tokens: ["enough", "trained", "You've", "hard"], answer: "You've trained hard enough", pinyin: "", vi: "Bạn đã tập đủ chăm chỉ rồi." },
+  arrangeEnd: { tokens: ["and", "enjoy", "Just", "it", "finish"], answer: "Just enjoy it and finish", pinyin: "", vi: "Cứ tận hưởng và về đích là được!" },
+  },
+  "l3-25": {
+  lines: [
+    line("Kirra", "Good morning! You must be Tunde. I'm Kirra, your pilot.", "", "Chào buổi sáng! Chắc anh là Tunde. Tôi là Kirra, phi công của anh.", "早上好！你一定是通德吧。我是基拉，你的飞行员。␞सुप्रभात! आप टुंडे होंगे। मैं किरा हूँ, आपकी पायलट।␞Selamat pagi! Kamu pasti Tunde. Aku Kirra, pilotmu."),
+    line("Tunde", "Nice to meet you. Is it just me today?", "", "Rất vui được gặp chị. Hôm nay chỉ có mình tôi thôi à?", "很高兴认识你。今天只有我一个人吗？␞आपसे मिलकर ख़ुशी हुई। क्या आज सिर्फ़ मैं ही हूँ?␞Senang bertemu denganmu. Hari ini cuma aku saja?"),
+    line("Kirra", "Yes, you're my only passenger. Did you pack a hat?", "", "Vâng, anh là hành khách duy nhất của tôi. Anh có mang mũ không?", "是的，你是我唯一的乘客。你带帽子了吗？␞हाँ, आप मेरे अकेले यात्री हैं। क्या आपने टोपी पैक की?␞Ya, kamu satu-satunya penumpangku. Kamu bawa topi?"),
+    line("Tunde", "My friend told me it would be hot, so I brought two!", "", "Bạn tôi bảo trời sẽ nóng, nên tôi mang tận hai cái!", "我朋友告诉我天会很热，所以我带了两顶！␞मेरे दोस्त ने बताया था कि गर्मी होगी, इसलिए मैं दो लाया हूँ!␞Temanku bilang cuacanya akan panas, jadi aku bawa dua!"),
+    line("Kirra", "Smart. Here's a map of our route.", "", "Khôn đấy. Đây là bản đồ lộ trình của chúng ta.", "聪明。这是我们航线的地图。␞समझदारी है। यह रहा हमारे रास्ते का नक्शा।␞Pintar. Ini peta rute kita."),
+    line("Tunde", "Wow. My mother said I was crazy to come this far.", "", "Chà. Mẹ tôi bảo tôi điên mới đi xa thế này.", "哇。我妈妈说我跑这么远真是疯了。␞वाह। मेरी माँ ने कहा था कि इतनी दूर आना पागलपन है।␞Wah. Ibuku bilang aku gila datang sejauh ini."),
+    line("Kirra", "You'll love it. The land from the air is amazing.", "", "Anh sẽ thích lắm. Nhìn từ trên cao, vùng đất này đẹp kinh ngạc.", "你会喜欢的。从空中看，这片土地美极了。␞आपको यह बहुत पसंद आएगा। हवा से धरती अद्भुत दिखती है।␞Kamu pasti suka. Tanah ini luar biasa kalau dilihat dari udara."),
+    line("Tunde", "I'm ready. Let's go explore!", "", "Tôi sẵn sàng rồi. Đi khám phá thôi!", "我准备好了。我们去探险吧！␞मैं तैयार हूँ। चलो घूमने चलें!␞Aku siap. Ayo kita menjelajah!")
+  ],
+  chips: [
+    chip("Have a safe trip!", { vi: "Chúc thượng lộ bình an!", th: "一路平安！␞आपकी यात्रा सुरक्षित हो!␞Semoga perjalananmu aman!" }, 0),
+    chip("Where are you from?", { vi: "Bạn từ đâu đến?", th: "你是哪里人？␞आप कहाँ से हैं?␞Kamu dari mana?" }, 1),
+    chip("It's my first time here.", { vi: "Đây là lần đầu tôi đến đây.", th: "这是我第一次来这里。␞मैं यहाँ पहली बार आया हूँ।␞Ini pertama kalinya aku ke sini." }, 2),
+    chip("Could you take a photo of us?", { vi: "Bạn chụp giúp chúng tôi một tấm ảnh được không?", th: "你能帮我们拍张照吗？␞क्या आप हमारी एक फ़ोटो ले सकते हैं?␞Bisa tolong fotokan kami?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "He said he was tired.", vi: "Anh ấy nói anh ấy mệt.", th: "他说他累了。␞उसने कहा कि वह थका हुआ है।␞Dia bilang dia lelah.", image: "" },
+    { hanzi: "She told us she could swim.", vi: "Cô ấy bảo chúng tôi là cô ấy biết bơi.", th: "她告诉我们她会游泳。␞उसने हमें बताया कि वह तैर सकती है।␞Dia bilang kepada kami bahwa dia bisa berenang.", image: "" }
+  ],
+  arrangeMid: { tokens: ["a", "you", "Did", "pack", "hat"], answer: "Did you pack a hat", pinyin: "", vi: "Bạn có mang mũ không?" },
+  arrangeEnd: { tokens: ["go", "Let's", "explore"], answer: "Let's go explore", pinyin: "", vi: "Đi khám phá thôi!" },
+  },
+  "l3-26": {
+  lines: [
+    line("Mei", "Oliver, the robot broke again!", "", "Oliver ơi, con robot lại hỏng rồi!", "奥利弗，机器人又坏了！␞ओलिवर, रोबोट फिर से टूट गया!␞Oliver, robotnya rusak lagi!"),
+    line("Oliver", "Oh no. The parts are so tiny that they're hard to attach.", "", "Ôi không. Các bộ phận nhỏ đến mức khó gắn vào.", "哎呀。零件太小了，很难装上去。␞अरे नहीं। पुर्ज़े इतने छोटे हैं कि उन्हें जोड़ना मुश्किल है।␞Aduh. Bagian-bagiannya begitu kecil sampai sulit dipasang."),
+    line("Mei", "Can you repair it before the meeting?", "", "Anh sửa được trước buổi họp không?", "你能在开会前修好吗？␞क्या तुम मीटिंग से पहले इसे ठीक कर सकते हो?␞Bisa kamu perbaiki sebelum rapat?"),
+    line("Oliver", "Yes, but let's not make it more complicated.", "", "Được, nhưng mình đừng làm nó phức tạp thêm.", "可以，但我们别把它弄得更复杂了。␞हाँ, पर चलो इसे और जटिल न बनाएँ।␞Bisa, tapi jangan kita buat lebih rumit lagi."),
+    line("Mei", "Good idea. Plain and simple is better.", "", "Ý hay đấy. Đơn giản mộc mạc thì tốt hơn.", "好主意。简单朴素更好。␞अच्छा विचार है। सादा और सरल ही बेहतर है।␞Ide bagus. Polos dan sederhana lebih baik."),
+    line("Oliver", "There. Turn its head and listen.", "", "Xong rồi. Xoay đầu nó và nghe thử xem.", "好了。转一下它的头听听。␞लो। इसका सिर घुमाओ और सुनो।␞Nah. Putar kepalanya dan dengarkan."),
+    line("Mei", "It's such a sweet song! The kids will love it.", "", "Bài hát dễ thương quá! Bọn trẻ sẽ thích lắm.", "多么甜美的歌啊！孩子们会喜欢的。␞कितना प्यारा गाना है! बच्चों को यह बहुत पसंद आएगा।␞Lagunya manis sekali! Anak-anak pasti suka."),
+    line("Oliver", "I think we have our ideal toy.", "", "Tôi nghĩ chúng ta đã có món đồ chơi lý tưởng rồi.", "我想我们有了理想的玩具。␞मुझे लगता है हमें अपना आदर्श खिलौना मिल गया।␞Kurasa kita sudah punya mainan yang ideal.")
+  ],
+  chips: [
+    chip("What do you think?", { vi: "Bạn nghĩ sao?", th: "你觉得怎么样？␞आपको क्या लगता है?␞Bagaimana menurutmu?" }, 0),
+    chip("That's a great idea!", { vi: "Ý tưởng tuyệt quá!", th: "好主意！␞यह बढ़िया विचार है!␞Ide yang hebat!" }, 1),
+    chip("Let's try again.", { vi: "Mình thử lại nhé.", th: "我们再试一次吧。␞चलो फिर से कोशिश करते हैं।␞Ayo kita coba lagi." }, 2),
+    chip("It looks amazing.", { vi: "Trông tuyệt quá.", th: "看起来棒极了。␞यह कमाल का लग रहा है।␞Kelihatannya luar biasa." }, 3)
+  ],
+  grammar: [
+    { hanzi: "The film was so funny that we laughed all night.", vi: "Bộ phim buồn cười đến mức chúng tôi cười cả tối.", th: "电影太好笑了，我们笑了一整晚。␞फ़िल्म इतनी मज़ेदार थी कि हम रात भर हँसते रहे।␞Filmnya begitu lucu sampai kami tertawa sepanjang malam.", image: "" },
+    { hanzi: "It was such a hot day that we stayed inside.", vi: "Hôm đó nóng đến mức chúng tôi ở trong nhà.", th: "那天太热了，我们待在屋里。␞दिन इतना गर्म था कि हम अंदर ही रहे।␞Hari itu begitu panas sehingga kami tetap di dalam.", image: "" }
+  ],
+  arrangeMid: { tokens: ["the", "it", "you", "Can", "repair", "before", "meeting"], answer: "Can you repair it before the meeting", pinyin: "", vi: "Anh sửa được trước buổi họp không?" },
+  arrangeEnd: { tokens: ["is", "and", "Plain", "simple", "better"], answer: "Plain and simple is better", pinyin: "", vi: "Đơn giản mộc mạc thì tốt hơn." },
+  },
+  "l3-27": {
+  lines: [
+    line("Thabo", "Wanjiru, the rice is being unloaded right now.", "", "Wanjiru ơi, gạo đang được dỡ xuống ngay bây giờ.", "万吉茹，大米正在卸货。␞वानजिरू, चावल अभी उतारा जा रहा है।␞Wanjiru, berasnya sedang diturunkan sekarang."),
+    line("Wanjiru", "Great. Is the food being divided fairly?", "", "Tuyệt. Thức ăn có đang được chia công bằng không?", "太好了。食物分得公平吗？␞बढ़िया। क्या खाना बराबर बाँटा जा रहा है?␞Bagus. Apakah makanannya dibagi dengan adil?"),
+    line("Thabo", "Yes. Every bag is being counted carefully.", "", "Có. Từng túi đang được đếm cẩn thận.", "是的。每一袋都在仔细清点。␞हाँ। हर बोरी ध्यान से गिनी जा रही है।␞Ya. Setiap kantong sedang dihitung dengan teliti."),
+    line("Wanjiru", "Good. Let's reserve some milk for the babies.", "", "Tốt. Mình để dành ít sữa cho các em bé nhé.", "很好。我们给婴儿留些牛奶吧。␞अच्छा। चलो बच्चों के लिए कुछ दूध बचाकर रखें।␞Bagus. Ayo kita sisihkan sedikit susu untuk bayi-bayi."),
+    line("Thabo", "The council called. Our plan has been approved.", "", "Hội đồng vừa gọi. Kế hoạch của mình đã được duyệt.", "市议会来电话了。我们的计划被批准了。␞परिषद का फ़ोन आया था। हमारी योजना मंज़ूर हो गई है।␞Dewan kota menelepon. Rencana kita sudah disetujui."),
+    line("Wanjiru", "Wonderful! More families are being sent here tonight.", "", "Tuyệt vời! Tối nay sẽ có thêm nhiều gia đình được đưa đến đây.", "太好了！今晚还会有更多家庭被送到这里。␞बहुत बढ़िया! आज रात और परिवार यहाँ भेजे जा रहे हैं।␞Hebat! Malam ini lebih banyak keluarga akan dikirim ke sini."),
+    line("Thabo", "Then we need more volunteers.", "", "Vậy mình cần thêm tình nguyện viên.", "那我们需要更多志愿者。␞तो हमें और स्वयंसेवक चाहिए।␞Kalau begitu kita butuh lebih banyak relawan."),
+    line("Wanjiru", "Don't worry. People are coming to help.", "", "Đừng lo. Mọi người đang đến giúp kìa.", "别担心。人们正赶来帮忙。␞चिंता मत करो। लोग मदद करने आ रहे हैं।␞Jangan khawatir. Orang-orang datang untuk membantu.")
+  ],
+  chips: [
+    chip("How can I help?", { vi: "Tôi có thể giúp gì?", th: "我能帮什么忙？␞मैं कैसे मदद कर सकता हूँ?␞Apa yang bisa kubantu?" }, 0),
+    chip("We're in this together.", { vi: "Chúng ta cùng nhau vượt qua.", th: "我们同舟共济。␞हम सब साथ हैं।␞Kita hadapi ini bersama." }, 1),
+    chip("Thank you for your help.", { vi: "Cảm ơn sự giúp đỡ của bạn.", th: "谢谢你的帮助。␞आपकी मदद के लिए धन्यवाद।␞Terima kasih atas bantuanmu." }, 2),
+    chip("Every little bit helps.", { vi: "Góp gió thành bão.", th: "积少成多。␞हर छोटी मदद मायने रखती है।␞Sedikit demi sedikit lama-lama menjadi bukit." }, 3)
+  ],
+  grammar: [
+    { hanzi: "The road is being repaired.", vi: "Con đường đang được sửa.", th: "这条路正在维修。␞सड़क की मरम्मत की जा रही है।␞Jalan itu sedang diperbaiki.", image: "" },
+    { hanzi: "Dinner is being cooked now.", vi: "Bữa tối đang được nấu.", th: "晚饭正在做。␞रात का खाना अभी पकाया जा रहा है।␞Makan malam sedang dimasak.", image: "" }
+  ],
+  arrangeMid: { tokens: ["fairly", "being", "the", "Is", "food", "divided"], answer: "Is the food being divided fairly", pinyin: "", vi: "Thức ăn có đang được chia công bằng không?" },
+  arrangeEnd: { tokens: ["to", "are", "People", "coming", "help"], answer: "People are coming to help", pinyin: "", vi: "Mọi người đang đến giúp." },
+  },
+  "l3-28": {
+  lines: [
+    line("Hannah", "Hi! You're new here, aren't you?", "", "Chào em! Em mới đến đây phải không?", "嗨！你是新来的，对吧？␞हाय! तुम यहाँ नई हो, है न?␞Hai! Kamu baru di sini, ya?"),
+    line("Linh", "Yes. My friend asked me to come. It's very noisy, isn't it?", "", "Vâng. Bạn em rủ em đến. Ở đây ồn quá chị nhỉ?", "是的。我朋友叫我来的。这里很吵，是吧？␞हाँ। मेरी दोस्त ने मुझे आने को कहा। यहाँ बहुत शोर है, है न?␞Ya. Temanku mengajakku datang. Di sini ramai sekali, ya?"),
+    line("Hannah", "It is! Can you spell your name for me?", "", "Ồn thật! Em đánh vần tên em cho chị nhé?", "是啊！你能拼一下你的名字吗？␞है तो! क्या तुम अपने नाम की वर्तनी बता सकती हो?␞Memang! Bisa kamu eja namamu?"),
+    line("Linh", "It's Linh, L, I, N, H. Sorry, could I borrow your pen?", "", "Em tên Linh, L, I, N, H. Xin lỗi, em mượn bút chị được không?", "我叫阿玲，L、I、N、H。不好意思，我能借你的笔吗？␞मेरा नाम लिन्ह है, L, I, N, H। माफ़ कीजिए, क्या मैं आपका पेन उधार ले सकती हूँ?␞Namaku Linh, L, I, N, H. Maaf, boleh aku pinjam penamu?"),
+    line("Hannah", "Of course. You speak well. You've studied a lot, haven't you?", "", "Tất nhiên rồi. Em nói tốt đấy. Em học nhiều lắm phải không?", "当然。你说得很好。你学了很多，对吧？␞ज़रूर। तुम अच्छा बोलती हो। तुमने बहुत पढ़ाई की है, है न?␞Tentu. Bahasa Inggrismu bagus. Kamu sudah banyak belajar, ya?"),
+    line("Linh", "Yes, but I'm scared of making mistakes.", "", "Vâng, nhưng em sợ mắc lỗi.", "是的，但我怕犯错。␞हाँ, पर मुझे गलतियाँ करने से डर लगता है।␞Ya, tapi aku takut membuat kesalahan."),
+    line("Hannah", "Don't bother about mistakes. Just listen closely and smile.", "", "Đừng bận tâm về lỗi sai. Cứ lắng nghe kỹ và mỉm cười.", "别在意错误。仔细听，面带微笑就好。␞गलतियों की चिंता मत करो। बस ध्यान से सुनो और मुस्कुराओ।␞Jangan pikirkan kesalahan. Dengarkan saja dengan saksama dan tersenyum."),
+    line("Linh", "Okay. I'll try. This is fun, isn't it?", "", "Vâng. Em sẽ thử. Vui thật chị nhỉ?", "好的。我试试。这很好玩，是吧？␞ठीक है। मैं कोशिश करूँगी। यह मज़ेदार है, है न?␞Oke. Aku akan coba. Ini seru, ya?")
+  ],
+  chips: [
+    chip("Nice to meet you.", { vi: "Rất vui được gặp bạn.", th: "很高兴认识你。␞आपसे मिलकर ख़ुशी हुई।␞Senang bertemu denganmu." }, 0),
+    chip("Could you say that again?", { vi: "Bạn nói lại được không?", th: "你能再说一遍吗？␞क्या आप फिर से कह सकते हैं?␞Bisa diulangi?" }, 1),
+    chip("I'm not sure, but I think so.", { vi: "Tôi không chắc, nhưng tôi nghĩ vậy.", th: "我不确定，但我想是的。␞मुझे पक्का नहीं पता, पर शायद हाँ।␞Aku tidak yakin, tapi kurasa begitu." }, 2),
+    chip("See you next week!", { vi: "Hẹn gặp lại tuần sau!", th: "下周见！␞अगले हफ़्ते मिलते हैं!␞Sampai jumpa minggu depan!" }, 3)
+  ],
+  grammar: [
+    { hanzi: "It's a lovely day, isn't it?", vi: "Hôm nay đẹp trời nhỉ?", th: "今天天气真好，是吧？␞कितना सुहाना दिन है, है न?␞Hari ini cerah sekali, ya?", image: "" },
+    { hanzi: "You can swim, can't you?", vi: "Bạn biết bơi phải không?", th: "你会游泳，对吧？␞तुम तैर सकते हो, है न?␞Kamu bisa berenang, kan?", image: "" }
+  ],
+  arrangeMid: { tokens: ["isn't", "very", "It's", "noisy", "it"], answer: "It's very noisy isn't it", pinyin: "", vi: "Ở đây ồn quá nhỉ?" },
+  arrangeEnd: { tokens: ["isn't", "is", "This", "fun", "it"], answer: "This is fun isn't it", pinyin: "", vi: "Vui thật nhỉ?" },
+  },
 };

@@ -2,9 +2,9 @@ import { sha256Hex } from "./sha256";
 
 /** Lessons whose Từ vựng cards play bundled files instead of speechSynthesis. */
 export const VOCAB_CLIP_LESSONS = new Set([
-  ...Array.from({ length: 25 }, (_, index) => `l1-${String(index).padStart(2, "0")}`),
-  ...Array.from({ length: 24 }, (_, index) => `l2-${String(index + 1).padStart(2, "0")}`),
-  ...Array.from({ length: 24 }, (_, index) => `l3-${String(index + 1).padStart(2, "0")}`),
+  ...Array.from({ length: 41 }, (_, index) => `l1-${String(index).padStart(2, "0")}`),
+  ...Array.from({ length: 35 }, (_, index) => `l2-${String(index + 1).padStart(2, "0")}`),
+  ...Array.from({ length: 28 }, (_, index) => `l3-${String(index + 1).padStart(2, "0")}`),
   ...Array.from({ length: 24 }, (_, index) => `l4-${String(index + 1).padStart(2, "0")}`),
 ]);
 
@@ -48,5 +48,6 @@ export function clipOrigin(lessonId: string) {
   if (lessonId.startsWith("l2")) return process.env.NEXT_PUBLIC_CLIP_L2 ?? "";
   if (lessonId.startsWith("l3")) return process.env.NEXT_PUBLIC_CLIP_L3 ?? "";
   if (lessonId.startsWith("l4")) return process.env.NEXT_PUBLIC_CLIP_L4 ?? "";
-  return "";
+  // Levels added later (L5-L7) load their Bài khóa media from the same host as the lesson audio.
+  return process.env.NEXT_PUBLIC_AUDIO_ORIGIN ?? "";
 }

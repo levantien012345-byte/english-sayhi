@@ -16,6 +16,7 @@ import { ProfileSetup, ReminderPrompt } from "./onboarding";
 import { PromoBanner } from "./promo-banner";
 import { ReminderClock } from "./reminder-clock";
 import { XU_UNLOCK } from "@/lib/unlock";
+import { startRemoteCourse } from "@/lib/remote-course";
 import { migrateUnlocks, spendOnLevel, spendOnTopic } from "@/lib/unlock-xu";
 import { MOCK_ADS_ENABLED, DAILY_AD_LIMIT, DAILY_SHARE_LIMIT, LIFETIME_AD_REWARDS, LIFETIME_SHARE_REWARDS, AD_XU, SHARE_XU, SHARE_REWARDS_ENABLED, maxFreeXu } from "@/lib/economy";
 import {
@@ -202,6 +203,10 @@ export function Providers({ children }: { children: ReactNode }) {
   }, [pathname]);
 
   useEffect(() => {
+    startRemoteCourse();
+  }, []);
+
+  useEffect(() => {
     setAudioMuted(progress.muted);
     if (progress.muted) stopSpeaking();
   }, [progress.muted]);
@@ -242,7 +247,7 @@ export function Providers({ children }: { children: ReactNode }) {
       level: levelFor(progress.xp),
       lesson,
       mockProvider: true,
-      setName: (name) => commitProgress({ ...readProgressSnapshot(), name: name.trim() || "Tiến" }),
+      setName: (name) => commitProgress({ ...readProgressSnapshot(), name: name.trim() || "Bạn" }),
       dismissWelcome: () => commitProgress({ ...readProgressSnapshot(), welcomed: true }),
       setMuted: (muted) => commitProgress({ ...readProgressSnapshot(), muted }),
       markWord: (wordId, known) => apply(markWord(progress, today, wordId, known)),

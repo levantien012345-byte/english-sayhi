@@ -5,7 +5,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { Bell, ClipboardList, Gift, MessagesSquare, Mic, Sparkles, Type } from "lucide-react";
 import { useText } from "@/i18n/locale";
 import { PURCHASES_AVAILABLE } from "@/lib/purchase";
-import { PARTNERS, simulatedOnline, topicById } from "@/lib/chat-script";
+import { PARTNERS, topicById } from "@/lib/chat-script";
 import { useLearning } from "./providers";
 import { ChatFace } from "./chat-face";
 
@@ -26,25 +26,22 @@ export function readHistory() {
 }
 
 const CARDS = [
-  { href: "/tro-chuyen/ghep/", title: "Ghép nhóm", body: "Trò chuyện trực tiếp, luyện khẩu ngữ", wash: "from-[#3ecf8e] to-[#3ec6e0]", Icon: Mic },
+  { href: "/tro-chuyen/ghep/", title: "Ghép nhóm", body: "Luyện hội thoại mô phỏng", wash: "from-[#3ecf8e] to-[#3ec6e0]", Icon: Mic },
   { href: "/tro-chuyen/doan-tu/", title: "Đoán từ", body: "Chơi đoán từ", wash: "from-[#f6c945] to-[#f08a24]", Icon: Type },
-  { href: "/tro-chuyen/khoanh-khac/", title: "Khoảnh khắc", body: "Cộng đồng tiếng Anh", wash: "from-[#b07cff] to-[#f472b6]", Icon: Sparkles },
-  { href: "/tro-chuyen/chu-de/", title: "Chủ đề", body: "Cùng nghe mọi người đang nói gì nhé", wash: "from-[#ff6b4a] to-[#ff9f45]", Icon: MessagesSquare },
+  { href: "/tro-chuyen/khoanh-khac/", title: "Khoảnh khắc", body: "Bài đăng mẫu để luyện đọc", wash: "from-[#b07cff] to-[#f472b6]", Icon: Sparkles },
+  { href: "/tro-chuyen/chu-de/", title: "Chủ đề", body: "Hội thoại mẫu theo chủ đề", wash: "from-[#ff6b4a] to-[#ff9f45]", Icon: MessagesSquare },
 ];
 
 export function ChatHub() {
   const text = useText();
   const { progress } = useLearning();
-  const [count, setCount] = useState(438);
   const [panel, setPanel] = useState<"bell" | "history" | "gift" | null>(null);
   const [history, setHistory] = useState<string[]>([]);
 
   useEffect(() => {
-    const tick = () => setCount(simulatedOnline());
-    tick();
-    const id = window.setInterval(tick, 6000);
+    // sessionStorage is client-only, so read it after mount.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setHistory(readHistory());
-    return () => window.clearInterval(id);
   }, []);
 
   return (
@@ -104,7 +101,7 @@ export function ChatHub() {
             );
           })}
         </div>
-        <p className="absolute inset-x-0 bottom-1 text-center text-sm font-extrabold">{text("Có {n} người đang tham gia", { n: count })}</p>
+        <p className="absolute inset-x-0 bottom-1 text-center text-sm font-extrabold">{text("Phòng giả lập, không có người thật.")}</p>
       </div>
       <div className="mt-2 grid grid-cols-2 gap-3">
         {CARDS.map((card) => (

@@ -174,7 +174,7 @@ export function ProfileScreen() {
       <Button className="mt-4 w-full" variant="outline" onClick={() => setConfirm(true)}>{text("Xóa tiến độ học")}</Button>
       <section className="card mt-4 p-4">
         <h2 className="font-extrabold">{text("Nguồn và giấy phép")}</h2>
-        <p className="mt-1 text-sm leading-6 text-soft">{text("Hình trên thẻ từ là Twemoji, do Twitter và những người đóng góp vẽ, giấy phép CC-BY 4.0. Hán tự và phiên âm đối chiếu danh sách complete-hsk-vocabulary (MIT). Nghĩa tiếng Việt, nghĩa tiếng Thái, câu đọc, bài khóa và quiz là nội dung riêng của English SayHi.")}</p>
+        <p className="mt-1 text-sm leading-6 text-soft">{text("Một số biểu tượng là Twemoji (Twitter và những người đóng góp, giấy phép CC-BY 4.0). Danh sách từ dựa trên NGSL (New General Service List, CC BY-SA 4.0). Nghĩa, câu ví dụ, hình minh họa, bài khóa và quiz là nội dung riêng của English SayHi.")}</p>
       </section>
       <p className="mt-4 text-center text-xs leading-5 text-soft">{text("English SayHi viết nội dung riêng cho người mới học tiếng Anh. Không chép sách giáo khoa.")}</p>
       <p className="mt-2 text-center text-xs leading-5 text-soft">© 2026 Lê Văn Tiên · <Link href="/privacy/" className="font-extrabold text-cinnabar underline">{text("Chính sách quyền riêng tư")}</Link></p>
@@ -194,10 +194,10 @@ export function ProfileScreen() {
 }
 
 const AVATARS = [
-  { id: "long", label: "Rồng", emoji: "🐲" },
-  { id: "lan", label: "Hoa", emoji: "🌸" },
-  { id: "sen", label: "Sen", emoji: "🪷" },
-  { id: "den", label: "Đèn", emoji: "🏮" },
+  { id: "long", label: "Cú", emoji: "🦉" },
+  { id: "lan", label: "Cáo", emoji: "🦊" },
+  { id: "sen", label: "Sách", emoji: "📚" },
+  { id: "den", label: "Sao", emoji: "⭐" },
 ];
 
 function subscribeStandalone() {

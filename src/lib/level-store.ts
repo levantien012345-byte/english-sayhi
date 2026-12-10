@@ -4,6 +4,7 @@ import { useSyncExternalStore } from "react";
 import type { Gloss } from "@/i18n";
 import { lessonMeta } from "./course";
 import { withBase } from "@/lib/base-path";
+import { remoteLevelUrl, useCourseVersion } from "@/lib/remote-course";
 
 export type RecycleTag = { hanzi: string; code: string };
 export type CourseLine = { id: string; hanzi: string; pinyin: string; meaning: Gloss; recycle?: RecycleTag[]; image?: string };
@@ -49,11 +50,15 @@ export function levelSnapshot(level: number): Pack {
   if (hit) return hit;
   const loading: Pack = { status: "loading" };
   packs.set(level, loading);
-  void fetch(withBase(`/course/level-${level}.json`))
-    .then((response) => {
+  const getJson = (url: string, init?: RequestInit) =>
+    fetch(url, init).then((response) => {
       if (!response.ok) throw new Error(String(response.status));
       return response.json() as Promise<{ lessons: CourseLesson[] }>;
-    })
+    });
+  const bundled = () => getJson(withBase(`/course/level-${level}.json`));
+  // Store builds: the website copy first (new topics without a new build), the copy inside the app if offline.
+  const remote = remoteLevelUrl(level);
+  void (remote ? getJson(remote, { cache: "no-cache" }).catch(bundled) : bundled())
     .then((data) => {
       packs.set(level, { status: "ready", lessons: data.lessons });
       emit();
@@ -71,6 +76,7 @@ export function levelOfId(id: string) {
 }
 
 export function useLesson(id: string | null): LessonView {
+  useCourseVersion();
   const level = id ? levelOfId(id) : 0;
   const meta = id ? lessonMeta(id) : null;
   const pack = useSyncExternalStore(subscribeLevels, () => (meta?.ready ? levelSnapshot(level) : EMPTY), () => EMPTY);

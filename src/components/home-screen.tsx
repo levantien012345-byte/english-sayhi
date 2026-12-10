@@ -14,6 +14,7 @@ import { useText } from "@/i18n/locale";
 import { DAILY_GOAL_MINUTES, studyMinutesToday, wordsLearnedInLevel } from "@/lib/learn";
 import { WORD_COUNTS } from "@/data/course-stats";
 import { Mascot } from "./mascot";
+import { useCourseVersion } from "@/lib/remote-course";
 import { lessonBest } from "@/lib/lesson-points";
 import { useLearning } from "./providers";
 import { XU_UNLOCK } from "@/lib/unlock";
@@ -27,7 +28,9 @@ export function HomeScreen() {
   const text = useText();
   const { progress, premium, today, level, dismissWelcome } = useLearning();
   const [mapLevel, setMapLevel] = useState(1);
-  const nodes = useMemo(() => nodesInLevel(mapLevel), [mapLevel]);
+  const courseVersion = useCourseVersion();
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- courseVersion: remote course data arrived
+  const nodes = useMemo(() => nodesInLevel(mapLevel), [mapLevel, courseVersion]);
   const minutes = Math.min(DAILY_GOAL_MINUTES, studyMinutesToday(progress, today));
   const [notice, setNotice] = useState("");
   const sale = useSaleClock(!premium && !XU_UNLOCK);
@@ -51,7 +54,7 @@ export function HomeScreen() {
 
   return (
     <div className="relative" style={{ background: "linear-gradient(180deg, #c9eef2 0%, #e7f7ef 28%, #fff6ea 58%, #fff3e4 100%)" }}>
-      <LanternGarden />
+      <MapGarden />
       <header className="pointer-events-none sticky top-0 z-20 flex items-start justify-between px-3 pt-[max(0.55rem,env(safe-area-inset-top))]">
         <div className="pointer-events-auto flex items-center gap-1.5">
           <button type="button" className="grid h-12 w-12 place-items-center rounded-full bg-white text-sm font-extrabold text-cinnabar shadow-md ring-4 ring-white/70" onClick={() => setMapLevel((levelNo) => (levelNo % RELEASE_LEVELS) + 1)} aria-label={text("Đổi cấp")}>
@@ -280,33 +283,22 @@ function useSaleClock(enabled: boolean) {
   return label;
 }
 
-function LanternGarden() {
+function MapGarden() {
   return (
     <svg className="pointer-events-none absolute inset-x-0 top-0 h-[760px] w-full" viewBox="0 0 390 760" preserveAspectRatio="xMidYMin slice" aria-hidden>
       <ellipse cx="70" cy="90" rx="54" ry="22" fill="white" opacity="0.7" />
       <ellipse cx="300" cy="130" rx="70" ry="24" fill="white" opacity="0.65" />
       <path d="M0 430 C 80 390, 140 470, 210 430 S 330 360, 390 420 V 760 H 0 Z" fill="#d7efe4" />
       <path d="M0 500 C 90 460, 160 540, 240 500 S 340 450, 390 500 V 760 H 0 Z" fill="#c6e4d4" />
-      <g transform="translate(118 250)">
-        <rect x="28" y="120" width="12" height="70" rx="4" fill="#8d5a3c" />
-        <rect x="116" y="120" width="12" height="70" rx="4" fill="#8d5a3c" />
-        <path d="M78 28 a 62 62 0 0 1 0 124 a 62 62 0 0 1 0 -124" fill="none" stroke="#e23d2b" strokeWidth="10" />
-        <circle cx="78" cy="90" r="36" fill="#fff6ea" />
-        <path d="M62 96 h32 v18 h-32 z" fill="#f0b429" />
-        <path d="M70 78 h16 v18 h-16 z" fill="#0f8f72" />
-      </g>
+      <circle cx="330" cy="70" r="26" fill="#ffd66b" opacity="0.9" />
       <path d="M40 560 Q 90 500 70 430" fill="none" stroke="#1f8a70" strokeWidth="6" strokeLinecap="round" />
       <path d="M70 470 Q 40 490 24 530" fill="none" stroke="#147a62" strokeWidth="3" />
       <path d="M68 500 Q 110 520 96 560" fill="none" stroke="#147a62" strokeWidth="3" />
       <ellipse cx="200" cy="640" rx="90" ry="22" fill="#8fd0c4" />
       <path d="M150 630 Q 200 600 250 630" fill="none" stroke="#fffaf3" strokeWidth="6" />
-      <g transform="translate(46 168)">
-        <rect x="8" y="10" width="22" height="28" rx="8" fill="#e23d2b" />
-        <path d="M19 38 v16" stroke="#c98412" strokeWidth="2" />
-      </g>
-      <g transform="translate(300 210)">
-        <rect x="8" y="10" width="22" height="28" rx="8" fill="#f0b429" />
-        <path d="M19 38 v16" stroke="#c98412" strokeWidth="2" />
+      <g transform="translate(300 360)">
+        <rect x="14" y="30" width="8" height="30" rx="3" fill="#8d5a3c" />
+        <circle cx="18" cy="24" r="20" fill="#7cc99a" />
       </g>
     </svg>
   );

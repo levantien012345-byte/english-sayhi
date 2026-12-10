@@ -1,19 +1,13 @@
-# Chinese SayHi — free website
+# English SayHi — website (GitHub Pages)
 
-GitHub Pages is the free host. One public site holds the app, the privacy page, the lesson audio, and the lesson pictures.
+The public repository `levantien012345-byte/english-sayhi` serves the app, the privacy page, the lesson audio and the Bài khóa media from its `gh-pages` branch:
 
-This project is not on GitHub yet. The connected GitHub account is `levantien012345-byte`. `coc-nhay` is private, so the free Pages plan cannot publish it. Do not turn that private repository public for this app. Make a new public repository instead.
+- App: https://levantien012345-byte.github.io/english-sayhi/
+- Privacy (paste into App Store Connect): https://levantien012345-byte.github.io/english-sayhi/privacy/
+- Course data for the store app: https://levantien012345-byte.github.io/english-sayhi/course/remote-v1.json and `course/level-N.json`
 
-Nothing here has switched a repository to public or turned Pages on.
+Publish from the box: `scripts/deploy-pages.sh` (builds with base path `/english-sayhi`, force-pushes an orphan `gh-pages` snapshot).
+Before every deploy: `node scripts/pack-baikhoa.mjs`, then `/workspace/english-sayhi-data/guard-bk.sh` must print `GUARD OK`.
 
-## On your iPhone
-
-1. Open Safari and go to https://github.com/login. Sign in with the GitHub account you used for Cóc Nhảy.
-2. Tap your picture, then **New repository**. If you do not see it, open https://github.com/new.
-3. Name the repository exactly `levantien012345-byte.github.io`. Tap **Public**. Leave “Add a README” off. Tap **Create repository**. This name makes the site open at the start of the address, which the app needs. Do not name it `chinese-sayhi`.
-4. The lesson files are large (about 370 MB). Safari on the phone cannot upload them. On the repository page, tap **Code**, then copy the HTTPS address. Give that address to whoever has this project on a computer and ask them to push this branch there. After that push, come back to the phone.
-5. Open https://github.com/levantien012345-byte/levantien012345-byte.github.io/settings/pages.
-6. Under **Build and deployment**, set **Source** to **GitHub Actions**. Save if it asks.
-7. Open https://github.com/levantien012345-byte/levantien012345-byte.github.io/actions. Tap **GitHub Pages**, then **Run workflow**, then the green **Run workflow** button. Wait until the yellow dot turns green. The first run can take several minutes.
-8. Open https://levantien012345-byte.github.io/.
-9. The privacy page is https://levantien012345-byte.github.io/privacy/. Paste that exact address into App Store Connect and Google Play.
+The iPhone app loads its audio, Bài khóa media and course data from this site, so the site must stay public and online.
+Never rename the repository or change the base path without a new app build.
