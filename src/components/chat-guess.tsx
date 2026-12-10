@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useText } from "@/i18n/locale";
 import { GUESS_WORDS, PARTNERS, guessHit } from "@/lib/chat-script";
-import { listenOnce } from "@/lib/speech";
+import { listenMandarinV2 } from "@/lib/mic-v2";
 import { speakClip } from "@/lib/vocab-clip";
 import { MatchSplash } from "./chat-match";
 import { ChatFace } from "./chat-face";
@@ -72,12 +72,20 @@ export function GuessGame() {
 
   async function say() {
     setNote("");
-    try {
-      const transcript = await listenOnce(7000);
-      mark(guessHit(transcript, word), transcript || "…");
-    } catch {
+    // Same recognizer as the lesson speaking practice (longer listen, one silent restart, keeps interim results).
+    const mic = navigator.mediaDevices?.getUserMedia ? navigator.mediaDevices.getUserMedia({ audio: true }).catch(() => null) : null;
+    const heard = await listenMandarinV2();
+    if (mic) void mic.then((stream) => stream?.getTracks().forEach((track) => track.stop()));
+    if (!heard.ok) {
       setNote(text("Máy này không nghe được. Bấm nút bên dưới để tự chấm."));
+      return;
     }
+    const transcript = heard.alternatives.join(" ");
+    if (!transcript) {
+      setNote(text("Chưa nghe rõ. Bạn nói lại nhé."));
+      return;
+    }
+    mark(heard.alternatives.some((item) => guessHit(item, word)), transcript);
   }
 
   if (phase === "match") {

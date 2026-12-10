@@ -19,6 +19,7 @@ import { scheduleReview, toggleStar, useStars, type MemoryCard } from "@/lib/mem
 import { ScoreHud, ScoreSummary, useLessonScore } from "./lesson-score";
 import { EmptyState, useLearning } from "./providers";
 import { lookupGloss, lookupIntro, posGloss, segmentIntro, type IntroGloss } from "@/lib/intro-lexicon";
+import { clearLessonRun, loadLessonRun, saveLessonRun } from "@/lib/lesson-run";
 import { clearIntroRun, flushIntroScroll, loadIntroRun, publishIntroRun, setIntroReturn, useIntroDrill, type IntroRead } from "@/lib/intro-session";
 import { addPractice, clearPractice, loadPractice, removePractice, type PracticeItem } from "@/lib/intro-practice";
 import { isStudioLesson, studioPack } from "@/lib/studio-pack";
@@ -163,6 +164,23 @@ function blockNote(read: IntroRead | undefined) {
   return "";
 }
 
+type FlowRun = {
+  cursor: number;
+  queue: number[];
+  sheet: { ok: boolean; answer: string } | null;
+  picked: string | null;
+  matched: string[];
+  leftPick: string | null;
+  note: string;
+  weak: string[];
+  hint: string;
+  reads: Record<string, IntroRead>;
+  phase: "learn" | "review" | "summary" | "practice";
+  reviewCursor: number;
+  practiceCursor: number;
+  rewarded: boolean;
+};
+
 export function LessonFlow() {
   const text = useText();
   const id = useQueryParam("id");
@@ -216,7 +234,25 @@ export function LessonFlow() {
   useLayoutEffect(() => {
     if (!intro || !id || bootFor === id) return;
     const step = new URLSearchParams(window.location.search).get("buoc");
-    if (step == null) {
+    const stored = step == null ? loadLessonRun<FlowRun>(id) : null;
+    if (stored && stored.phase !== "summary" && (stored.cursor > 0 || stored.phase !== "learn" || stored.sheet)) {
+      setCursor(stored.cursor);
+      setQueue(stored.queue);
+      setSheet(stored.sheet);
+      setPicked(stored.picked);
+      setMatched(stored.matched);
+      setLeftPick(stored.leftPick);
+      setNote(stored.note);
+      setWeak(stored.weak);
+      setHint(stored.hint);
+      setReads(stored.reads ?? {});
+      setPhase(stored.phase ?? "learn");
+      setReviewCursor(stored.reviewCursor ?? 0);
+      setPracticeCursor(stored.practiceCursor ?? 0);
+      setRewarded(stored.rewarded ?? false);
+      pendingScroll.current = null;
+    } else if (step == null) {
+      clearLessonRun(id);
       clearIntroRun();
       clearPractice();
       setPractice([]);
@@ -331,6 +367,26 @@ export function LessonFlow() {
     grantXu(payout);
     setRewarded(true);
   }, [intro, phase, rewarded, reads, grantXu, progress.muted]);
+
+  const saveFlow = () => {
+    if (!intro || !id || bootFor !== id) return;
+    if (phase === "summary") {
+      clearLessonRun(id);
+      return;
+    }
+    if (cursor === 0 && phase === "learn" && reviewCursor === 0 && !sheet) {
+      clearLessonRun(id);
+      return;
+    }
+    saveLessonRun(id, { cursor, queue, sheet, picked, matched, leftPick, note, weak, hint, reads, phase, reviewCursor, practiceCursor, rewarded });
+  };
+  const saveFlowRef = useRef(saveFlow);
+  useEffect(() => {
+    saveFlowRef.current = saveFlow;
+  });
+  useEffect(() => {
+    saveFlowRef.current();
+  }, [intro, id, bootFor, cursor, queue, sheet, picked, matched, leftPick, note, weak, hint, reads, phase, reviewCursor, practiceCursor, rewarded]);
 
   if (id === null || view.status === "loading") return <p className="px-4 pt-16 text-center font-bold">{text("Đang mở bài...")}</p>;
   if (view.status === "unready") return <EmptyState title="Bài này chưa có nội dung" body="Chủ đề đã được duyệt. Bản này chưa có thẻ đọc." />;
@@ -687,8 +743,11 @@ export function LessonFlow() {
         </div>
       ) : null}
       {paused ? (
-        <div className="fixed inset-0 z-50 grid place-items-center bg-ink/50 px-6">
-          <button type="button" className="flex items-center gap-2 rounded-full bg-white px-5 py-3 font-extrabold" onClick={() => setPaused(false)}><Play className="h-4 w-4" />{text("Học tiếp")}</button>
+        <div className="fixed inset-0 z-50 grid place-items-center bg-ink/75 px-6">
+          <div className="flex w-full max-w-xs flex-col gap-3">
+            <button type="button" className="flex h-14 items-center justify-center gap-2 rounded-full bg-white px-5 font-extrabold" onClick={() => setPaused(false)}><Play className="h-4 w-4" />{text("Học tiếp")}</button>
+            <Link href={`/bai/hoc/?id=${lesson.id}`} className="grid h-14 w-full place-items-center rounded-full border-2 border-white bg-ink font-extrabold text-white" onClick={() => saveFlowRef.current()}>{text("Thoát")}</Link>
+          </div>
         </div>
       ) : null}
     </div>
