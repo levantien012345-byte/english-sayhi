@@ -20,6 +20,7 @@ import { ScoreHud, ScoreSummary, useLessonScore } from "./lesson-score";
 import { EmptyState, useLearning } from "./providers";
 import { lookupGloss, lookupIntro, posGloss, segmentIntro, type IntroGloss } from "@/lib/intro-lexicon";
 import { clearLessonRun, loadLessonRun, saveLessonRun } from "@/lib/lesson-run";
+import { ExitButton } from "./exit-button";
 import { clearIntroRun, flushIntroScroll, loadIntroRun, publishIntroRun, setIntroReturn, useIntroDrill, type IntroRead } from "@/lib/intro-session";
 import { addPractice, clearPractice, loadPractice, removePractice, type PracticeItem } from "@/lib/intro-practice";
 import { isStudioLesson, studioPack } from "@/lib/studio-pack";
@@ -672,7 +673,7 @@ export function LessonFlow() {
   return (
     <div className={`min-h-dvh bg-[#fff6ea] pb-28 ${intro ? "intro-large" : ""}`}>
       <header className="sticky top-0 z-20 flex items-center gap-2 bg-paper/95 px-3 pt-[max(0.6rem,env(safe-area-inset-top))] pb-2 backdrop-blur">
-        <Link href={`/bai/hoc/?id=${lesson.id}`} className="grid h-10 w-10 place-items-center rounded-full bg-white" aria-label={text("Quay lại")} onClick={() => { if (intro) { clearIntroRun(); clearPractice(); } }}>←</Link>
+        <ExitButton href={`/bai/hoc/?id=${lesson.id}`} onClick={() => saveFlowRef.current()} />
         <div className="h-2 flex-1 overflow-hidden rounded-full bg-[#f3e0d0]"><div className="h-full bg-cinnabar" style={{ width: `${practicing ? ((practiceCursor + 1) / practice.length) * 100 : reviewing && reviewItems.length ? ((reviewCursor + 1) / reviewItems.length) * 100 : ((cursor + 1) / order.length) * 100}%` }} /></div>
         {intro ? <SoundToggle /> : null}
         <ScoreHud />

@@ -1,4 +1,5 @@
 "use client";
+import { ExitButton } from "./exit-button";
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
@@ -219,7 +220,7 @@ type DeckRead = {
 function loadDeck(key = DECK_KEY) {
   if (typeof window === "undefined") return { cursor: 0, reads: {} as Record<string, DeckRead> };
   try {
-    const raw = sessionStorage.getItem(key);
+    const raw = sessionStorage.getItem(key) ?? localStorage.getItem(key);
     if (!raw) return { cursor: 0, reads: {} as Record<string, DeckRead> };
     return JSON.parse(raw) as { cursor: number; reads: Record<string, DeckRead> };
   } catch {
@@ -261,6 +262,7 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
   useEffect(() => {
     if (!booted) return;
     sessionStorage.setItem(deckKey, JSON.stringify({ cursor, reads }));
+    localStorage.setItem(deckKey, JSON.stringify({ cursor, reads }));
     setIntroReturn(`/doc/?id=${lessonId}&phan=cau&buoc=${cursor}`);
   }, [booted, cursor, reads, deckKey, lessonId]);
 
@@ -349,7 +351,7 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
   return (
     <div className="intro-large min-h-dvh bg-[#fff6ea] pb-28">
       <header className="sticky top-0 z-20 flex items-center gap-2 bg-paper/95 px-3 pt-[max(0.6rem,env(safe-area-inset-top))] pb-2 backdrop-blur">
-        <Link href={`/bai/hoc/?id=${lessonId}`} className="grid h-10 w-10 place-items-center rounded-full bg-white" aria-label={text("Quay lại")}>←</Link>
+        <ExitButton href={`/bai/hoc/?id=${lessonId}`} />
         <div className="h-2 flex-1 overflow-hidden rounded-full bg-[#f3e0d0]"><div className="h-full bg-cinnabar" style={{ width: `${((cursor + 1) / sentences.length) * 100}%` }} /></div>
         <SoundToggle />
         <ScoreHud />

@@ -1,6 +1,7 @@
 "use client";
+import { EXIT_CLASS } from "./exit-button";
 
-import { Compass, House, MessageCircle, Mic, UserRound } from "lucide-react";
+import { ChevronLeft, Compass, House, MessageCircle, Mic, UserRound } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { createContext, useContext, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
@@ -466,19 +467,19 @@ function PwaRegister() {
 export function ScreenHeader({ title, back, historyBack = false, sticky = true }: { title: string; back: string; historyBack?: boolean; sticky?: boolean }) {
   const text = useText();
   const router = useRouter();
-  const className = "grid h-11 w-11 place-items-center rounded-full bg-white shadow-sm";
+  const className = EXIT_CLASS;
   return (
     <header className={`${sticky ? "sticky top-0 z-20" : ""} flex items-center gap-2 bg-paper/90 px-3 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3 backdrop-blur`}>
       {historyBack ? (
-        <button type="button" className={className} aria-label={text("Quay lại")} onClick={() => {
+        <button type="button" className={className} data-exit aria-label={text("Quay lại")} onClick={() => {
           if (window.history.length > 1) router.back();
           else window.location.assign(withBase(back));
         }}>
-          <span className="text-xl leading-none">←</span>
+          <ChevronLeft className="h-7 w-7" strokeWidth={2.6} />
         </button>
       ) : (
-        <Link href={back} className={className} aria-label={text("Quay lại")}>
-          <span className="text-xl leading-none">←</span>
+        <Link href={back} className={className} data-exit aria-label={text("Quay lại")}>
+          <ChevronLeft className="h-7 w-7" strokeWidth={2.6} />
         </Link>
       )}
       <h1 className="min-w-0 flex-1 truncate text-lg font-extrabold">{text(title)}</h1>

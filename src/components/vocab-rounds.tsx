@@ -27,6 +27,7 @@ import { toggleStar, useStars } from "@/lib/memory";
 import { blankParts, bubbleVisible, cardImage, cardLine, choiceControl, choiceStrikes, columnPick, gradeTry, listenPinyinVisible, locksLastPairAutomatically, pairReveal, placePopover, planLaterLevels, planUsageRounds, planVocabRounds, revealedChoiceFaces, retryQuiz, reviewSteps, roundTotals, segmentByWords, toggleWord, usesMiniRounds, type VocabStep } from "@/lib/vocab-rounds";
 import { EmptyState, useLearning } from "./providers";
 import { clearLessonRun, loadLessonRun, saveLessonRun } from "@/lib/lesson-run";
+import { ExitButton } from "./exit-button";
 import { Twemoji } from "./lesson-flow";
 import { ScoreHud, ScoreSummary, useLessonScore } from "./lesson-score";
 
@@ -403,8 +404,9 @@ export function VocabRounds() {
 
   return (
     <div className="flex min-h-[100dvh] flex-col bg-[#fff3e4]">
-      <header className="flex items-center gap-3 px-4 pt-[max(0.6rem,env(safe-area-inset-top))]">
-        <button type="button" className="grid h-11 w-11 place-items-center rounded-full bg-white shadow-sm" aria-label={paused ? text("Tiếp tục") : text("Tạm dừng")} onClick={() => { audio.current?.(); setPaused((value) => !value); }}>
+      <header className="flex items-center gap-2 px-4 pt-[max(0.6rem,env(safe-area-inset-top))]">
+        <ExitButton href={`/bai/hoc/?id=${lesson.id}`} onClick={() => { audio.current?.(); saveRunRef.current(); }} />
+        <button type="button" className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white shadow-sm" aria-label={paused ? text("Tiếp tục") : text("Tạm dừng")} onClick={() => { audio.current?.(); setPaused((value) => !value); }}>
           {paused ? <Play className="h-5 w-5" /> : <Pause className="h-5 w-5" />}
         </button>
         <div className="h-3 flex-1 overflow-hidden rounded-full bg-[#f3d7b4]">

@@ -29,7 +29,7 @@ export default function Page() {
 
   return (
     <div className="intro-large">
-      <ScreenHeader title={text("Phân tích")} back={introLessonHref()} historyBack />
+      <ScreenHeader title={text("Phân tích")} back={introLessonHref()} />
       {sentence ? (
         <SentenceAnalysis sentence={sentence} />
       ) : gloss ? (

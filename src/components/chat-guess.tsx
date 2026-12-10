@@ -1,4 +1,5 @@
 "use client";
+import { ExitButton } from "./exit-button";
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -101,6 +102,7 @@ export function GuessGame() {
   if (phase === "lobby") {
     return (
       <div className="min-h-[100dvh] bg-gradient-to-b from-[#d7f6ff] to-[#ffe7f3] px-5 pt-[max(1.5rem,env(safe-area-inset-top))]">
+        <ExitButton href="/tro-chuyen/" icon="close" />
         <div className="mt-8 flex justify-center gap-8">
           <ChatFace face={partner.face} size={72} label={partner.name} />
           <ChatFace face="dragon" size={72} label={text("Bạn")} />
@@ -123,6 +125,7 @@ export function GuessGame() {
   if (phase === "done") {
     return (
       <div className="px-5 pt-16 text-center">
+        <ExitButton href="/tro-chuyen/" icon="close" className="fixed top-[max(0.75rem,env(safe-area-inset-top))] left-3 z-30" />
         <p className="text-xl font-extrabold">{text("Hết giờ. Bạn đoán đúng {n} từ.", { n: correct })}</p>
         <button type="button" className="mt-6 h-12 w-full rounded-full bg-cinnabar font-extrabold text-white" onClick={() => { setIndex(0); setCorrect(0); setPicked(null); setNote(""); setPhase("lobby"); }}>{text("Chơi lại")}</button>
         <button type="button" className="mt-2 h-12 w-full font-extrabold text-soft" onClick={() => router.push("/tro-chuyen/")}>{text("Về sảnh")}</button>
@@ -132,6 +135,7 @@ export function GuessGame() {
 
   return (
     <div className="px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-8">
+      <div className="mb-2"><ExitButton href="/tro-chuyen/" icon="close" /></div>
       <p className="text-center text-sm font-extrabold tabular-nums">{text("Còn {time}", { time: clock(left) })}</p>
       <div className="mt-3 flex items-center gap-3">
         <ChatFace face={partner.face} size={48} speaking label={partner.name} />
