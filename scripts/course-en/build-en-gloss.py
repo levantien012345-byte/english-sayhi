@@ -2,7 +2,7 @@
 grammar, reading, dialogues) -> lemma, IPA, part of speech, meaning (vi + zh␞hi␞id) and a short grammar note
 in 4 languages. Sources: lesson words, data/en-gloss-base.tsv (common words), data/en-gloss-extra.tsv (hand).
 Unknown words are listed in tools/en-gloss-missing.txt (the build still succeeds)."""
-import json, os, re, glob
+import json, os, re, glob, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DATA = os.path.join(ROOT, "scripts/course-en/data")
 SEP = "\u241e"
@@ -45,7 +45,14 @@ for p in glob.glob(os.path.join(ROOT, "scripts/course-en/l1-*.py")):
         for k in __import__("ast").literal_eval(m.group(1)): names.update(re.findall(r"[A-Z\u00C0-\u00DE][a-z\u00DF-\u024F\u1E00-\u1EFF]+", k))
 # IPA
 IPA = {}
-for line in open("/workspace/english-sayhi-data/ipa_en_US.txt", encoding="utf-8"):
+# The IPA dictionary only lives on the build box (/workspace/english-sayhi-data). On CI runners it is absent:
+# keep the committed src/lib/en-gloss.ts instead of failing the build.
+IPA_FILE = os.environ.get("IPA_EN_US", "/workspace/english-sayhi-data/ipa_en_US.txt")
+GLOSS_OUT = os.path.join(ROOT, "src/lib/en-gloss.ts")
+if not os.path.exists(IPA_FILE) and os.path.exists(GLOSS_OUT):
+    print("build-en-gloss: IPA dictionary not found, keeping committed src/lib/en-gloss.ts")
+    sys.exit(0)
+for line in open(IPA_FILE, encoding="utf-8"):
     if "\t" in line:
         w, i = line.rstrip("\n").split("\t", 1)
         i = i.split(",")[0].strip()
