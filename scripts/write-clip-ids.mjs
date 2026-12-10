@@ -1,11 +1,13 @@
 /** Rebuild the id sets from the mp3 files on disk. */
 
-import { readdirSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const root = process.cwd();
 
 function writeSet(dir, name, comment) {
+  // public/audio is not in git: on CI runners it is absent, so keep the committed id list.
+  if (!existsSync(dir) && existsSync(join(root, "src/lib", name))) { console.log(name, "kept (no audio dir)"); return; }
   const ids = readdirSync(dir).filter((file) => file.endsWith(".mp3")).map((file) => file.slice(0, -4)).sort();
   const body = ids.map((id) => `  "${id}",`).join("\n");
   writeFileSync(join(root, "src/lib", name), `/** ${comment} */\nexport const ${name === "vocab-clip-ids.ts" ? "VOCAB_CLIP_IDS" : "SLOW_CLIP_IDS"} = new Set<string>([\n${body}\n]);\n`);

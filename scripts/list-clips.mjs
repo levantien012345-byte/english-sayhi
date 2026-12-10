@@ -3,6 +3,11 @@ import { join } from "node:path";
 
 const root = process.cwd();
 const dir = join(root, "public/bai-khoa");
+// public/bai-khoa is not in git: on CI runners it is absent, so keep the committed lists.
+if (!existsSync(dir) && existsSync(join(root, "src/lib/clip-ready.ts"))) {
+  console.log("clips kept (no bai-khoa dir)");
+  process.exit(0);
+}
 const ready = [];
 if (existsSync(join(dir, "line-01.webp")) && existsSync(join(dir, "line-01-still.webp"))) ready.push("l1-00");
 if (existsSync(dir)) {
