@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,84475,e=>{"use strict";var t=e.i(43476),c=e.i(71645),o=e.i(18566);e.s(["default",0,function(){let e=(0,o.useRouter)();return(0,c.useEffect)(()=>{e.replace("/")},[e]),(0,t.jsx)("p",{className:"px-4 pt-16 text-center font-bold",children:"..."})}])}]);
