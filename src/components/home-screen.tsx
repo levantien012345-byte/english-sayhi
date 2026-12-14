@@ -83,7 +83,7 @@ export function HomeScreen() {
 
       {!progress.welcomed ? (
         <button type="button" className="relative z-10 mx-4 mt-3 block rounded-2xl bg-white/90 px-3 py-2 text-left text-sm shadow-sm" onClick={dismissWelcome}>
-          <b>SayHi:</b> {text("Đi theo con đường. Làm xong một bài thì bài sau mở.")}
+          <b>SayHi:</b> {text("Đi theo con đường. Học xong Từ vựng để qua bài và đổi điểm thành xu, rồi dùng xu mở bài sau.")}
         </button>
       ) : null}
 
