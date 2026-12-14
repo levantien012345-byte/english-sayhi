@@ -2,21 +2,56 @@ import indexJson from "@/data/course-index.json";
 import { workTopics } from "@/lib/content/work";
 import { isTopicComplete, type Progress } from "./learn";
 import { OPEN_READY, UNLOCK_ALL, XU_UNLOCK } from "./unlock";
+import { TOPIC_COST_PASSES, XU_PER_SENTENCE } from "./economy";
+import { readEntitlement } from "./purchase";
+import { isReviewUnlocked } from "./review-unlock";
 
 /**
  * Unlock rules for the iPhone build (NEXT_PUBLIC_UNLOCK_MODE=xu). Everything here is pure so it can be tested.
  *
  *  - Free from the start: "Mở đầu" (l1-00) and "Giới thiệu bản thân" (l1-01), no xu.
- *  - Every other topic opens when the topic before it is finished AND its cost in xu is paid.
- *    Cost = number of sentences in the topic before it (the xu you earn by reading that topic once).
+ *  - Build 16: topics 3-19 open strictly in order: the topic before it is passed AND its cost in xu is paid
+ *    (8 xu for topics 3-9, 20 xu for topics 10-19). Finishing a topic's Vocabulary run passes it and pays its
+ *    points as study xu once (5 points = 1 xu for topics 1-9, 10 points = 1 xu for topics 10-19). Opening a
+ *    topic uses study xu first and drops the study xu left over; flower/ad/share xu are kept.
+ *  - Every other topic opens when the topic before it is passed AND its cost in xu is paid.
+ *    Passed = one run of its "Luyện nói" sentence cards with every sentence read correctly (topicPassed).
+ *    Cost = TOPIC_COST_PASSES x the sentences in the topic before it (1 xu per correct sentence, so 2 full runs).
  *  - The first topic of levels 2-7 opens with its level. A level opens when the whole previous level is
  *    finished AND xu are paid. Cost = total sentences of the previous level (level 2 = 99, as before).
- *  - Nothing is ever sold and nothing is opened for free.
+ *  - 1.3: only the first FREE_COURSE_TOPICS topics (course order) follow the xu rule. Every topic after them
+ *    needs an active learning package (1 tháng, 1 năm or Trọn đời). An active package opens every topic and level.
+ *    Topics a learner already opened with xu before 1.3 stay open.
  */
 
 export { XU_UNLOCK };
 
-export const FREE_TOPIC_IDS: readonly string[] = ["l1-01"];
+export const FREE_TOPIC_IDS: readonly string[] = ["l1-01", "l1-02"];
+
+/** Build 15: topics 1-2 are free, topics 3-19 open with xu, topic 20 onward (l1-19, order >= 19) needs a learning package. */
+export const FREE_COURSE_TOPICS = 19;
+let paidBoundary = FREE_COURSE_TOPICS;
+/** Tests only: move the paid boundary (Infinity = the old all-xu rules). */
+export function setPaidBoundary(limit: number) {
+  paidBoundary = limit;
+}
+
+function storedPass() {
+  if (typeof localStorage === "undefined") return false;
+  try {
+    return readEntitlement({ get: (key) => localStorage.getItem(key), set: () => undefined, remove: () => undefined }).premium;
+  } catch {
+    return false;
+  }
+}
+let passCheck: () => boolean = storedPass;
+/** Tests only: replace how an active learning package is detected (default: the entitlement saved on this phone). */
+export function setLearningPassCheck(check: (() => boolean) | null) {
+  passCheck = check ?? storedPass;
+}
+export function hasLearningPass() {
+  return passCheck();
+}
 
 type IndexLesson = { id: string; index: number; ready: boolean; words: number; sentences?: number };
 type IndexLevel = { level: number; lessons: IndexLesson[] };
@@ -35,6 +70,24 @@ function find(slug: string) {
     if (position >= 0) return { level, position, lesson: level.lessons[position] };
   }
   return null;
+}
+
+/** 0-based position of a topic in the whole course (l1-00 is 0). -1 when not a course topic. */
+export function courseOrder(slug: string) {
+  let order = 0;
+  for (const level of LEVELS) {
+    for (const lesson of level.lessons) {
+      if (lesson.id === slug) return order;
+      order += 1;
+    }
+  }
+  return -1;
+}
+
+/** True when this topic is past the free part of the course and needs a learning package. */
+export function isPaidTopic(slug: string) {
+  const order = courseOrder(slug);
+  return order >= 0 && order >= paidBoundary;
 }
 
 export function isCourseTopic(slug: string) {
@@ -58,6 +111,26 @@ export function levelCost(level: number) {
   return level <= 1 ? 0 : levelSentences(level - 1);
 }
 
+/** xu one full, all-correct run of this topic's sentence cards pays. */
+export function xuPerPass(slug: string) {
+  return topicSentences(slug) * XU_PER_SENTENCE;
+}
+
+/** xu to open the topic that comes after `previous`. */
+export function costAfter(previous: string) {
+  return xuPerPass(previous) * TOPIC_COST_PASSES;
+}
+
+/** Progress key written when a run reads every sentence of the topic correctly. */
+export function passKey(slug: string) {
+  return `cau:${slug}`;
+}
+
+/** 1.1 rule: a topic is passed only after one run that reads every one of its sentences correctly. */
+export function topicPassed(progress: Progress, slug: string) {
+  return Boolean(progress.lessons[passKey(slug)]);
+}
+
 export function previousTopicId(slug: string) {
   const hit = find(slug);
   if (!hit || hit.position === 0) return null;
@@ -65,32 +138,108 @@ export function previousTopicId(slug: string) {
 }
 
 export function topicDone(progress: Progress, slug: string) {
-  const hit = find(slug);
-  return hit ? isTopicComplete(progress, lessonStub(hit.lesson)) : false;
+  return find(slug) ? topicPassed(progress, slug) : false;
 }
 
 export function isLevelFinished(progress: Progress, level: number) {
   const hit = LEVELS.find((item) => item.level === level);
-  return Boolean(hit) && hit!.lessons.every((lesson) => isTopicComplete(progress, lessonStub(lesson)));
+  return Boolean(hit) && hit!.lessons.every((lesson) => topicPassed(progress, lesson.id));
 }
 
 export function levelOpen(progress: Progress, level: number) {
   if (OPEN_READY || UNLOCK_ALL) return true;
-  return level <= 1 || Boolean(progress.levelsUnlocked?.[String(level)]) || (level === 2 && progress.level2Unlocked);
+  return level <= 1 || hasLearningPass() || Boolean(progress.levelsUnlocked?.[String(level)]) || (level === 2 && progress.level2Unlocked);
 }
+
+/** Build 16: topics 3-9 (course order 2..8) cost STAGE1_TOPIC_COST xu, topics 10-19 (order 9..18) cost STAGE2_TOPIC_COST xu. */
+export const STAGE1_TOPIC_COST = 8;
+export const STAGE2_TOPIC_COST = 20;
+/** First course order (0-based) of the harder stage: topic 10 (l1-09). */
+export const STAGE2_FROM_ORDER = 9;
+/** Vocabulary points per 1 study xu: 5 in the easy stage (topics 1-9), 10 in the hard stage (topics 10-19). */
+export const STAGE1_POINTS_PER_XU = 5;
+export const STAGE2_POINTS_PER_XU = 10;
 
 /** xu to open this topic, once the topic before it is finished. 0 for free topics and for the first topic of a level. */
 export function topicCost(slug: string) {
   if (FREE_TOPIC_IDS.includes(slug)) return 0;
+  const order = courseOrder(slug);
+  if (order >= 2 && order < STAGE2_FROM_ORDER) return STAGE1_TOPIC_COST;
+  if (order >= STAGE2_FROM_ORDER && order < FREE_COURSE_TOPICS) return STAGE2_TOPIC_COST;
+  // Past the xu part of the course (a learning package opens these). Kept for the old all-xu rules.
   const previous = previousTopicId(slug);
-  return previous ? topicSentences(previous) : 0;
+  return previous ? costAfter(previous) : 0;
+}
+
+/** Vocabulary points that make 1 study xu for this topic. 0 = this topic's Vocabulary pays no xu (topic 20 onward, other tracks). */
+export function vocabPointsPerXu(slug: string) {
+  const order = courseOrder(slug);
+  if (order < 0 || order >= FREE_COURSE_TOPICS) return 0;
+  return order < STAGE2_FROM_ORDER ? STAGE1_POINTS_PER_XU : STAGE2_POINTS_PER_XU;
+}
+
+/** Study xu inside the balance, kept between 0 and progress.xu (older saves have none). */
+export function studyXuOf(progress: Progress) {
+  return Math.min(Math.max(0, progress.xu), Math.max(0, progress.studyXu ?? 0));
+}
+
+/**
+ * Build 16 spend for opening a topic: study xu pay first, then flower/ad/share xu. Whatever study xu are
+ * left after the topic opens are dropped (they never carry over to the next topic); flower/ad/share xu stay.
+ */
+export function payTopicCost(progress: Progress, cost: number): Progress {
+  const study = studyXuOf(progress);
+  const bonus = Math.max(0, progress.xu - study);
+  const usedFromBonus = Math.max(0, cost - study);
+  return { ...progress, xu: Math.max(0, bonus - usedFromBonus), studyXu: 0 };
+}
+
+/** Spend for things other than topics (chat rooms, levels): study xu first, nothing is dropped. */
+export function payXu(progress: Progress, amount: number): Progress {
+  const study = studyXuOf(progress);
+  const xu = Math.max(0, progress.xu - amount);
+  return { ...progress, xu, studyXu: Math.min(xu, Math.max(0, study - amount)) };
+}
+
+export type VocabXuClaim = { progress: Progress; xu: number; points: number; pointsPerXu: number; alreadyClaimed: boolean };
+
+/**
+ * Build 16: finishing a topic's Vocabulary run passes the topic (so the next topic can be bought with xu
+ * while Luyen noi is locked) and turns its points into study xu, once per topic. Replaying never pays again.
+ * A run worth 0 xu does not use up the topic's claim.
+ */
+export function claimVocabXu(progress: Progress, slug: string, points: number): VocabXuClaim {
+  const key = passKey(slug);
+  const lessons = progress.lessons[key] ? progress.lessons : { ...progress.lessons, [key]: { score: 100 } };
+  const passed: Progress = { ...progress, lessons };
+  const pointsPerXu = vocabPointsPerXu(slug);
+  const safePoints = Math.max(0, Math.floor(points || 0));
+  const alreadyClaimed = Boolean(progress.vocabXuClaimed?.[slug]);
+  if (!isCourseTopic(slug) || !pointsPerXu || alreadyClaimed) return { progress: passed, xu: 0, points: safePoints, pointsPerXu, alreadyClaimed };
+  const xu = Math.floor(safePoints / pointsPerXu);
+  if (xu <= 0) return { progress: passed, xu: 0, points: safePoints, pointsPerXu, alreadyClaimed: false };
+  const study = studyXuOf(progress);
+  return {
+    progress: {
+      ...passed,
+      xu: progress.xu + xu,
+      xuEarned: progress.xuEarned + xu,
+      studyXu: study + xu,
+      vocabXuClaimed: { ...progress.vocabXuClaimed, [slug]: true },
+    },
+    xu,
+    points: safePoints,
+    pointsPerXu,
+    alreadyClaimed: false,
+  };
 }
 
 export type Access =
   | { state: "open" }
   | { state: "need-level"; level: number; cost: number; previousLevelDone: boolean; levelBelowOpen: boolean }
   | { state: "need-previous"; previous: string; cost: number }
-  | { state: "need-xu"; cost: number; previous: string | null };
+  | { state: "need-xu"; cost: number; previous: string | null }
+  | { state: "need-pass" };
 
 export function topicAccess(progress: Progress, slug: string): Access {
   const hit = find(slug);
@@ -98,15 +247,21 @@ export function topicAccess(progress: Progress, slug: string): Access {
   // English SayHi review build: topics not built yet stay locked.
   if ((hit.lesson as { ready?: boolean }).ready === false) return { state: "need-previous", previous: slug, cost: 0 };
   if (FREE_TOPIC_IDS.includes(slug)) return { state: "open" };
-  // Preview (GitHub Pages) builds open every built topic, also when they use the xu rules to hide the paywall.
   if (OPEN_READY || UNLOCK_ALL) return { state: "open" };
+  if (hasLearningPass()) return { state: "open" };
+  // Review build: the first 20 topics are open (see review-unlock.ts, one line to turn off).
+  if (isReviewUnlocked(slug)) return { state: "open" };
   const level = hit.level.level;
+  if (isPaidTopic(slug)) {
+    const grandfathered = progress.topicsUnlocked?.[slug] || (hit.position === 0 && level >= 2 && levelOpen(progress, level));
+    return grandfathered ? { state: "open" } : { state: "need-pass" };
+  }
   if (!levelOpen(progress, level)) {
     return { state: "need-level", level, cost: levelCost(level), previousLevelDone: isLevelFinished(progress, level - 1), levelBelowOpen: levelOpen(progress, level - 1) };
   }
   if (hit.position === 0 || progress.topicsUnlocked?.[slug]) return { state: "open" };
   const previous = hit.level.lessons[hit.position - 1].id;
-  const cost = topicSentences(previous);
+  const cost = topicCost(slug);
   if (!topicDone(progress, previous)) return { state: "need-previous", previous, cost };
   return { state: "need-xu", cost, previous };
 }
@@ -115,13 +270,48 @@ export function courseTopicOpen(progress: Progress, slug: string) {
   return topicAccess(progress, slug).state === "open";
 }
 
+/**
+ * The one thing the learner can open next: the first locked item in course order.
+ * Only this item shows an xu price. Everything further ahead shows a plain lock.
+ */
+export type NextUnlock = { kind: "topic"; slug: string } | { kind: "level"; level: number } | null;
+
+export function nextUnlock(progress: Progress): NextUnlock {
+  for (const level of LEVELS) {
+    if (!levelOpen(progress, level.level)) return { kind: "level", level: level.level };
+    for (const lesson of level.lessons) {
+      if (topicAccess(progress, lesson.id).state !== "open") return { kind: "topic", slug: lesson.id };
+    }
+  }
+  return null;
+}
+
+/** True only for the single next topic (course or work track). */
+export function isNextTopic(progress: Progress, slug: string) {
+  if (workTopics.some((topic) => topic.slug === slug)) {
+    const next = workTopics.find((topic) => workAccess(progress, topic.slug)?.state !== "open");
+    return next?.slug === slug;
+  }
+  const next = nextUnlock(progress);
+  return next?.kind === "topic" && next.slug === slug;
+}
+
+/** True only when this closed level is the next thing to open. */
+export function isNextLevel(progress: Progress, level: number) {
+  const next = nextUnlock(progress);
+  return next?.kind === "level" && next.level === level;
+}
+
 export type LevelAccess =
   | { state: "open" }
   | { state: "need-previous-level"; cost: number }
-  | { state: "need-xu"; cost: number };
+  | { state: "need-xu"; cost: number }
+  | { state: "need-pass" };
 
 export function levelAccess(progress: Progress, level: number): LevelAccess {
   if (levelOpen(progress, level)) return { state: "open" };
+  const first = LEVELS.find((item) => item.level === level)?.lessons[0];
+  if (first && isPaidTopic(first.id)) return { state: "need-pass" };
   const cost = levelCost(level);
   if (!levelOpen(progress, level - 1) || !isLevelFinished(progress, level - 1)) return { state: "need-previous-level", cost };
   return { state: "need-xu", cost };
@@ -135,28 +325,29 @@ export function spendOnTopic(progress: Progress, slug: string): SpendResult {
     if (work.state === "open") return { ok: false, message: "Bài này đã mở." };
     if (work.state === "need-previous") return { ok: false, message: "Hãy học xong bài trước đã." };
     if (progress.xu < work.cost) return { ok: false, message: "Chưa đủ xu." };
-    return { ok: true, message: "Đã mở bài.", progress: { ...progress, xu: progress.xu - work.cost, topicsUnlocked: { ...progress.topicsUnlocked, [slug]: true } } };
+    return { ok: true, message: "Đã mở bài.", progress: { ...payTopicCost(progress, work.cost), topicsUnlocked: { ...progress.topicsUnlocked, [slug]: true } } };
   }
   const access = topicAccess(progress, slug);
   if (access.state === "open") return { ok: false, message: "Bài này đã mở." };
+  if (access.state === "need-pass") return { ok: false, message: "Bài này cần gói học." };
   if (access.state === "need-level") return { ok: false, message: "Hãy mở cấp này trước." };
   if (access.state === "need-previous") return { ok: false, message: "Hãy học xong bài trước đã." };
   if (progress.xu < access.cost) return { ok: false, message: "Chưa đủ xu." };
-  return { ok: true, message: "Đã mở bài.", progress: { ...progress, xu: progress.xu - access.cost, topicsUnlocked: { ...progress.topicsUnlocked, [slug]: true } } };
+  return { ok: true, message: "Đã mở bài.", progress: { ...payTopicCost(progress, access.cost), topicsUnlocked: { ...progress.topicsUnlocked, [slug]: true } } };
 }
 
 export function spendOnLevel(progress: Progress, level: number): SpendResult {
   if (level < 2 || level > lastLevel()) return { ok: false, message: "Không có cấp này." };
   const access = levelAccess(progress, level);
   if (access.state === "open") return { ok: false, message: `Cấp ${level} đã mở.` };
+  if (access.state === "need-pass") return { ok: false, message: "Cấp này cần gói học." };
   if (access.state === "need-previous-level") return { ok: false, message: `Hãy học xong cấp ${level - 1} trước đã.` };
   if (progress.xu < access.cost) return { ok: false, message: "Chưa đủ xu." };
   return {
     ok: true,
     message: `Đã mở cấp ${level}.`,
     progress: {
-      ...progress,
-      xu: progress.xu - access.cost,
+      ...payXu(progress, access.cost),
       level2Unlocked: level === 2 ? true : progress.level2Unlocked,
       levelsUnlocked: { ...progress.levelsUnlocked, [String(level)]: true },
     },
@@ -174,7 +365,7 @@ export type WorkAccess = { state: "open" } | { state: "need-previous"; previous:
 export function workAccess(progress: Progress, slug: string): WorkAccess | null {
   const position = workTopics.findIndex((topic) => topic.slug === slug);
   if (position < 0) return null;
-  if (position < 2 || progress.topicsUnlocked?.[slug]) return { state: "open" };
+  if (position < 2 || progress.topicsUnlocked?.[slug] || hasLearningPass()) return { state: "open" };
   const previous = workTopics[position - 1];
   const cost = previous.words.length;
   if (!isTopicComplete(progress, previous)) return { state: "need-previous", previous: previous.slug, cost };
@@ -195,29 +386,47 @@ export function migrateUnlocks(progress: Progress): Progress {
   };
   for (const id of Object.keys(progress.passed)) note(id);
   for (const [id, value] of Object.entries(progress.words)) if (value?.known) note(id);
-  for (const id of Object.keys(progress.lessons)) note(id.replace(/^(grammar|reading):/, ""));
+  for (const id of Object.keys(progress.lessons)) note(id.replace(/^(grammar|reading|cau):/, ""));
   for (const id of progress.dialogues) note(id);
   const topicsUnlocked = { ...progress.topicsUnlocked };
   const levelsUnlocked = { ...progress.levelsUnlocked };
   if (progress.level2Unlocked) levelsUnlocked["2"] = true;
+  // Before 1.3 every started topic stayed open. From 1.3 on, topics past the free part open only with a package,
+  // so studying them while a 1 tháng / 1 năm package was active does not keep them open after it ends.
+  const legacy = !progress.paidRuleV3;
   for (const level of LEVELS) {
     let last = -1;
     level.lessons.forEach((lesson, position) => {
       if (started.has(lesson.id) || isTopicComplete(progress, lessonStub(lesson))) last = position;
     });
     if (last < 0) continue;
-    if (level.level >= 2) levelsUnlocked[String(level.level)] = true;
-    for (let position = 0; position <= last; position += 1) topicsUnlocked[level.lessons[position].id] = true;
+    if (level.level >= 2 && (legacy || !isPaidTopic(level.lessons[0].id))) levelsUnlocked[String(level.level)] = true;
+    for (let position = 0; position <= last; position += 1) {
+      const id = level.lessons[position].id;
+      if (legacy || !isPaidTopic(id)) topicsUnlocked[id] = true;
+    }
+  }
+  // One-time move to the 1.1 pass rule: topics a learner already finished under the 1.0 rule count as passed.
+  let lessons = progress.lessons;
+  if (!progress.passRuleV2) {
+    lessons = { ...progress.lessons };
+    for (const level of LEVELS) {
+      for (const lesson of level.lessons) {
+        if (isTopicComplete(progress, lessonStub(lesson)) && !lessons[passKey(lesson.id)]) lessons[passKey(lesson.id)] = { score: 100 };
+      }
+    }
   }
   const same = Object.keys(topicsUnlocked).length === Object.keys(progress.topicsUnlocked ?? {}).length
-    && Object.keys(levelsUnlocked).length === Object.keys(progress.levelsUnlocked ?? {}).length;
-  return same ? progress : { ...progress, topicsUnlocked, levelsUnlocked };
+    && Object.keys(levelsUnlocked).length === Object.keys(progress.levelsUnlocked ?? {}).length
+    && progress.passRuleV2
+    && progress.paidRuleV3;
+  return same ? progress : { ...progress, topicsUnlocked, levelsUnlocked, lessons, passRuleV2: true, paidRuleV3: true };
 }
 
 /** Whether a course lesson's screens (vocabulary, grammar, reading, quiz, speaking) are open. */
 export function lessonUnlocked(progress: Progress, premium: boolean, level: number, slug: string) {
   if (UNLOCK_ALL) return true;
-  if (OPEN_READY) return true; // preview (GitHub Pages) builds: every built topic opens, same as the map
-  if (XU_UNLOCK) return courseTopicOpen(progress, slug);
+  if (OPEN_READY) return true;
+  if (XU_UNLOCK) return premium || courseTopicOpen(progress, slug);
   return level === 1 || premium || (level === 2 && progress.level2Unlocked);
 }

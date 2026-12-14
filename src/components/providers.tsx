@@ -1,10 +1,10 @@
 "use client";
 import { EXIT_CLASS } from "./exit-button";
 
-import { ChevronLeft, Compass, House, MessageCircle, Mic, UserRound } from "lucide-react";
+import { ChevronLeft, Compass, House, Lock, MessageCircle, Mic, UserRound } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { createContext, useContext, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import { allTopics } from "@/lib/content";
 import { LEVEL1_SENTENCES } from "@/data/course-stats";
 import { setLocale, useLocaleChoice, useText } from "@/i18n/locale";
@@ -12,18 +12,19 @@ import { SKIP_ONBOARDING } from "@/lib/flags";
 import { startPromoIfNeeded } from "@/lib/promo";
 import { usePlayerProfile } from "@/lib/player-profile";
 import { useReminders } from "@/lib/reminders";
-import { LanguageScreen } from "./language-screen";
 import { ProfileSetup, ReminderPrompt } from "./onboarding";
 import { PromoBanner } from "./promo-banner";
 import { ReminderClock } from "./reminder-clock";
-import { XU_UNLOCK } from "@/lib/unlock";
+import { UNLOCK_ALL, XU_UNLOCK } from "@/lib/unlock";
 import { startRemoteCourse } from "@/lib/remote-course";
-import { migrateUnlocks, spendOnLevel, spendOnTopic } from "@/lib/unlock-xu";
+import { speakingLocked } from "@/lib/speaking-lock";
+import { claimVocabXu, migrateUnlocks, payXu, spendOnLevel, spendOnTopic, type VocabXuClaim } from "@/lib/unlock-xu";
 import { MOCK_ADS_ENABLED, DAILY_AD_LIMIT, DAILY_SHARE_LIMIT, LIFETIME_AD_REWARDS, LIFETIME_SHARE_REWARDS, AD_XU, SHARE_XU, SHARE_REWARDS_ENABLED, maxFreeXu } from "@/lib/economy";
 import {
   completeDaily,
   addStudySeconds,
   awardSentence,
+  passTopic,
   awardWord,
   capXu,
   completeDialogue,
@@ -39,6 +40,7 @@ import {
   type Progress,
 } from "@/lib/learn";
 import {
+  AppStorePurchaseProvider,
   browserStore,
   createPurchaseProvider,
   EMPTY_ENTITLEMENT,
@@ -75,9 +77,15 @@ type LearningContextValue = {
   finishDialogue: (slug: string) => number;
   recordChar: (char: string, misses: number) => number;
   recordSpeak: (itemId: string, score: number) => number;
-  passSentence: (sentenceId: string, score: number) => number;
+  passSentence: (sentenceId: string, score: number, pay?: boolean) => number;
+  /** One run of the topic's sentence cards read every sentence correctly. */
+  passTopic: (slug: string) => void;
   passWord: (wordId: string, score: number) => void;
+  /** Build 16: a topic's Vocabulary run reached the end. Passes the topic and turns its points into study xu (once per topic). */
+  finishVocab: (slug: string, points: number) => Omit<VocabXuClaim, "progress">;
   grantXu: (amount: number) => number;
+  /** Spend xu on something outside the course (topic chat rooms). False when the balance is short. */
+  spendXu: (amount: number) => boolean;
   watchAd: () => string;
   shareReward: () => string;
   unlockLevel2: (cost: number) => string;
@@ -132,6 +140,8 @@ function parseProgress(raw: string): Progress {
       levelsUnlocked: parsed.levelsUnlocked ?? {},
       avatar: parsed.avatar || "long",
       halfXu: parsed.halfXu ?? 0,
+      studyXu: Math.min(Math.max(0, parsed.xu ?? 0), Math.max(0, Number(parsed.studyXu) || 0)),
+      vocabXuClaimed: parsed.vocabXuClaimed ?? {},
     };
     return XU_UNLOCK ? migrateUnlocks(loaded) : loaded;
   } catch {
@@ -176,7 +186,10 @@ function subscribeEntitlement(onChange: () => void) {
 
 function readEntitlementSnapshot() {
   const raw = localStorage.getItem("englishsayhi.entitlement.v1");
-  if (entitlementCache.raw === raw) return entitlementCache.value;
+  const cached = entitlementCache.value;
+  // A 1 tháng / 12 tháng package that just ended reads as none again (Luyện nói and topic 20+ lock again).
+  const ended = cached.premium && cached.expiresAt !== null && !(Date.parse(cached.expiresAt) > Date.now());
+  if (entitlementCache.raw === raw && !ended) return cached;
   const value = readEntitlement(browserStore());
   entitlementCache = { raw, value };
   return value;
@@ -199,7 +212,9 @@ export function Providers({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   const today = dateKey();
 
-  useEffect(() => {
+  // Layout effect: stop the previous screen's audio before the next screen's effects run, so a card that
+  // auto-plays on entry (Từ vựng) is not silenced right after it starts when opened from another screen.
+  useLayoutEffect(() => {
     stopSpeaking();
   }, [pathname]);
 
@@ -219,6 +234,31 @@ export function Providers({ children }: { children: ReactNode }) {
     });
     return () => setMutedNotice(null);
   }, []);
+
+  // iPhone build: rebuild the learning package from the Apple ID's purchases (no sign-in prompt), so a package
+  // bought on another phone, an expired 1 tháng / 1 năm, or a refund shows up on launch.
+  useEffect(() => {
+    const provider = providerRef.current ?? createPurchaseProvider(browserStore());
+    providerRef.current = provider;
+    if (provider instanceof AppStorePurchaseProvider) void provider.refresh().then(() => notifyEntitlement());
+  }, []);
+
+  // Re-read the package when it ends while the app is open, and when the app comes back to the front.
+  useEffect(() => {
+    const onFront = () => {
+      if (document.visibilityState === "visible") notifyEntitlement();
+    };
+    document.addEventListener("visibilitychange", onFront);
+    let timer: number | undefined;
+    if (entitlement.premium && entitlement.expiresAt) {
+      const left = Date.parse(entitlement.expiresAt) - Date.now();
+      if (Number.isFinite(left)) timer = window.setTimeout(() => notifyEntitlement(), Math.min(Math.max(left + 1000, 0), 2_000_000_000));
+    }
+    return () => {
+      document.removeEventListener("visibilitychange", onFront);
+      if (timer !== undefined) window.clearTimeout(timer);
+    };
+  }, [entitlement.premium, entitlement.expiresAt]);
 
   useEffect(() => {
     const prime = () => primeAudio();
@@ -241,7 +281,7 @@ export function Providers({ children }: { children: ReactNode }) {
   const lesson = dailyLesson(allTopics, today);
   const value: LearningContextValue = {
       progress,
-      premium: XU_UNLOCK ? false : entitlement.premium,
+      premium: entitlement.premium,
       entitlement,
       today,
       greetingText: greeting(progress.name),
@@ -261,15 +301,26 @@ export function Providers({ children }: { children: ReactNode }) {
       finishDialogue: (slug) => apply(completeDialogue(progress, today, slug)),
       recordChar: (char, misses) => apply(recordChar(progress, today, char, misses)),
       recordSpeak: (itemId, score) => apply(recordSpeak(progress, today, itemId, score)),
-      passSentence: (sentenceId, score) => {
-        const result = awardSentence(readProgressSnapshot(), sentenceId, score);
+      passSentence: (sentenceId, score, pay = true) => {
+        const result = awardSentence(readProgressSnapshot(), sentenceId, score, pay);
         const capped = capXu(result.state, maxFreeXu(LEVEL1_SENTENCES), entitlement.premium);
         commitProgress(addStudySeconds(capped, today, 20));
         return result.coin;
       },
+      passTopic: (slug) => {
+        const result = passTopic(readProgressSnapshot(), today, slug);
+        commitProgress(result.state);
+      },
       passWord: (wordId, score) => {
         const result = awardWord(readProgressSnapshot(), wordId, score);
         commitProgress(addStudySeconds(result.state, today, 15));
+      },
+      finishVocab: (slug, points) => {
+        const passed = passTopic(readProgressSnapshot(), today, slug).state;
+        const claim = claimVocabXu(passed, slug, points);
+        const capped = capXu(claim.progress, maxFreeXu(LEVEL1_SENTENCES), entitlement.premium);
+        commitProgress(capped);
+        return { xu: claim.xu, points: claim.points, pointsPerXu: claim.pointsPerXu, alreadyClaimed: claim.alreadyClaimed };
       },
       grantXu: (amount) => {
         if (amount <= 0) return 0;
@@ -281,6 +332,12 @@ export function Providers({ children }: { children: ReactNode }) {
         );
         commitProgress(next);
         return next.xu - current.xu;
+      },
+      spendXu: (amount) => {
+        const current = readProgressSnapshot();
+        if (amount <= 0 || current.xu < amount) return false;
+        commitProgress(payXu(current, amount));
+        return true;
       },
       watchAd: () => {
         if (!MOCK_ADS_ENABLED) return "Bản này không có quảng cáo.";
@@ -324,7 +381,7 @@ export function Providers({ children }: { children: ReactNode }) {
         const current = readProgressSnapshot();
         if (entitlement.premium || current.level2Unlocked) return "Cấp 2 đã mở.";
         if (current.xu < cost) return "Chưa đủ xu.";
-        commitProgress({ ...current, xu: current.xu - cost, level2Unlocked: true });
+        commitProgress({ ...payXu(current, cost), level2Unlocked: true });
         return "Đã mở cấp 2.";
       },
       setAvatar: (avatar) => commitProgress({ ...readProgressSnapshot(), avatar }),
@@ -340,7 +397,7 @@ export function Providers({ children }: { children: ReactNode }) {
         providerRef.current = provider;
         const next = await provider.restore();
         notifyEntitlement();
-        return next.premium ? "Gói học vẫn còn trên máy này." : "Chưa thấy gói nào trên máy này.";
+        return next.premium ? "Đã khôi phục gói học." : "Chưa thấy gói học nào trên tài khoản này.";
       },
       revokeMock: async () => {
         const provider = providerRef.current;
@@ -365,7 +422,6 @@ export function Providers({ children }: { children: ReactNode }) {
       <div className="app-root" onPointerDown={() => primeAudio()}>
         <div className="app-frame">
           {stage === "app" && !privacy ? <DesktopNav pathname={pathname} /> : null}
-          {stage === "language" && !privacy ? <LanguageScreen /> : null}
           {stage === "profile" && !privacy ? <ProfileSetup onSaveName={(name) => value.setName(name)} /> : null}
           {stage === "reminder" && !privacy ? <ReminderPrompt onDone={() => undefined} /> : null}
           {stage === "app" || privacy ? (
@@ -403,6 +459,8 @@ const TABS = [
 
 function DesktopNav({ pathname }: { pathname: string }) {
   const text = useText();
+  const { entitlement } = useLearning();
+  const speakLock = speakingLocked({ entitlement, unlockAll: UNLOCK_ALL });
   const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
   return (
     <nav className="desktop-nav" aria-label={text("Điều hướng")}>
@@ -416,6 +474,7 @@ function DesktopNav({ pathname }: { pathname: string }) {
               <Link href={tab.href} className={`flex items-center gap-2 rounded-2xl px-3 py-2 text-sm font-extrabold hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-cinnabar ${active ? "bg-white text-cinnabar" : "text-ink"}`}>
                 <Icon className="h-5 w-5" />
                 {text(tab.label)}
+                {tab.href === "/noi/" && speakLock ? <Lock className="ml-auto h-4 w-4 text-gold-deep" aria-label={text("Khóa")} /> : null}
               </Link>
             </li>
           );
@@ -427,6 +486,8 @@ function DesktopNav({ pathname }: { pathname: string }) {
 
 function TabBar({ pathname }: { pathname: string }) {
   const text = useText();
+  const { entitlement } = useLearning();
+  const speakLock = speakingLocked({ entitlement, unlockAll: UNLOCK_ALL });
   const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
   return (
     <nav className="tab-bar fixed bottom-0 left-1/2 z-30 w-full max-w-[480px] -translate-x-1/2 border-t border-line bg-cream/95 backdrop-blur" aria-label={text("Mục chính")}>
@@ -437,8 +498,9 @@ function TabBar({ pathname }: { pathname: string }) {
           return (
             <li key={tab.href}>
               <Link href={tab.href} className={`flex flex-col items-center gap-0.5 rounded-2xl py-1 text-[10px] leading-tight font-bold ${active ? "text-cinnabar" : "text-soft"}`}>
-                <span className={`grid h-8 w-10 place-items-center rounded-full ${active ? "bg-[#ffe1d6]" : ""}`}>
+                <span className={`relative grid h-8 w-10 place-items-center rounded-full ${active ? "bg-[#ffe1d6]" : ""}`}>
                   <Icon className="h-5 w-5" />
+                  {tab.href === "/noi/" && speakLock ? <span className="absolute -top-0.5 right-0 grid h-4 w-4 place-items-center rounded-full bg-gold text-ink" aria-label={text("Khóa")}><Lock className="h-2.5 w-2.5" aria-hidden /></span> : null}
                 </span>
                 {text(tab.label)}
               </Link>

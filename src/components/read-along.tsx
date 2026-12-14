@@ -34,7 +34,9 @@ export function ReadAlong() {
   const part = useQueryParam("phan");
   const view = useLesson(id);
   const lesson = view.status === "ready" ? view.lesson : null;
-  const { progress, passSentence, passWord, finishQuiz } = useLearning();
+  const { progress, passSentence, passWord, finishQuiz, passTopic } = useLearning();
+  // Sentences read correctly in this visit: each pays 1 xu once, and all of them correct = lesson passed.
+  const [runPassed, setRunPassed] = useState<string[]>([]);
   const points = useLessonScore();
   const partIndex = Math.max(0, (Number(part) || 1) - 1);
   const sentences = lesson?.parts.flatMap((item) => item.sentences) ?? [];
@@ -59,7 +61,7 @@ export function ReadAlong() {
   useEffect(() => bindMicWarmup(lesson?.id), [lesson?.id]);
   const item = queue[ready[cursor] ?? 0];
 
-  if (id === null || view.status === "loading") return <p className="px-4 pt-16 text-center font-bold">Đang mở bài...</p>;
+  if (id === null || view.status === "loading") return <p className="px-4 pt-16 text-center font-bold">{text("Đang mở bài...")}</p>;
   if (view.status === "unready") return <EmptyState title="Bài này chưa có nội dung" body="Chủ đề đã được duyệt. Bản này chưa có thẻ đọc." />;
   if (!lesson || !item) return <EmptyState title="Không có thẻ" body="Bài này chưa có câu để đọc." />;
   if (isStudioLesson(lesson.id) && part === "cau") {
@@ -90,7 +92,9 @@ export function ReadAlong() {
     points.awardReading(nextScore);
     setScore(nextScore);
     setMarks(nextMarks);
-    const coinValue = item.kind === "sentence" ? passSentence(item.id, nextScore) : (passWord(item.id, nextScore), 0);
+    const pay = item.kind === "sentence" && nextScore >= PASS_SCORE && !runPassed.includes(item.id);
+    const coinValue = item.kind === "sentence" ? passSentence(item.id, nextScore, pay) : (passWord(item.id, nextScore), 0);
+    if (pay) setRunPassed((current) => [...current, item.id]);
     if (coinValue) setCoin(coinValue);
     if (nextScore < PASS_SCORE) {
       setOrder((current) => {
@@ -122,9 +126,12 @@ export function ReadAlong() {
 
   function maybeFinish(nextScore: number) {
     if (!lesson || item.kind !== "sentence") return;
-    const after = { ...progress.passed, [item.id]: Math.max(progress.passed[item.id] ?? 0, nextScore) };
-    const all = sentences.every((sentence) => (after[sentence.id] ?? 0) >= PASS_SCORE);
-    if (all) finishQuiz(lesson.id, 100);
+    const after = new Set([...runPassed, ...(nextScore >= PASS_SCORE ? [item.id] : [])]);
+    const all = sentences.every((sentence) => after.has(sentence.id));
+    if (all) {
+      finishQuiz(lesson.id, 100);
+      passTopic(lesson.id);
+    }
   }
 
   function next() {
@@ -162,7 +169,7 @@ export function ReadAlong() {
           <p className="mt-1 text-soft">{text(item.meaning)}</p>
           <button type="button" className="mt-3 text-sm font-bold text-soft" onClick={() => speakClip(item.hanzi, progress.muted)}>{text("Nghe cả thẻ")}</button>
           {score !== null ? <p className="mt-3 text-2xl font-extrabold text-cinnabar">{score}%</p> : null}
-          {coin ? <p className="mt-2 text-xl font-extrabold text-[#c98412]">+{coin} xu</p> : null}
+          {coin ? <p className="mt-2 text-xl font-extrabold text-[#c98412]">+{text("{n} xu", { n: coin })}</p> : null}
         </div>
         {note ? <p className="mt-3 text-sm leading-6 text-soft">{note}</p> : null}
         <div className="mt-4 grid grid-cols-3 gap-2">
@@ -176,7 +183,7 @@ export function ReadAlong() {
         ) : null}
         {XU_UNLOCK ? null : <button type="button" className="mt-2 w-full text-sm font-bold text-cinnabar" onClick={simulateWrong}>{text("Giả lập chữ sai")}</button>}
       </div>
-      {coin ? <div className="toast-pop pointer-events-none fixed bottom-28 left-1/2 z-40 rounded-full bg-gold px-4 py-2 text-lg font-extrabold text-ink">+{coin} xu</div> : null}
+      {coin ? <div className="toast-pop pointer-events-none fixed bottom-28 left-1/2 z-40 rounded-full bg-gold px-4 py-2 text-lg font-extrabold text-ink">+{text("{n} xu", { n: coin })}</div> : null}
     </div>
   );
 }
@@ -217,6 +224,8 @@ type DeckRead = {
   percentile: number | null;
   block: "unsupported" | "denied" | null;
   marks: CharMark[] | null;
+  /** This sentence already paid its xu in the current run. */
+  paid?: boolean;
 };
 
 function loadDeck(key = DECK_KEY) {
@@ -240,8 +249,10 @@ function deckPraise(score: number) {
 function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; lessonId: string }) {
   const text = useText();
   const points = useLessonScore();
-  const { progress } = useLearning();
+  const { progress, passSentence, passTopic } = useLearning();
   const [booted, setBooted] = useState(false);
+  const [coinFlash, setCoinFlash] = useState<string | null>(null);
+  const [finish, setFinish] = useState<{ ok: boolean; missed: number; earned: number } | null>(null);
   const [cursor, setCursor] = useState(0);
   const [reads, setReads] = useState<Record<string, DeckRead>>({});
   const [listening, setListening] = useState(false);
@@ -308,6 +319,10 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
       const prev = reads[line.id];
       const tries = (prev?.tries ?? 0) + 1;
       const passed = Boolean(prev?.passed) || result.score >= 40;
+      // 1.1 xu rule: the first correct read of each sentence in this run pays 1 xu.
+      const pay = result.score >= PASS_SCORE && !prev?.paid;
+      const coin = passSentence(line.id, result.score, pay);
+      setCoinFlash(coin > 0 ? line.id : null);
       const deckItem = { id: `deck:${line.id}`, hanzi: line.hanzi, pinyin: line.pinyin, vi: line.meaning.vi };
       if (passed) removePractice(deckItem.id);
       else if (!prev?.passed && tries >= 3 && addPractice(deckItem)) pointHint.flash();
@@ -324,6 +339,7 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
             percentile: percentile ?? prev?.percentile ?? null,
             block: null,
             marks: result.marks,
+            paid: Boolean(prev?.paid) || result.score >= PASS_SCORE,
           },
         };
       });
@@ -346,6 +362,7 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
       window.location.assign(withBase(`/bai/hoc/?id=${lessonId}`));
       return;
     }
+    setCoinFlash(null);
     setCursor((value) => value + 1);
   }
 
@@ -365,6 +382,16 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
     : read?.block === "unsupported"
       ? "Máy này không nhận được giọng nói. Bạn có thể bỏ qua thẻ này."
       : "";
+
+  function restartDeck() {
+    try { sessionStorage.removeItem(deckKey); localStorage.removeItem(deckKey); } catch { /* ignore */ }
+    setFinish(null);
+    setCoinFlash(null);
+    setDeckHeard(null);
+    setDeckHint("");
+    setReads({});
+    setCursor(0);
+  }
 
   return (
     <div className="intro-large min-h-dvh bg-[#fff6ea] pb-28">
@@ -410,6 +437,7 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
               <p className="text-lg font-extrabold">{text("{score} điểm", { score: read.score })}</p>
               <p className={`text-base font-extrabold ${read.score < 40 ? "text-cinnabar" : "text-jade"}`}>{text(deckPraise(read.score))}</p>
               {read.score >= 90 && read.percentile != null ? <p className="mt-1 text-sm font-bold text-soft">{text("Bạn phát âm chuẩn hơn {n}% người chơi khác", { n: read.percentile })}</p> : null}
+              {coinFlash === line.id ? <p className="mt-1 text-base font-extrabold text-[#c98412]">{text("Đọc đúng +1 xu")}</p> : null}
             </div>
           ) : null}
           <ModelButtons line={line.hanzi} listening={listening} onMic={() => void grade()} slow={slow} />
@@ -417,6 +445,35 @@ function IntroSentenceDeck({ sentences, lessonId }: { sentences: CourseLine[]; l
         </div>
         <button type="button" disabled={!unlocked} className={`mt-4 h-12 w-full rounded-full bg-cinnabar font-extrabold text-white ${unlocked ? "" : "opacity-40"}`} onClick={next}>{text("Tiếp tục")}</button>
         <PointHint show={pointHint.show} />
+      </div>
+    </div>
+  );
+}
+
+function DeckFinish({ ok, missed, earned, total, balance, backHref, onRestart }: { ok: boolean; missed: number; earned: number; total: number; balance: number; backHref: string; onRestart: () => void }) {
+  const text = useText();
+  const primary = "mt-5 h-14 w-full rounded-full bg-cinnabar text-lg font-extrabold text-white active:scale-[0.98]";
+  const secondary = "mt-3 grid h-14 w-full place-items-center rounded-full border-2 border-ink/25 bg-white text-lg font-extrabold text-ink active:scale-[0.98]";
+  return (
+    <div className="fixed inset-0 z-50 grid place-items-center bg-ink/55 px-6" role="dialog" aria-modal="true" aria-labelledby="deck-finish-title" data-deck-finish={ok ? "pass" : "fail"}>
+      <div className="w-full max-w-xs rounded-3xl border border-ink/10 bg-[#fff6ea] p-5 text-center text-ink shadow-xl">
+        <p className="text-4xl" aria-hidden>{ok ? "🎉" : "💪"}</p>
+        <h2 id="deck-finish-title" className="mt-1 text-xl font-extrabold leading-7">{ok ? text("Qua bài rồi!") : text("Chưa qua bài")}</h2>
+        <p className="mt-2 text-base font-bold text-ink/75">
+          {ok ? text("Bạn đọc đúng hết {n} câu.", { n: total }) : text("Còn {n}/{total} câu chưa đọc đúng. Phải đọc đúng hết các câu mới qua bài.", { n: missed, total })}
+        </p>
+        <p className="mt-3 text-lg font-extrabold text-[#c98412]">{text("Lần này +{n} xu · Bạn có {balance} xu", { n: earned, balance })}</p>
+        {ok ? (
+          <>
+            <Link href={backHref} className={`${primary} grid place-items-center`}>{text("Về bài học")}</Link>
+            <button type="button" className={secondary} onClick={onRestart}>{text("Đọc lại để kiếm thêm xu")}</button>
+          </>
+        ) : (
+          <>
+            <button type="button" className={primary} onClick={onRestart}>{text("Học lại từ đầu")}</button>
+            <Link href={backHref} className={secondary}>{text("Về bài học")}</Link>
+          </>
+        )}
       </div>
     </div>
   );

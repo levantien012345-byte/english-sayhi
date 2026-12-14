@@ -13,6 +13,7 @@ import { topicProgress } from "@/lib/course";
 import { studyMinutesToday, wordsLearned } from "@/lib/learn";
 import { Mascot } from "./mascot";
 import { Paywall } from "./paywall";
+import { useSpeakingLocked } from "./speaking-gate";
 import { EmptyState, ScreenHeader, useLearning } from "./providers";
 import { useText } from "@/i18n/locale";
 import { Button } from "./ui/button";
@@ -27,9 +28,10 @@ import { LessonScoreProvider } from "./lesson-score";
 import { withBase } from "@/lib/base-path";
 
 function useGate(id: string | null) {
+  const text = useText();
   const view = useLesson(id);
   const { progress } = useLearning();
-  if (id === null || view.status === "loading") return { lesson: null, node: <p className="px-4 pt-16 text-center font-bold">Đang mở bài...</p> };
+  if (id === null || view.status === "loading") return { lesson: null, node: <p className="px-4 pt-16 text-center font-bold">{text("Đang mở bài...")}</p> };
   if (view.status === "unready") return { lesson: null, node: <EmptyState title="Bài này chưa có nội dung" body="Chủ đề đã được duyệt. Bản này chưa viết từ vựng cho bài này." /> };
   if (view.status !== "ready") return { lesson: null, node: <EmptyState title="Không thấy bài" body="Quay lại bản đồ và chọn bài khác." /> };
   if (XU_UNLOCK && !courseTopicOpen(progress, view.lesson.id)) {
@@ -183,7 +185,7 @@ export function LessonDetail() {
                   <span className="flex flex-wrap items-center gap-1 font-extrabold">
                     {row.title}
                     {row.trial ? <em className="rounded bg-[#ffe8c2] px-1.5 py-0.5 text-[10px] font-extrabold text-[#c98412] not-italic">{text("Học thử")}</em> : null}
-                    {row.plus && row.locked ? <em className="rounded bg-[#fff1cc] px-1.5 py-0.5 text-[10px] font-extrabold text-[#c98412] not-italic">{text("Gói học")}</em> : null}
+                    {row.plus && row.locked && !XU_UNLOCK ? <em className="rounded bg-[#fff1cc] px-1.5 py-0.5 text-[10px] font-extrabold text-[#c98412] not-italic">{text("Gói học")}</em> : null}
                   </span>
                   <span className="hanzi mt-0.5 block truncate text-sm font-semibold text-soft">{row.subtitle}</span>
                 </span>
@@ -205,7 +207,7 @@ export function LessonDetail() {
             );
           })}
         </ul>
-        <p className="mt-4 text-center text-xs text-soft">{text("Bấm một mục để học. Mục có khóa nằm trong gói học.")}</p>
+        <p className="mt-4 text-center text-xs text-soft">{text(XU_UNLOCK ? "Bấm một mục để học. Mục có khóa sẽ mở khi bạn tích đủ xu." : "Bấm một mục để học. Mục có khóa nằm trong gói học.")}</p>
       </div>
       <Link href="/on-tap/" className="fixed z-30 grid h-14 w-14 place-items-center rounded-full bg-gold text-2xl shadow-lg" style={{ right: "calc(max(0px, 100vw - 480px) / 2 + 16px)", bottom: "calc(1.2rem + env(safe-area-inset-bottom))" }} aria-label={text("Ôn tập")}>
         ⭐
@@ -257,6 +259,7 @@ export function ReadingScreen() {
   const { lesson, node } = useGate(slug);
   const extra = lesson;
   const { premium, finishQuiz, progress } = useLearning();
+  const speakLocked = useSpeakingLocked();
   if (!lesson || !extra || !slug) return node;
   const open = lessonUnlocked(progress, premium, lesson.level, slug);
   if (!open) {
@@ -279,7 +282,7 @@ export function ReadingScreen() {
         <p className="hanzi mt-3 text-lg leading-8">{extra.reading.hanzi}</p>
         <p className="mt-2 text-sm font-bold leading-6 text-jade">{extra.reading.pinyin}</p>
         <p className="mt-2 text-sm leading-6 text-soft">{text(extra.reading.meaning)}</p>
-        <Button asChild className="mt-4 w-full" variant="outline"><Link href={`/noi/hoi-thoai/?bai=${slug}&tu=bai`}>{text("Đóng vai hội thoại")}</Link></Button>
+        <Button asChild className="mt-4 w-full" variant="outline"><Link href={`/noi/hoi-thoai/?bai=${slug}&tu=bai`}>{speakLocked ? <Lock className="h-4 w-4" aria-hidden /> : null}{text("Đóng vai hội thoại")}</Link></Button>
         <Button className="mt-2 w-full" variant="jade" disabled={done} onClick={() => finishQuiz(`reading:${slug}`, 100)}>
           {done ? text("Đã đọc xong") : text("Đọc xong")}
         </Button>

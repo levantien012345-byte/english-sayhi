@@ -1,5 +1,7 @@
 import type { Topic, Word } from "./types";
 import { XU_UNLOCK } from "./unlock";
+import { isReviewUnlocked } from "./review-unlock";
+import { XU_PER_SENTENCE } from "./economy";
 
 export const TIME_ZONE = "Asia/Ho_Chi_Minh";
 
@@ -58,6 +60,14 @@ export type Progress = {
   levelsUnlocked: Record<string, true>;
   avatar: string;
   halfXu: number;
+  /** Set once old "finished" topics were copied into the 1.1 sentence-pass rule (see migrateUnlocks). */
+  passRuleV2?: boolean;
+  /** 1.3: set once saved progress went through the paid-topic migration (topics past the free part are no longer opened by having been started). */
+  paidRuleV3?: boolean;
+  /** Build 16: the part of xu earned by studying (Vocabulary points, sentence reads). Dropped when a topic is opened. */
+  studyXu?: number;
+  /** Build 16: topics whose Vocabulary points were already turned into xu (once per topic). */
+  vocabXuClaimed?: Record<string, boolean>;
 };
 
 export function emptyProgress(): Progress {
@@ -91,6 +101,8 @@ export function emptyProgress(): Progress {
     levelsUnlocked: {},
     avatar: "long",
     halfXu: 0,
+    studyXu: 0,
+    vocabXuClaimed: {},
   };
 }
 
@@ -168,7 +180,7 @@ export function levelFor(xp: number) {
 }
 
 export function isTopicUnlocked(topic: Pick<Topic, "free" | "group"> & { slug?: string }, premium: boolean, progress?: Progress) {
-  if (XU_UNLOCK) return topic.group === "daily" || topic.free || Boolean(topic.slug && progress?.topicsUnlocked?.[topic.slug]);
+  if (XU_UNLOCK) return premium || topic.group === "daily" || topic.free || isReviewUnlocked(topic.slug) || Boolean(topic.slug && progress?.topicsUnlocked?.[topic.slug]);
   return premium || topic.free || topic.group === "daily";
 }
 
@@ -360,21 +372,25 @@ export function addStudySeconds(state: Progress, today: string, seconds: number)
 
 export function capXu(state: Progress, maxFree: number, premium: boolean) {
   if (XU_UNLOCK || premium || state.xu <= maxFree) return state;
-  return { ...state, xu: maxFree };
+  return { ...state, xu: maxFree, studyXu: Math.min(maxFree, Math.max(0, state.studyXu ?? 0)) };
 }
 
-export function awardSentence(state: Progress, sentenceId: string, score: number) {
+/**
+ * Records a sentence read. `pay` is true the first time the sentence is read correctly in the current run
+ * through the sentence cards: that read earns XU_PER_SENTENCE (1 xu). Other reads only keep the best score.
+ */
+export function awardSentence(state: Progress, sentenceId: string, score: number, pay = true) {
   const previous = state.passed[sentenceId] ?? 0;
   const passed = { ...state.passed, [sentenceId]: Math.max(previous, score) };
-  if (score < 40) return { state: { ...state, passed }, coin: 0 };
-  const already = previous >= 40;
-  if (!already) {
-    return { state: { ...state, passed, xu: state.xu + 1, xuEarned: state.xuEarned + 1 }, coin: 1 };
-  }
-  if (state.halfXu) {
-    return { state: { ...state, passed, halfXu: 0, xu: state.xu + 1, xuEarned: state.xuEarned + 1 }, coin: 0.5 };
-  }
-  return { state: { ...state, passed, halfXu: 1 }, coin: 0.5 };
+  if (score < 40 || !pay) return { state: { ...state, passed }, coin: 0 };
+  const study = Math.min(Math.max(0, state.xu), Math.max(0, state.studyXu ?? 0));
+  return { state: { ...state, passed, xu: state.xu + XU_PER_SENTENCE, xuEarned: state.xuEarned + XU_PER_SENTENCE, studyXu: study + XU_PER_SENTENCE }, coin: XU_PER_SENTENCE };
+}
+
+/** Marks a topic passed: one run of its sentence cards read every sentence correctly. */
+export function passTopic(state: Progress, today: string, slug: string) {
+  const next: Progress = { ...state, lessons: { ...state.lessons, [`cau:${slug}`]: { score: 100 } } };
+  return grant(next, today, `cau:${slug}`, XP.quiz, false);
 }
 
 export function awardWord(state: Progress, wordId: string, score: number) {
@@ -382,10 +398,10 @@ export function awardWord(state: Progress, wordId: string, score: number) {
   return { state: { ...state, passed: { ...state.passed, [wordId]: Math.max(previous, score) } }, coin: 0 };
 }
 
-export function recentDays(today: string, active: string[], count = 7) {
+export function recentDays(today: string, active: string[], count = 7, locale = "vi") {
   return Array.from({ length: count }, (_, index) => {
     const key = shiftDateKey(today, index - (count - 1));
-    const label = new Intl.DateTimeFormat("vi", {
+    const label = new Intl.DateTimeFormat(locale, {
       weekday: "narrow",
       timeZone: "UTC",
     }).format(new Date(`${key}T12:00:00Z`));

@@ -6,7 +6,7 @@ import { ChevronLeft, ChevronRight, Mic, Pause, Play, Star, Turtle, Volume2 } fr
 import { useLesson, type CourseWord } from "@/lib/level-store";
 import { useQueryParam } from "@/lib/query";
 import { useText } from "@/i18n/locale";
-import { playCue, playModel, primeAudio, stopSpeaking, takeLessonAudio, unlockLessonAudio } from "@/lib/speech";
+import { playCue, playModel, primeAudio, soundsMuted, stopSpeaking, takeLessonAudio, unlockLessonAudio } from "@/lib/speech";
 import { vocabClipIdSync, vocabClipUrl, vocabSlowUrl } from "@/lib/clip-id";
 import { SLOW_CLIP_IDS } from "@/lib/slow-clip-ids";
 import { VOCAB_CLIP_IDS } from "@/lib/vocab-clip-ids";
@@ -32,7 +32,6 @@ import { ExitButton } from "./exit-button";
 import { Twemoji } from "./lesson-flow";
 import { ScoreHud, ScoreSummary, useLessonScore } from "./lesson-score";
 
-const COIN = 2;
 const MIC_HELP = "Chưa bật được mic. Bạn bật quyền micro rồi thử lại, hoặc bấm mũi tên để bỏ qua.";
 const MIC_DENIED = "Bật micro trong Cài đặt rồi thử lại.";
 const MIC_UNCLEAR = "Chưa nghe rõ. Bạn nói lại nhé.";
@@ -61,7 +60,7 @@ export function VocabRounds() {
     [later, mini, sentences, words],
   );
   const totals = roundTotals(words);
-  const { progress, grantXu, markWord, recordSpeak } = useLearning();
+  const { progress, markWord, recordSpeak } = useLearning();
   const score = useLessonScore();
   const planKey = planned.map((item) => item.id).join("|");
   // null = saved-run check not done yet (also covers data ready on the very first render, as in the bundled iOS app).
@@ -126,19 +125,21 @@ export function VocabRounds() {
     preloadVocabClips(words.flatMap((word) => [word.hanzi, ...(word.examples ?? []).map((line) => line.hanzi)]));
   }, [lesson, words]);
 
-  const learnHanzi = mini && step?.kind === "learn" ? words.find((word) => word.id === step.wordId)?.hanzi ?? "" : "";
+  // While "Học tiếp / Học lại từ đầu" is asking, the card underneath waits; it reads once the learner picks.
+  const holding = entryAsk != null || planSeen === null;
+  const learnHanzi = mini && !holding && step?.kind === "learn" ? words.find((word) => word.id === step.wordId)?.hanzi ?? "" : "";
   const learnKey = step?.kind === "learn" ? step.id : "";
   useEffect(() => {
-    if (!learnHanzi || shaped) return;
+    if (!learnHanzi || shaped || soundsMuted()) return;
     primeAudio();
     audio.current?.();
     audio.current = playVocabModel(learnHanzi);
   }, [learnHanzi, learnKey, shaped]);
 
-  const cueKey = guided && step && (step.kind === "judge" || step.kind === "listen" || step.kind === "sent-listen" || step.kind === "blank" || step.kind === "meaning") ? step.id : "";
+  const cueKey = guided && !holding && step && (step.kind === "judge" || step.kind === "listen" || step.kind === "sent-listen" || step.kind === "blank" || step.kind === "meaning") ? step.id : "";
   const cueText = cueFor(step, words);
   useEffect(() => {
-    if (!cueKey || !cueText || shaped) return;
+    if (!cueKey || !cueText || shaped || soundsMuted()) return;
     primeAudio();
     audio.current?.();
     audio.current = playVocabModel(cueText);
@@ -195,12 +196,12 @@ export function VocabRounds() {
   }, [shaped, packed, playFile]);
 
   useEffect(() => {
-    if (!shaped || !learnHanzi) return;
+    if (!shaped || !learnHanzi || soundsMuted()) return;
     play(learnHanzi);
   }, [shaped, learnHanzi, learnKey, play]);
 
   useEffect(() => {
-    if (!shaped || !cueKey || !cueText) return;
+    if (!shaped || !cueKey || !cueText || soundsMuted()) return;
     play(cueText);
   }, [shaped, cueKey, cueText, play]);
 
@@ -349,7 +350,6 @@ export function VocabRounds() {
         setBurst((value) => value + 1);
         if (next >= 2) setShowCombo(next);
       }
-      grantXu(COIN);
       markWord(word.id, true);
     } else {
       setCombo(0);
@@ -387,6 +387,9 @@ export function VocabRounds() {
   }
 
   async function practiceLevel1(word: CourseWord) {
+    // Stop the sample first so the iPhone speaker does not clip the first syllable.
+    audio.current?.();
+    stopSpeaking();
     unlockLessonAudio();
     setListening(true);
     setMicNote("");
@@ -409,6 +412,8 @@ export function VocabRounds() {
   }
 
   async function practice(word: CourseWord) {
+    audio.current?.();
+    stopSpeaking();
     primeAudio();
     setListening(true);
     setMicNote("");
@@ -451,14 +456,14 @@ export function VocabRounds() {
       </header>
       <p className="px-4 pt-2 text-center text-xs font-extrabold text-soft">{roundLabel}</p>
       <div className={`relative min-h-0 flex-1 overflow-y-auto px-4 pt-3 ${sheet ? "pb-56" : "pb-28"}`}>
-        {burst > 0 ? <p key={burst} className="vocab-float pointer-events-none absolute top-6 right-8 z-20 text-2xl font-extrabold text-[#f08a24]">+{COIN}</p> : null}
+        {burst > 0 ? <p key={burst} className="vocab-float pointer-events-none absolute top-6 right-8 z-20 text-2xl font-extrabold text-[#f08a24]">✓</p> : null}
         {showCombo >= 2 && sheet?.ok ? <p className="pointer-events-none absolute top-14 right-6 z-20 text-sm font-extrabold text-[#c98412]">{text("✨ Combo x{n} ✨", { n: showCombo })}</p> : null}
         {done ? <Done lessonId={lesson.id} /> : step?.kind === "learn" ? (
           <LearnCard key={step.id} word={byId(step.wordId)} bare={bare} hideSentence={mini} showMic readingMic={level4} note={micNote} heard={cardHeard} listening={listening} armPulse={micV2Enabled(lesson.id) && listening} muted={progress.muted} atStart={cursor === 0} onPlay={() => play(byId(step.wordId).hanzi)} onWord={(hanzi, sentence, el) => openWord(hanzi, sentence, el)} onSlow={() => playSlow(byId(step.wordId).hanzi)} onSlowLine={(line) => playSlow(line)} onMic={() => { const word = byId(step.wordId); if (shaped || later) void practiceLevel1(word); else void practice(word); }} prominentNext={shaped} onSpeak={(wordId, score) => recordSpeak(wordId, score)} onStop={() => { audio.current?.(); stopSpeaking(); }} onBack={() => { leaveSpeaking(); setCursor((value) => Math.max(0, value - 1)); }} onLeave={leaveSpeaking} onNext={advance} backHref={`/bai/hoc/?id=${lesson.id}`} />
         ) : step?.kind === "usage" ? (
           <UsageCard key={step.id} word={byId(step.wordId)} lines={step.lines} lexicon={words.map((item) => item.hanzi)} muted={progress.muted} levelMic={shaped} lessonId={lesson.id} itemId={step.id} manualNext={usageManualNextEnabled(lesson.id)} showPinyin={usagePinyinEnabled(lesson.id)} onPlay={play} onSlow={playSlow} onWord={(hanzi, sentence, el) => openWord(hanzi, sentence, el)} onStop={() => { audio.current?.(); stopSpeaking(); }} onSpeak={(wordId, score) => recordSpeak(wordId, score)} onBack={() => { leaveSpeaking(); setCursor((value) => Math.max(0, value - 1)); }} onNext={advance} />
         ) : null}
-        {step && step.kind !== "learn" && step.kind !== "usage" && !done ? <QuizBody key={step.id} step={step} words={words} detail={guided} scoreV2={scoreV2} play={play} playSlow={playSlow} onWord={(hanzi, sentence, el) => openWord(hanzi, sentence, el)} onCloseWord={() => setPop(null)} onGrade={finishQuiz} onContinue={(clean = true) => { if (step.kind === "match" || step.kind === "sent-match") { if (clean) { setCombo((value) => value + 1); setBurst((value) => value + 1); } grantXu(COIN); const ids = step.kind === "match" ? step.wordIds : step.items.map((item) => item.wordId); ids.forEach((wordId) => markWord(wordId, true)); } advance(); }} /> : null}
+        {step && step.kind !== "learn" && step.kind !== "usage" && !done ? <QuizBody key={step.id} step={step} words={words} detail={guided} scoreV2={scoreV2} play={play} playSlow={playSlow} onWord={(hanzi, sentence, el) => openWord(hanzi, sentence, el)} onCloseWord={() => setPop(null)} onGrade={finishQuiz} onContinue={(clean = true) => { if (step.kind === "match" || step.kind === "sent-match") { if (clean) { setCombo((value) => value + 1); setBurst((value) => value + 1); } const ids = step.kind === "match" ? step.wordIds : step.items.map((item) => item.wordId); ids.forEach((wordId) => markWord(wordId, true)); } advance(); }} /> : null}
       </div>
       {sheet ? (
         <div data-answer-sheet className={`vocab-sheet fixed inset-x-0 bottom-0 z-30 mx-auto w-full max-w-[480px] rounded-t-3xl px-5 pt-5 pb-[max(1.2rem,env(safe-area-inset-bottom))] text-white ${sheet.ok ? "bg-[#0f8f72]" : "bg-[#e23d2b]"}`}>
@@ -597,7 +602,7 @@ function UsageCard({ word, lines, lexicon, muted, levelMic = false, lessonId, it
   const line = lines[Math.min(lineIndex, lines.length - 1)];
   const spoken = line?.hanzi ?? "";
   useEffect(() => {
-    if (!spoken) return;
+    if (!spoken || soundsMuted()) return;
     onPlay(spoken);
   }, [onPlay, spoken]);
   useEffect(() => () => { if (wait.current != null) window.clearTimeout(wait.current); }, []);
@@ -1111,7 +1116,35 @@ function Done({ lessonId }: { lessonId: string }) {
     <div className="card px-4 py-8 text-center">
       <p className="text-2xl font-extrabold">{text("Xong bài")}</p>
       <ScoreSummary />
+      <VocabXuNote lessonId={lessonId} />
       <Link href={`/bai/hoc/?id=${lessonId}`} className="mt-6 inline-flex h-14 w-full items-center justify-center rounded-full bg-[#f08a24] text-lg font-extrabold text-white">{text("Về bài học")}</Link>
+    </div>
+  );
+}
+
+/** Build 16: the Vocabulary run is over. Pass the topic and turn its points into study xu, once per topic. */
+function VocabXuNote({ lessonId }: { lessonId: string }) {
+  const text = useText();
+  const score = useLessonScore();
+  const { finishVocab } = useLearning();
+  const [claim, setClaim] = useState<ReturnType<typeof finishVocab> | null>(null);
+  const claimed = useRef(false);
+  useEffect(() => {
+    if (claimed.current) return;
+    claimed.current = true;
+    setClaim(finishVocab(lessonId, score.points));
+  }, [finishVocab, lessonId, score.points]);
+  if (!claim || !claim.pointsPerXu) return null;
+  return (
+    <div data-vocab-xu={claim.xu} className="mx-auto mt-4 rounded-2xl bg-[#fff6e0] px-4 py-3 text-center">
+      {claim.alreadyClaimed ? (
+        <p className="text-base font-extrabold text-[#c98412]">{text("Bài này đã nhận xu từ Từ vựng rồi")}</p>
+      ) : claim.xu > 0 ? (
+        <p className="text-xl font-extrabold text-[#c98412]">{text("+{xu} xu từ {points} điểm", { xu: claim.xu, points: claim.points })}</p>
+      ) : (
+        <p className="text-base font-extrabold text-[#c98412]">{text("Chưa đủ điểm để đổi xu")}</p>
+      )}
+      <p className="mt-1 text-xs font-extrabold text-soft">{text("{n} điểm = 1 xu", { n: claim.pointsPerXu })}</p>
     </div>
   );
 }
