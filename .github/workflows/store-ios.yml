@@ -103,7 +103,7 @@ jobs:
             xcodebuild -project App.xcodeproj -scheme App -configuration Release -destination "generic/platform=iOS" \
               -archivePath "$RUNNER_TEMP/SayHi.xcarchive" archive \
               CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM="$IOS_TEAM" CODE_SIGN_IDENTITY="Apple Distribution" \
-              CURRENT_PROJECT_VERSION="$BUILD_NUMBER" MARKETING_VERSION=1.0
+              CURRENT_PROJECT_VERSION="$BUILD_NUMBER" MARKETING_VERSION=1.1
           else
             xcodebuild -project App.xcodeproj -scheme App -configuration Release -destination "generic/platform=iOS" \
               -archivePath "$RUNNER_TEMP/SayHi.xcarchive" archive \
