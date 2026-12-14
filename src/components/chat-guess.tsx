@@ -66,8 +66,7 @@ export function GuessGame() {
     setPicked(choice);
     if (hit) {
       setCorrect((value) => value + 1);
-      const gained = grantXu(2);
-      setNote(text("Đúng rồi! +{n} xu", { n: gained }));
+      setNote(text("Đúng rồi!"));
     } else setNote(text("Chưa đúng. Thử từ khác."));
   }
 

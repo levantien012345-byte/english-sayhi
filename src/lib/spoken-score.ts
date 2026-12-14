@@ -37,6 +37,26 @@ export function bareSyllables(text: string) {
   return hanziOf(text);
 }
 
+/** Letter edit distance between two words. */
+function letterDistance(a: string, b: string) {
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i += 1) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j += 1) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
+/** Partial credit: a near-miss word (walk/walks, thirty/thirteen) costs less than a wrong one, never 0 score for a close sound. */
+export function wordCost(a: string, b: string) {
+  if (a === b) return 0;
+  const longest = Math.max(a.length, b.length);
+  if (!longest) return 1;
+  const similar = 1 - letterDistance(a, b) / longest;
+  return similar >= 0.5 ? Math.min(1, (1 - similar) * 1.5) : 1;
+}
+
 export function levenshtein(left: string[], right: string[]) {
   const rows = left.length + 1;
   const cols = right.length + 1;
@@ -45,7 +65,7 @@ export function levenshtein(left: string[], right: string[]) {
   for (let col = 0; col < cols; col += 1) grid[0][col] = col;
   for (let row = 1; row < rows; row += 1) {
     for (let col = 1; col < cols; col += 1) {
-      const cost = left[row - 1] === right[col - 1] ? 0 : 1;
+      const cost = wordCost(left[row - 1], right[col - 1]);
       grid[row][col] = Math.min(grid[row - 1][col] + 1, grid[row][col - 1] + 1, grid[row - 1][col - 1] + cost);
     }
   }
