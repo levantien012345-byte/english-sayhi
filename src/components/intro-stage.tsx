@@ -220,7 +220,7 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
       if (!advance || pausedRef.current || next + 1 >= script.length) return;
       window.setTimeout(() => {
         if (token.current === run && !pausedRef.current) playLine(next + 1, true);
-      }, 700);
+      }, LINE_GAP_MS);
     };
     if (!recordedReading(lessonId) || mutedRef.current) {
       setCueing(false);
@@ -466,8 +466,30 @@ function artUrl(art: Map<string, string> | null, url: string) {
   return art?.get(url) ?? (art ? url : "");
 }
 
+/** Pause between one bai khoa line ending and the next one starting (Chinese Build 13: 700 ms -> 160 ms). */
+const LINE_GAP_MS = 160;
+
+/** Build 13 crossfade: the previous line's still stays underneath while the new frame (video or image) fades in over 170 ms. */
 function Scene({ still, motion, run, cueing, waiting = false }: { still: string; motion: string; run: number | null; cueing: boolean; waiting?: boolean }) {
-  return <ClipFrame key={`${still}|${motion}|${run ?? "idle"}`} still={still} motion={motion} playing={run != null} cueing={cueing} waiting={waiting} />;
+  const [under, setUnder] = useState(still);
+  useEffect(() => {
+    const timer = window.setTimeout(() => setUnder(still), 220);
+    return () => window.clearTimeout(timer);
+  }, [still]);
+  const sceneKey = `${still}|${motion}`;
+  return (
+    <div className="relative">
+      {under && under !== still ? (
+        <div className="pointer-events-none absolute inset-x-0 top-0 mx-4 mt-2 aspect-video overflow-hidden rounded-3xl">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={under} alt="" className="h-full w-full object-cover" />
+        </div>
+      ) : null}
+      <div key={sceneKey} className="relative animate-[scene-fade_170ms_ease-out]">
+        <ClipFrame key={`${sceneKey}|${run ?? "idle"}`} still={still} motion={motion} playing={run != null} cueing={cueing} waiting={waiting} />
+      </div>
+    </div>
+  );
 }
 
 function ClipSpinner() {

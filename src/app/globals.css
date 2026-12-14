@@ -431,3 +431,8 @@ select {
     transition: none;
   }
 }
+
+@keyframes scene-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
