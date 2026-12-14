@@ -51,7 +51,7 @@ jobs:
           # App Store rules: no share rewards, no sample ads, no free "mock" purchases.
           NEXT_PUBLIC_REWARD_SHARES: "false"
           NEXT_PUBLIC_MOCK_ADS: "false"
-          NEXT_PUBLIC_PURCHASE_PROVIDER: unavailable
+          NEXT_PUBLIC_PURCHASE_PROVIDER: app-store
           NEXT_PUBLIC_AUDIO_ORIGIN: ${{ env.MEDIA_ORIGIN }}
           # Course index/levels/glosses also come from the website (bundled L1-3 is the offline fallback): new levels need no new build.
           NEXT_PUBLIC_COURSE_ORIGIN: ${{ env.MEDIA_ORIGIN }}
