@@ -1,53 +1,45 @@
 # Topic L1-1: Greetings & introductions. Hand-written; translations vi / zh (Simplified) / hi / id.
 def g(vi, zh, hi, id): return {"vi": vi, "zh": zh, "hi": hi, "id": id}
 
-VOICES = {"Minh": "en-US-BrianNeural", "Emma": "en-GB-MaisieNeural", "Lan": "en-US-EmmaNeural"}
+VOICES = {"Linh": "en-US-AvaNeural", "Oliver": "en-GB-ThomasNeural", "Ayo": "en-US-AndrewNeural"}
 TITLE = g("Chào hỏi và làm quen", "打招呼和认识新朋友", "अभिवादन और परिचय", "Menyapa dan berkenalan")
 ICON = "👋"
-SCENE = {"place": "school courtyard, early morning", "characters": ["Minh (Vietnamese boy, 16)", "Emma (British girl, 16, new exchange student)"]}
+SCENE = {"place": "sunny school courtyard with trees and benches, early morning", "characters": ["Linh (Vietnamese girl, 16)", "Oliver (British boy, 16, new student)", "Ayo (Nigerian boy, 16, class monitor)"]}
+# v2 lesson (SayHi upgrade v2 + update 10/11): own cast, 8 lines, 6-7 words that all appear in the dialogue, talking MP4 clips.
+V2 = True
+CAST = [
+ {"id": "linh", "name": "Linh", "voice": "en-US-AvaNeural", "look": "Vietnamese girl ~16, long straight black hair in a low side ponytail with a small white flower clip, round friendly face, light lavender cardigan over a white blouse, navy pleated skirt, brown satchel"},
+ {"id": "oliver", "name": "Oliver", "voice": "en-GB-ThomasNeural", "look": "British boy ~16, wavy light-brown hair with a side fringe, freckles, green eyes, dark-green school blazer over a white shirt, grey trousers, black rucksack on one shoulder"},
+ {"id": "ayo", "name": "Ayo", "voice": "en-US-AndrewNeural", "look": "Nigerian boy ~16, short black twists, warm brown skin, big smile, bright orange hoodie, dark jeans, white sneakers"},
+]
 
 # word, ipa, pos(vi), emoji(twemoji code is computed), meaning, [(example, ipa-less translation)]
 WORDS = [
- ("I", "/aɪ/", "đại từ", "🙋", g("tôi", "我", "मैं", "saya, aku"), [
-   ("I am Minh.", g("Tôi là Minh.", "我是明。", "मैं मिन्ह हूँ।", "Saya Minh.")),
-   ("I am a student.", g("Tôi là học sinh.", "我是学生。", "मैं एक छात्र हूँ।", "Saya seorang pelajar."))]),
- ("you", "/juː/", "đại từ", "🫵", g("bạn", "你", "तुम, आप", "kamu, Anda"), [
-   ("Are you Emma?", g("Bạn là Emma phải không?", "你是艾玛吗？", "क्या तुम एम्मा हो?", "Apakah kamu Emma?")),
-   ("You are my friend.", g("Bạn là bạn của tôi.", "你是我的朋友。", "तुम मेरे दोस्त हो।", "Kamu temanku."))]),
- ("he", "/hiː/", "đại từ", "👨", g("anh ấy, cậu ấy", "他", "वह (पुरुष)", "dia (laki-laki)"), [
-   ("He is my brother.", g("Cậu ấy là anh trai tôi.", "他是我哥哥。", "वह मेरा भाई है।", "Dia saudara laki-lakiku.")),
-   ("He is a teacher.", g("Anh ấy là giáo viên.", "他是老师。", "वह एक शिक्षक है।", "Dia seorang guru."))]),
- ("she", "/ʃiː/", "đại từ", "👩", g("cô ấy, chị ấy", "她", "वह (स्त्री)", "dia (perempuan)"), [
-   ("She is from London.", g("Cô ấy đến từ London.", "她来自伦敦。", "वह लंदन से है।", "Dia berasal dari London.")),
-   ("She is very nice.", g("Cô ấy rất dễ thương.", "她人很好。", "वह बहुत अच्छी है।", "Dia sangat baik."))]),
+ ("morning", "/ˈmɔːrnɪŋ/", "danh từ", "🌅", g("buổi sáng", "早上；上午", "सुबह", "pagi"), [
+   ("I go to school in the morning.", g("Tôi đi học vào buổi sáng.", "我早上去上学。", "मैं सुबह स्कूल जाता हूँ।", "Aku pergi ke sekolah pada pagi hari.")),
+   ("See you tomorrow morning.", g("Hẹn gặp bạn sáng mai.", "明天早上见。", "कल सुबह मिलते हैं।", "Sampai jumpa besok pagi."))]),
  ("name", "/neɪm/", "danh từ", "📛", g("tên", "名字", "नाम", "nama"), [
    ("What is your name?", g("Bạn tên là gì?", "你叫什么名字？", "तुम्हारा नाम क्या है?", "Siapa namamu?")),
-   ("My name is Minh.", g("Tên tôi là Minh.", "我的名字叫明。", "मेरा नाम मिन्ह है।", "Nama saya Minh."))]),
+   ("My name is Linh.", g("Tên tôi là Linh.", "我叫玲。", "मेरा नाम लिन्ह है।", "Nama saya Linh."))]),
+ ("hello", "/həˈloʊ/", "thán từ", "👋", g("xin chào", "你好", "नमस्ते", "halo"), [
+   ("Hello! How are you?", g("Xin chào! Bạn khỏe không?", "你好！你好吗？", "नमस्ते! आप कैसे हैं?", "Halo! Apa kabar?")),
+   ("Say hello to your teacher.", g("Hãy chào thầy cô của bạn.", "跟你的老师打个招呼。", "अपने शिक्षक को नमस्ते कहो।", "Sapa gurumu."))]),
+ ("welcome", "/ˈwelkəm/", "thán từ", "🤗", g("chào mừng", "欢迎", "स्वागत है", "selamat datang"), [
+   ("Welcome to our school!", g("Chào mừng bạn đến trường của chúng mình!", "欢迎来到我们学校！", "हमारे स्कूल में आपका स्वागत है!", "Selamat datang di sekolah kami!")),
+   ("Welcome home, Dad.", g("Bố về rồi ạ.", "爸爸，欢迎回家。", "घर पर स्वागत है, पापा।", "Selamat datang di rumah, Ayah."))]),
  ("meet", "/miːt/", "động từ", "🤝", g("gặp, làm quen", "见面；认识", "मिलना", "bertemu"), [
    ("Nice to meet you.", g("Rất vui được gặp bạn.", "很高兴认识你。", "आपसे मिलकर खुशी हुई।", "Senang bertemu denganmu.")),
    ("I meet my friend at school.", g("Tôi gặp bạn tôi ở trường.", "我在学校见到我的朋友。", "मैं स्कूल में अपने दोस्त से मिलता हूँ।", "Aku bertemu temanku di sekolah."))]),
  ("friend", "/frend/", "danh từ", "🧑‍🤝‍🧑", g("bạn, bạn bè", "朋友", "दोस्त", "teman"), [
-   ("This is my friend Emma.", g("Đây là bạn tôi, Emma.", "这是我的朋友艾玛。", "यह मेरी दोस्त एम्मा है।", "Ini temanku, Emma.")),
+   ("This is my friend Oliver.", g("Đây là bạn tôi, Oliver.", "这是我的朋友奥利弗。", "यह मेरा दोस्त ओलिवर है।", "Ini temanku Oliver.")),
    ("He is a good friend.", g("Cậu ấy là một người bạn tốt.", "他是一个好朋友。", "वह एक अच्छा दोस्त है।", "Dia teman yang baik."))]),
- ("nice", "/naɪs/", "tính từ", "😊", g("tốt, dễ chịu, dễ thương", "好的；令人愉快的", "अच्छा, प्यारा", "baik, menyenangkan"), [
-   ("It is a nice day.", g("Hôm nay là một ngày đẹp trời.", "今天天气真好。", "आज अच्छा दिन है।", "Hari ini menyenangkan.")),
-   ("You are very nice.", g("Bạn thật tốt bụng.", "你人真好。", "तुम बहुत अच्छे हो।", "Kamu baik sekali."))]),
- ("please", "/pliːz/", "trạng từ", "💁", g("làm ơn, vui lòng", "请", "कृपया", "tolong, silakan"), [
-   ("Please sit down.", g("Mời bạn ngồi.", "请坐。", "कृपया बैठिए।", "Silakan duduk.")),
-   ("Say your name, please.", g("Bạn nói tên mình nhé.", "请说你的名字。", "कृपया अपना नाम बताइए।", "Tolong sebutkan namamu."))]),
- ("thank", "/θæŋk/", "động từ", "🙏", g("cảm ơn", "感谢；谢谢", "धन्यवाद देना", "berterima kasih"), [
-   ("Thank you very much.", g("Cảm ơn bạn rất nhiều.", "非常感谢你。", "आपका बहुत-बहुत धन्यवाद।", "Terima kasih banyak.")),
-   ("Thank you, Emma.", g("Cảm ơn nhé, Emma.", "谢谢你，艾玛。", "धन्यवाद, एम्मा।", "Terima kasih, Emma."))]),
- ("good", "/ɡʊd/", "tính từ", "👍", g("tốt, hay, giỏi", "好的", "अच्छा", "baik, bagus"), [
-   ("Good morning!", g("Chào buổi sáng!", "早上好！", "सुप्रभात!", "Selamat pagi!")),
-   ("This is a good school.", g("Đây là một ngôi trường tốt.", "这是一所好学校。", "यह एक अच्छा स्कूल है।", "Ini sekolah yang bagus."))]),
- ("morning", "/ˈmɔːrnɪŋ/", "danh từ", "🌅", g("buổi sáng", "早上；上午", "सुबह", "pagi"), [
-   ("I go to school in the morning.", g("Tôi đi học vào buổi sáng.", "我早上去上学。", "मैं सुबह स्कूल जाता हूँ।", "Aku pergi ke sekolah pada pagi hari.")),
-   ("See you tomorrow morning.", g("Hẹn gặp bạn sáng mai.", "明天早上见。", "कल सुबह मिलते हैं।", "Sampai jumpa besok pagi."))]),
+ ("classmate", "/ˈklæsmeɪt/", "danh từ", "🎒", g("bạn cùng lớp", "同班同学", "सहपाठी", "teman sekelas"), [
+   ("She is my classmate.", g("Bạn ấy là bạn cùng lớp của tôi.", "她是我的同班同学。", "वह मेरी सहपाठी है।", "Dia teman sekelasku.")),
+   ("We are classmates now.", g("Giờ chúng mình là bạn cùng lớp rồi.", "我们现在是同班同学了。", "अब हम सहपाठी हैं।", "Sekarang kita teman sekelas."))]),
 ]
 
 SENTENCES = [
- ("Hello! My name is Minh.", g("Xin chào! Tên tôi là Minh.", "你好！我叫明。", "नमस्ते! मेरा नाम मिन्ह है।", "Halo! Nama saya Minh.")),
+ ("Hello! My name is Linh.", g("Xin chào! Tên tôi là Linh.", "你好！我叫玲。", "नमस्ते! मेरा नाम लिन्ह है।", "Halo! Nama saya Linh.")),
  ("What is your name?", g("Bạn tên là gì?", "你叫什么名字？", "तुम्हारा नाम क्या है?", "Siapa namamu?")),
  ("Nice to meet you.", g("Rất vui được gặp bạn.", "很高兴认识你。", "आपसे मिलकर खुशी हुई।", "Senang bertemu denganmu.")),
  ("She is my friend.", g("Cô ấy là bạn tôi.", "她是我的朋友。", "वह मेरी दोस्त है।", "Dia temanku.")),
@@ -62,32 +54,28 @@ GRAMMAR = {
    "I के साथ am, you के साथ are, और he / she के साथ is आता है। बोलचाल में: I'm, you're, he's, she's।",
    "I memakai am, you memakai are, he / she memakai is. Bentuk singkat: I'm, you're, he's, she's."),
  "examples": [
-   ("I am Minh. You are Emma.", g("Tôi là Minh. Bạn là Emma.", "我是明。你是艾玛。", "मैं मिन्ह हूँ। तुम एम्मा हो।", "Saya Minh. Kamu Emma.")),
+   ("I am Linh. You are Oliver.", g("Tôi là Linh. Bạn là Oliver.", "我是玲。你是奥利弗。", "मैं लिन्ह हूँ। तुम ओलिवर हो।", "Saya Linh. Kamu Oliver.")),
    ("She is my friend.", g("Cô ấy là bạn tôi.", "她是我的朋友。", "वह मेरी दोस्त है।", "Dia temanku.")),
  ],
 }
 
 READING = {
- "title": g("Bạn mới ở trường", "学校里的新朋友", "स्कूल में नई दोस्त", "Teman baru di sekolah"),
- "text": "Good morning! My name is Minh. I am a student. This is Emma. She is from London. She is my new friend. Emma is very nice. Nice to meet you, Emma!",
- "meaning": g(
-   "Chào buổi sáng! Tên tôi là Minh. Tôi là học sinh. Đây là Emma. Cô ấy đến từ London. Cô ấy là bạn mới của tôi. Emma rất dễ thương. Rất vui được gặp bạn, Emma!",
-   "早上好！我叫明。我是学生。这是艾玛。她来自伦敦。她是我的新朋友。艾玛人很好。很高兴认识你，艾玛！",
-   "सुप्रभात! मेरा नाम मिन्ह है। मैं एक छात्र हूँ। यह एम्मा है। वह लंदन से है। वह मेरी नई दोस्त है। एम्मा बहुत अच्छी है। तुमसे मिलकर खुशी हुई, एम्मा!",
-   "Selamat pagi! Nama saya Minh. Saya seorang pelajar. Ini Emma. Dia berasal dari London. Dia teman baruku. Emma sangat baik. Senang bertemu denganmu, Emma!"),
+ "title": g("Bạn mới ở trường", "学校里的新朋友", "स्कूल में नया दोस्त", "Teman baru di sekolah"),
+ "text": "Good morning! My name is Linh. I am a student. This is Oliver. He is from London. He is my new friend. Oliver is very nice. Nice to meet you, Oliver!",
+ "meaning": g("Chào buổi sáng! Tên tôi là Linh. Tôi là học sinh. Đây là Oliver. Bạn ấy đến từ London. Bạn ấy là bạn mới của tôi. Oliver rất dễ thương. Rất vui được gặp bạn, Oliver!", "早上好！我叫玲。我是学生。这是奥利弗。他来自伦敦。他是我的新朋友。奥利弗人很好。很高兴认识你，奥利弗！", "सुप्रभात! मेरा नाम लिन्ह है। मैं एक छात्रा हूँ। यह ओलिवर है। वह लंदन से है। वह मेरा नया दोस्त है। ओलिवर बहुत अच्छा है। तुमसे मिलकर खुशी हुई, ओलिवर!", "Selamat pagi! Nama saya Linh. Saya seorang pelajar. Ini Oliver. Dia berasal dari London. Dia teman baruku. Oliver sangat baik. Senang bertemu denganmu, Oliver!"),
 }
 
 # Dialogue (bài khóa): 8 lines, each line gets its own picture.
 DIALOGUE = [
- ("Minh", "Good morning! I'm Minh.", g("Chào buổi sáng! Mình là Minh.", "早上好！我是明。", "सुप्रभात! मैं मिन्ह हूँ।", "Selamat pagi! Aku Minh."), "minh-wave"),
- ("Emma", "Hi, Minh! My name is Emma.", g("Chào Minh! Tên mình là Emma.", "你好，明！我叫艾玛。", "हाय, मिन्ह! मेरा नाम एम्मा है।", "Hai, Minh! Namaku Emma."), "emma-smile"),
- ("Minh", "Nice to meet you, Emma.", g("Rất vui được gặp bạn, Emma.", "很高兴认识你，艾玛。", "तुमसे मिलकर खुशी हुई, एम्मा।", "Senang bertemu denganmu, Emma."), "handshake"),
- ("Emma", "Nice to meet you too.", g("Mình cũng rất vui được gặp bạn.", "我也很高兴认识你。", "मुझे भी तुमसे मिलकर खुशी हुई।", "Senang bertemu denganmu juga."), "emma-smile"),
- ("Minh", "Are you a new student?", g("Bạn là học sinh mới à?", "你是新同学吗？", "क्या तुम नई छात्रा हो?", "Apakah kamu murid baru?"), "minh-ask"),
- ("Emma", "Yes, I am. I'm from London.", g("Ừ, đúng rồi. Mình đến từ London.", "是的。我来自伦敦。", "हाँ। मैं लंदन से हूँ।", "Ya. Aku dari London."), "emma-talk"),
- ("Minh", "This is my friend Lan. She is very nice.", g("Đây là bạn mình, Lan. Bạn ấy dễ thương lắm.", "这是我的朋友兰。她人很好。", "यह मेरी दोस्त लान है। वह बहुत अच्छी है।", "Ini temanku Lan. Dia baik sekali."), "three"),
- ("Emma", "Hello, Lan! Thank you, Minh.", g("Chào Lan! Cảm ơn Minh nhé.", "你好，兰！谢谢你，明。", "नमस्ते, लान! धन्यवाद, मिन्ह।", "Halo, Lan! Terima kasih, Minh."), "three-wave"),
+ ("Linh", "Good morning! Are you new here?", g("Chào buổi sáng! Bạn mới đến đây à?", "早上好！你是新来的吗？", "सुप्रभात! क्या तुम यहाँ नए हो?", "Selamat pagi! Kamu baru di sini?"), "linh-ask"),
+ ("Oliver", "Yes, I am. My name is Oliver.", g("Ừ, đúng rồi. Tên mình là Oliver.", "是的。我叫奥利弗。", "हाँ। मेरा नाम ओलिवर है।", "Ya. Namaku Oliver."), "oliver-intro"),
+ ("Linh", "Hello, Oliver! I'm Linh. Welcome to our school.", g("Chào Oliver! Mình là Linh. Chào mừng bạn đến trường tụi mình.", "你好，奥利弗！我是玲。欢迎来到我们学校。", "नमस्ते, ओलिवर! मैं लिन्ह हूँ। हमारे स्कूल में तुम्हारा स्वागत है।", "Halo, Oliver! Aku Linh. Selamat datang di sekolah kami."), "linh-welcome"),
+ ("Oliver", "Thank you, Linh. Nice to meet you.", g("Cảm ơn Linh. Rất vui được gặp bạn.", "谢谢你，玲。很高兴认识你。", "धन्यवाद, लिन्ह। तुमसे मिलकर खुशी हुई।", "Terima kasih, Linh. Senang bertemu denganmu."), "oliver-thanks"),
+ ("Ayo", "Hi, Linh! Who is your friend?", g("Chào Linh! Bạn của cậu là ai thế?", "嗨，玲！你的朋友是谁？", "हाय, लिन्ह! तुम्हारा दोस्त कौन है?", "Hai, Linh! Siapa temanmu?"), "ayo-ask"),
+ ("Linh", "Ayo, this is Oliver. He is from London.", g("Ayo, đây là Oliver. Bạn ấy đến từ London.", "阿约，这是奥利弗。他来自伦敦。", "अयो, यह ओलिवर है। वह लंदन से है।", "Ayo, ini Oliver. Dia dari London."), "linh-introduce"),
+ ("Ayo", "Nice to meet you, Oliver. We are classmates!", g("Rất vui được gặp bạn, Oliver. Tụi mình là bạn cùng lớp đó!", "很高兴认识你，奥利弗。我们是同班同学！", "तुमसे मिलकर खुशी हुई, ओलिवर। हम सहपाठी हैं!", "Senang bertemu denganmu, Oliver. Kita teman sekelas!"), "ayo-smile"),
+ ("Oliver", "Thank you! Now I have two friends.", g("Cảm ơn nhé! Giờ mình có hai người bạn rồi.", "谢谢！现在我有两个朋友了。", "धन्यवाद! अब मेरे दो दोस्त हैं।", "Terima kasih! Sekarang aku punya dua teman."), "oliver-happy"),
 ]
 CHIPS = [("I'm …", g("Tôi là …", "我是……", "मैं … हूँ", "Saya …")), ("My name is …", g("Tên tôi là …", "我叫……", "मेरा नाम … है", "Nama saya …")), ("Nice to meet you", g("Rất vui được gặp bạn", "很高兴认识你", "मिलकर खुशी हुई", "Senang bertemu")), ("This is …", g("Đây là …", "这是……", "यह … है", "Ini …"))]
-ARRANGE_MID = ("My name is Minh.", g("Tên tôi là Minh.", "我叫明。", "मेरा नाम मिन्ह है।", "Nama saya Minh."))
+ARRANGE_MID = ("My name is Oliver.", g("Tên tôi là Oliver.", "我叫奥利弗。", "मेरा नाम ओलिवर है।", "Nama saya Oliver."))
 ARRANGE_END = ("She is my friend.", g("Cô ấy là bạn tôi.", "她是我的朋友。", "वह मेरी दोस्त है।", "Dia temanku."))

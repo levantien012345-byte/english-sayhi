@@ -1,10 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
-import { Mic, Pause, Play, Volume2 } from "lucide-react";
-import { Languages } from "lucide-react";
-import { useText } from "@/i18n/locale";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Mic, Pause, Play, ScanText, Volume2 } from "lucide-react";
+import { useLocale, useText } from "@/i18n/locale";
+import { createStoryPause, videoTimeFor } from "@/lib/story-pause";
+import { onSheet } from "@/lib/sheet-bus";
+import { translatePairLabel } from "@/lib/target-language";
+import { isV2Lesson, v2Lesson } from "@/lib/v2-lessons";
+import { openSentenceSheet } from "./sheets";
 import { lookupGloss, lookupIntro, segmentIntro } from "@/lib/intro-lexicon";
 import { splitPinyin } from "@/lib/pinyin-score";
 import type { CourseWord } from "@/lib/level-store";
@@ -14,11 +18,11 @@ import { clipOrigin } from "@/lib/clip-id";
 import { isMotionUrl, loadClipPack } from "@/lib/clip-pack";
 import { firstStillUrl } from "@/lib/clip-first";
 import { studioPack } from "@/lib/studio-pack";
-import { playCue, primeAudio, speakLine, stopSpeaking, unlockLessonAudio } from "@/lib/speech";
+import { playCue, primeAudio, speakLine, stopSpeaking, takeLessonAudio, unlockLessonAudio } from "@/lib/speech";
 import { scoreLevel1Reading } from "@/lib/l1-mic";
 import { bindMicWarmup, scoreV2Enabled } from "@/lib/mic-v2";
 import { HeardLine } from "./heard-line";
-import { initialClip, playVocabModel, preloadVocabClips, resolveClip, waitForPictures, speakClip } from "@/lib/vocab-clip";
+import { initialClip, playVocabModel, playWordAudio, preloadPicture, preloadVocabClips, resolveClip, waitForPictures, speakClip } from "@/lib/vocab-clip";
 import { dictPress, dictTone, DictInline, PointHint, SoundToggle, Twemoji, usePointHint } from "./lesson-flow";
 import { fillLines } from "@/lib/fill-line";
 import { ScoreHud, ScoreSummary, useLessonScore } from "./lesson-score";
@@ -48,7 +52,9 @@ const SELF_LINES: DialogueLine[] = [
   { speaker: "An", hanzi: "I am An. Nice to meet you.", pinyin: "", vi: "Tôi là An. Rất vui được làm quen.", th: "我是安。很高兴认识你。␞मैं अन हूँ। आपसे मिलकर खुशी हुई।␞Saya An. Senang bertemu denganmu." },
 ];
 
-function scriptFor(lessonId: string) {
+function scriptFor(lessonId: string): DialogueLine[] {
+  const v2 = v2Lesson(lessonId);
+  if (v2) return v2.lines.map(({ speaker, hanzi, pinyin, vi, th }) => ({ speaker, hanzi, pinyin, vi, th }));
   return studioPack(lessonId)?.lines ?? DIALOGUE;
 }
 
@@ -91,11 +97,11 @@ function hanCount(value: string) {
   return value.split(/\s+/).filter(Boolean).length;
 }
 
-function revealClock(value: string, rate: number, onReveal: (count: number) => void) {
+function revealClock(value: string, rate: number, onReveal: (count: number) => void, offsetMs = 0) {
   const total = hanCount(value);
   const per = Math.max(170, Math.round(280 / rate));
   let revealed = 0;
-  const started = performance.now();
+  const started = performance.now() - offsetMs;
   let frameId = 0;
   const frame = (now: number) => {
     const count = Math.min(total, Math.floor((now - started) / per));
@@ -106,11 +112,14 @@ function revealClock(value: string, rate: number, onReveal: (count: number) => v
     if (revealed < total) frameId = requestAnimationFrame(frame);
   };
   frameId = requestAnimationFrame(frame);
-  const cap = window.setTimeout(() => onReveal(total), per * total + 900);
-  return () => {
+  const cap = window.setTimeout(() => onReveal(total), Math.max(0, per * total + 900 - offsetMs));
+  const stop = () => {
     cancelAnimationFrame(frameId);
     window.clearTimeout(cap);
   };
+  /** Milliseconds of karaoke already shown, so a held line can continue from the same word. */
+  stop.elapsed = () => performance.now() - started;
+  return stop;
 }
 
 function toneOf(hanzi: string) {
@@ -153,6 +162,14 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
   const stickyRef = useRef<HTMLDivElement>(null);
   const token = useRef(0);
   const pausedRef = useRef(false);
+  const locale = useLocale();
+  const v2 = isV2Lesson(lessonId);
+  // v2 section 1: where the story is, so a sheet can freeze it and continue from the same spot.
+  const phaseRef = useRef<"idle" | "cue" | "line" | "gap">("idle");
+  const holdRef = useRef(false);
+  const [holding, setHolding] = useState(false);
+  const lineCtl = useRef<{ hold: () => void; release: () => void } | null>(null);
+  const pendingNext = useRef<number | null>(null);
   useEffect(() => bindMicWarmup(lessonId), [lessonId]);
   const roleRef = useRef<Speaker | null>(null);
   const rateRef = useRef(RATES[1]);
@@ -162,7 +179,8 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
   }, [progress.muted]);
   const [art, setArt] = useState<Map<string, string> | null>(null);
   useEffect(() => {
-    if (!CLIP_READY.has(lessonId)) return;
+    // v2 lessons stream their MP4 clips line by line (VideoScene); no lesson bundle.
+    if (!CLIP_READY.has(lessonId) || isV2Lesson(lessonId)) return;
     let live = true;
     loadClipPack(clipDir(lessonId)).then((map) => { if (live) setArt(map); });
     return () => { live = false; };
@@ -171,6 +189,9 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
   const mine = role != null && line.speaker === role && !paused;
 
   function stopAudio() {
+    phaseRef.current = "idle";
+    lineCtl.current = null;
+    pendingNext.current = null;
     stop.current?.();
     stop.current = null;
     stopSpeaking();
@@ -186,6 +207,8 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
     }
     const run = ++token.current;
     const spoken = script[next];
+    pendingNext.current = null;
+    lineCtl.current = null;
     if (!spoken) {
       stopAudio();
       onDone();
@@ -199,6 +222,7 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
     stop.current?.();
     stop.current = null;
     stopSpeaking();
+    phaseRef.current = "idle";
     if (roleRef.current && spoken.speaker === roleRef.current && advance) {
       setCueing(false);
       setClipRun(null);
@@ -213,13 +237,24 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
     }
     const finish = () => {
       if (token.current !== run) return;
+      lineCtl.current = null;
       setCueing(false);
       setClipRun(null);
       setHighlight(0);
       setTalking(null);
-      if (!advance || pausedRef.current || next + 1 >= script.length) return;
+      if (!advance || pausedRef.current || next + 1 >= script.length) {
+        phaseRef.current = "idle";
+        return;
+      }
+      phaseRef.current = "gap";
       window.setTimeout(() => {
-        if (token.current === run && !pausedRef.current) playLine(next + 1, true);
+        if (token.current !== run || pausedRef.current) return;
+        // A sheet is open: the next line starts when the last sheet closes.
+        if (holdRef.current) {
+          pendingNext.current = next + 1;
+          return;
+        }
+        playLine(next + 1, true);
       }, LINE_GAP_MS);
     };
     if (!recordedReading(lessonId) || mutedRef.current) {
@@ -227,6 +262,7 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
       clipToken.current += 1;
       setClipRun(CLIP_READY.has(lessonId) ? clipToken.current : null);
       setTalking(spoken.speaker);
+      phaseRef.current = "line";
       stop.current = speakLine(spoken.hanzi, {
         muted: mutedRef.current,
         notice: !advance,
@@ -234,22 +270,49 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
         onReveal: setHighlight,
         onEnd: finish,
       });
+      // Device speech cannot pause reliably on iPhone: a held line is said again from its start.
+      lineCtl.current = {
+        hold: () => {
+          stop.current?.();
+          stop.current = null;
+        },
+        release: () => {
+          if (token.current === run) playLine(next, advance);
+        },
+      };
       return;
     }
     // Unlock inside the tap, then hold the real play() until the picture is ready.
     if (fromTap) unlockLessonAudio();
-    preloadVocabClips([spoken.hanzi]);
+    preloadVocabClips([spoken.hanzi, script[next + 1]?.hanzi ?? ""].filter(Boolean));
+    // v2: stills of this line and the next only; the MP4 of this line and the next load in VideoScene.
+    if (v2) for (const ahead of [next, next + 1]) if (ahead < script.length) void preloadPicture(clipStill(lessonId, ahead));
+    phaseRef.current = "cue";
     setCueing(true);
     setClipRun(null);
     setTalking(null);
     const still = CLIP_READY.has(lessonId) ? clipStill(lessonId, next) : "";
     const motion = CLIP_READY.has(lessonId) ? clipMotion(lessonId, next) : "";
-    let clock: (() => void) | null = null;
+    let clock: ReturnType<typeof revealClock> | null = null;
     let inner: (() => void) | null = null;
     let started = false;
+    let speechMode = false;
+    let heldAt = 0;
+    let restart = false;
+    // Held while the pictures load: start this line again on release.
+    lineCtl.current = {
+      hold: () => {
+        stop.current?.();
+        stop.current = null;
+      },
+      release: () => {
+        if (token.current === run) playLine(next, advance);
+      },
+    };
     const begin = () => {
       if (started || token.current !== run) return;
       started = true;
+      phaseRef.current = "line";
       setCueing(false);
       clipToken.current += 1;
       setClipRun(CLIP_READY.has(lessonId) ? clipToken.current : null);
@@ -265,9 +328,41 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
           clock?.();
           clock = null;
           if (token.current !== run) return;
+          speechMode = true;
           inner = speakLine(spoken.hanzi, { rate: rateRef.current, onReveal: setHighlight, onEnd: finish });
         },
       });
+      lineCtl.current = {
+        hold: () => {
+          const audio = takeLessonAudio();
+          if (!speechMode && audio && !audio.paused && !audio.ended) {
+            // Recorded line: freeze the audio element where it is; video and karaoke follow it on release.
+            audio.pause();
+            heldAt = clock?.elapsed() ?? 0;
+            restart = false;
+          } else {
+            restart = true;
+            inner?.();
+            inner = null;
+          }
+          clock?.();
+          clock = null;
+        },
+        release: () => {
+          if (token.current !== run) return;
+          if (restart) {
+            playLine(next, advance);
+            return;
+          }
+          clock = revealClock(spoken.hanzi, rateRef.current, setHighlight, heldAt);
+          const audio = takeLessonAudio();
+          const pending = audio?.play();
+          if (pending) pending.catch(() => {
+            clock?.();
+            if (token.current === run) playLine(next, advance);
+          });
+        },
+      };
     };
     // Pictures come from the lesson's media bundle (one file per lesson); fall back to the plain URLs.
     let cancelInner: (() => void) | null = null;
@@ -276,7 +371,9 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
       cancelled = true;
       cancelInner?.();
     };
-    if (CLIP_READY.has(lessonId)) {
+    if (v2) {
+      cancelInner = waitForPictures([still], 3000, begin);
+    } else if (CLIP_READY.has(lessonId)) {
       loadClipPack(clipDir(lessonId)).then((map) => {
         if (cancelled) return;
         setArt(map);
@@ -293,16 +390,65 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
     };
   }
 
+  // v2 section 1: the tapped word speaks on its own player; the word sheet that opens pauses the story
+  // (and it continues from the same spot when the sheet closes), so the story position never moves.
   function playTappedWord(hanzi: string) {
     if (!recordedReading(lessonId) || mutedRef.current) return;
-    stop.current?.();
-    stop.current = null;
-    setClipRun(null);
-    setTalking(null);
-    setHighlight(0);
-    unlockLessonAudio();
-    stop.current = playVocabModel(hanzi, { rate: rateRef.current * 0.86 });
+    playWordAudio(hanzi);
   }
+
+  function holdStory() {
+    holdRef.current = true;
+    setHolding(true);
+    lineCtl.current?.hold();
+  }
+
+  function releaseStory() {
+    holdRef.current = false;
+    setHolding(false);
+    const waiting = pendingNext.current;
+    pendingNext.current = null;
+    if (waiting != null) {
+      playLine(waiting, true);
+      return;
+    }
+    lineCtl.current?.release();
+  }
+
+  function abandonStory() {
+    holdRef.current = false;
+    setHolding(false);
+    pausedRef.current = true;
+    setPaused(true);
+    stopAudio();
+  }
+
+  const storyApi = useRef({ hold: holdStory, release: releaseStory, abandon: abandonStory });
+  useLayoutEffect(() => {
+    storyApi.current = { hold: holdStory, release: releaseStory, abandon: abandonStory };
+  });
+  const [storyPause] = useState(() => createStoryPause({
+    isPlaying: () => !pausedRef.current && phaseRef.current !== "idle",
+    hold: () => storyApi.current.hold(),
+    release: () => storyApi.current.release(),
+    abandon: () => storyApi.current.abandon(),
+  }));
+  useEffect(() => {
+    const off = onSheet((open) => (open ? storyPause.sheetOpened() : storyPause.sheetClosed()));
+    const onHidden = () => {
+      if (document.visibilityState === "hidden") storyPause.backgrounded();
+    };
+    const onPageHide = () => storyPause.backgrounded();
+    document.addEventListener("visibilitychange", onHidden);
+    window.addEventListener("pagehide", onPageHide);
+    return () => {
+      off();
+      document.removeEventListener("visibilitychange", onHidden);
+      window.removeEventListener("pagehide", onPageHide);
+      storyPause.reset();
+    };
+  }, [storyPause]);
+
 
   function playAt(next: number, fromTap = false) {
     playLine(next, true, fromTap);
@@ -336,12 +482,18 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
 
   function resume() {
     primeAudio();
+    storyPause.userPaused();
+    holdRef.current = false;
+    setHolding(false);
     pausedRef.current = false;
     setPaused(false);
     playAt(index, true);
   }
 
   function pause() {
+    storyPause.userPaused();
+    holdRef.current = false;
+    setHolding(false);
     pausedRef.current = true;
     setPaused(true);
     stopAudio();
@@ -384,10 +536,10 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
   return (
     <div className="min-h-dvh bg-[#fff6ea] pb-28">
       <div ref={stickyRef} className="sticky top-0 z-30 bg-[#fff6ea] pb-2">
-      <ScreenHeader title={text("Bài khóa")} back={`/bai/hoc/?id=${lessonId}`} sticky={false} />
+      <ScreenHeader title={text("Video bài học")} back={`/bai/hoc/?id=${lessonId}`} sticky={false} />
       <div className="flex flex-wrap items-center justify-end gap-2 px-3">
         <button type="button" aria-label={paused ? text("Học tiếp") : text("Tạm dừng")} className="grid h-10 w-10 place-items-center rounded-full bg-white" onClick={() => (paused ? resume() : pause())}>{paused ? <Play className="h-4 w-4" /> : <Pause className="h-4 w-4" />}</button>
-        <button type="button" aria-pressed={showVi} aria-label={showVi ? text("Ẩn nghĩa") : text("Hiện nghĩa")} className={`grid h-10 w-10 place-items-center rounded-full text-xs font-extrabold ${showVi ? "bg-ink text-white" : "bg-white"}`} onClick={() => setShowVi((value) => !value)}><Languages className="h-4 w-4" /></button>
+        <button type="button" aria-pressed={showVi} aria-label={showVi ? text("Ẩn nghĩa") : text("Hiện nghĩa")} className={`grid h-10 min-w-10 place-items-center rounded-full px-2 text-xs font-extrabold ${showVi ? "bg-ink text-white" : "bg-white"}`} onClick={() => setShowVi((value) => !value)}>{translatePairLabel(locale)}</button>
         <button type="button" aria-label={text("Tốc độ")} className="grid h-10 min-w-10 place-items-center rounded-full bg-white px-2 text-xs font-extrabold" onClick={() => {
           const next = (rateIndex + 1) % RATES.length;
           setRateIndex(next);
@@ -402,7 +554,17 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
         }}>{role == null ? text("Đóng vai") : speakerLabel(role)}</button>
         <SoundToggle />
       </div>
+      {v2 ? (
+        <VideoScene
+          still={clipStill(lessonId, index)}
+          motion={clipMotion(lessonId, index)}
+          nextMotion={index + 1 < script.length ? clipMotion(lessonId, index + 1) : ""}
+          run={clipRun}
+          holding={holding}
+        />
+      ) : (
       <Scene still={CLIP_READY.has(lessonId) ? artUrl(art, clipStill(lessonId, index)) || (index === 0 ? firstStillUrl(lessonId) : "") : ""} motion={CLIP_READY.has(lessonId) ? artUrl(art, clipMotion(lessonId, index)) : ""} run={clipRun} cueing={cueing} waiting={Boolean(firstStillUrl(lessonId)) && cueing} />
+      )}
       </div>
       <div className="space-y-2 px-4 pt-3">
         {script.map((item, itemIndex) => {
@@ -411,9 +573,14 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
             <article id={`dialogue-${itemIndex}`} key={item.hanzi} className={`rounded-2xl px-3 py-2 ${current ? "bg-white shadow-sm ring-2 ring-[#f5a623]" : ""}`}>
               <div className="flex items-center justify-between">
                 <p className="text-xs font-extrabold text-[#c98412]">{speakerLabel(item.speaker)}</p>
+                <span className="flex items-center gap-1.5">
+                <button type="button" aria-label={text("Phân tích câu")} data-analyze-line={itemIndex} className="grid h-7 w-7 place-items-center rounded-full bg-[#fff1e4]" onClick={() => openSentenceSheet({ hanzi: item.hanzi, pinyin: item.pinyin, vi: item.vi, th: item.th })}>
+                  <ScanText className="h-3.5 w-3.5" />
+                </button>
                 <button type="button" aria-label={text("Nghe")} className="grid h-7 w-7 place-items-center rounded-full bg-[#fff1e4]" onClick={() => { primeAudio(); pausedRef.current = true; setPaused(true); playLine(itemIndex, false, true); }}>
                   <Volume2 className="h-3.5 w-3.5" />
                 </button>
+                </span>
               </div>
               <LineHanzi text={item.hanzi} active={itemIndex === index ? highlight : 0} onWord={recordedReading(lessonId) ? playTappedWord : undefined} />
               {current && heardLine ? <HeardLine transcript={heardLine.transcript} marks={heardLine.marks} /> : null}
@@ -488,6 +655,75 @@ function Scene({ still, motion, run, cueing, waiting = false }: { still: string;
       <div key={sceneKey} className="relative animate-[scene-fade_170ms_ease-out]">
         <ClipFrame key={`${sceneKey}|${run ?? "idle"}`} still={still} motion={motion} playing={run != null} cueing={cueing} waiting={waiting} />
       </div>
+    </div>
+  );
+}
+
+function useStillOnly() {
+  const [still, setStill] = useState(false);
+  useEffect(() => {
+    const query = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    const update = () => setStill(Boolean(query?.matches) || Boolean(connection?.saveData));
+    update();
+    query?.addEventListener?.("change", update);
+    return () => query?.removeEventListener?.("change", update);
+  }, []);
+  return still;
+}
+function VideoScene({ still, motion, nextMotion, run, holding }: { still: string; motion: string; nextMotion: string; run: number | null; holding: boolean }) {
+  const stillOnly = useStillOnly();
+  const video = useRef<HTMLVideoElement>(null);
+  const [showing, setShowing] = useState(false);
+  const [shownRun, setShownRun] = useState<number | null>(run);
+  if (shownRun !== run) {
+    setShownRun(run);
+    setShowing(false);
+  }
+  useEffect(() => {
+    const node = video.current;
+    if (!node || stillOnly) return;
+    if (run == null) {
+      node.pause();
+      return;
+    }
+    if (holding) {
+      node.pause();
+      return;
+    }
+    const audio = takeLessonAudio();
+    const sync = () => {
+      const target = videoTimeFor(audio?.currentTime ?? 0, node.duration);
+      if (Math.abs(node.currentTime - target) > 0.08) node.currentTime = target;
+      const pending = node.play();
+      if (pending) pending.catch(() => undefined);
+    };
+    if (node.readyState >= 1) sync();
+    else node.addEventListener("loadedmetadata", sync, { once: true });
+    return () => node.removeEventListener("loadedmetadata", sync);
+  }, [run, holding, motion, stillOnly]);
+  return (
+    <div className="relative mx-4 mt-2 aspect-video overflow-hidden rounded-3xl bg-[#d7f3e8]" data-scene="video" data-holding={holding ? "1" : "0"}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={still} alt="" className="absolute inset-0 h-full w-full object-cover" />
+      {stillOnly ? null : (
+        <video
+          key={motion}
+          ref={video}
+          src={motion}
+          poster={still}
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-hidden
+          data-line-video
+          className="absolute inset-0 h-full w-full object-cover"
+          style={{ opacity: run != null && showing ? 1 : 0, transition: "opacity 140ms ease-out" }}
+          onPlaying={() => setShowing(true)}
+        />
+      )}
+      {stillOnly || !nextMotion ? null : <video key={`next-${nextMotion}`} src={nextMotion} muted playsInline preload="auto" aria-hidden className="hidden" data-next-video />}
     </div>
   );
 }

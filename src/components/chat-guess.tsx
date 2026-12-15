@@ -8,7 +8,7 @@ import { GUESS_WORDS, PARTNERS, guessHit } from "@/lib/chat-script";
 import { listenMandarinV2 } from "@/lib/mic-v2";
 import { speakClip } from "@/lib/vocab-clip";
 import { MatchSplash } from "./chat-match";
-import { ChatFace } from "./chat-face";
+import { ChatFace, NotRealBadge } from "./chat-face";
 import { useLearning } from "./providers";
 
 const ROUND_MS = 5 * 60 * 1000;
@@ -93,6 +93,7 @@ export function GuessGame() {
       <MatchSplash
         caption={text("Sau khi vào phòng chat bạn có thể nói theo số thứ tự trong phòng nhé!")}
         waitMs={2600}
+        virtual
         onDone={() => setPhase("lobby")}
       />
     );
@@ -103,7 +104,7 @@ export function GuessGame() {
       <div className="min-h-[100dvh] bg-gradient-to-b from-[#d7f6ff] to-[#ffe7f3] px-5 pt-[max(1.5rem,env(safe-area-inset-top))]">
         <ExitButton href="/tro-chuyen/" icon="close" />
         <div className="mt-8 flex justify-center gap-8">
-          <ChatFace face={partner.face} size={72} label={partner.name} />
+          <span className="grid justify-items-center gap-1"><ChatFace face={partner.face} size={72} label={partner.name} /><NotRealBadge /></span>
           <ChatFace face="dragon" size={72} label={text("Bạn")} />
         </div>
         <p className="card mt-8 p-4 text-center text-sm leading-6 font-bold">{text("Mỗi người chơi có 5 phút để đoán các từ mà người chơi khác miêu tả")}</p>
@@ -138,7 +139,7 @@ export function GuessGame() {
       <p className="text-center text-sm font-extrabold tabular-nums">{text("Còn {time}", { time: clock(left) })}</p>
       <div className="mt-3 flex items-center gap-3">
         <ChatFace face={partner.face} size={48} speaking label={partner.name} />
-        <p className="text-sm font-extrabold">{partner.name} · {text("Mô tả của đối tác")}</p>
+        <p className="text-sm font-extrabold">{partner.name} · {text("Mô tả của đối tác")} <NotRealBadge /></p>
       </div>
       <button type="button" className="card mt-3 w-full p-4 text-left" onClick={() => speakClip(word.clue.hanzi)}>
         {word.clue.pinyin ? <p className="text-xs font-bold text-jade">{word.clue.pinyin}</p> : null}

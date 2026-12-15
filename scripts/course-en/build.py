@@ -122,3 +122,25 @@ open(os.path.join(ROOT, "src/lib/studio-pack-en.ts"), "w").write(
     "function line(speaker: string, hanzi: string, pinyin: string, vi: string, th: string): StudioLine { return { speaker, hanzi, pinyin, vi, th }; }\n\n"
     "export const EN_PACKS: Record<string, StudioPack> = {\n" + ",\n".join(packs) + ",\n};\n")
 print("levels", stats)
+
+
+# v2 lessons (SayHi upgrade v2 + update 10/11): talking MP4 clips, own cast, 8 lines, words from the dialogue.
+# Written to src/data/v2-lessons.json for the app (src/lib/v2-lessons.ts) and scripts/check-v2-lessons.mjs.
+v2 = {}
+for lid, m in READY.items():
+    if not getattr(m, "V2", False):
+        continue
+    v2[lid] = {
+        "id": lid,
+        "version": 2,
+        "title": gloss(m.TITLE)["vi"],
+        "characters": [dict(c) for c in m.CAST],
+        "lines": [{"speaker": sp, "hanzi": en, "pinyin": "", **gloss(g)} for sp, en, g, _ in m.DIALOGUE],
+        "words": [{
+            "hanzi": w[0], "pinyin": w[1], "pos": w[2], "image": twemoji(w[3]), "emoji": w[3],
+            "meaning": {k: w[4][k] for k in LANGS},
+            "example": {"hanzi": w[5][0][0], "pinyin": "", **gloss(w[5][0][1])},
+        } for w in m.WORDS],
+    }
+json.dump(v2, open(os.path.join(ROOT, "src/data/v2-lessons.json"), "w"), ensure_ascii=False, indent=1)
+print("v2 lessons", sorted(v2))

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { WordPopupHost } from "@/components/lesson-flow";
+import { SheetHost } from "@/components/sheets";
 import { Providers } from "@/components/providers";
 import { withBase } from "@/lib/base-path";
 import "./globals.css";
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <Providers>
           {children}
+          <SheetHost />
           <WordPopupHost />
         </Providers>
       </body>

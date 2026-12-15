@@ -9,14 +9,14 @@ function line(speaker: string, hanzi: string, pinyin: string, vi: string, th: st
 export const EN_PACKS: Record<string, StudioPack> = {
   "l1-01": {
   lines: [
-    line("Minh", "Good morning! I'm Minh.", "", "Chào buổi sáng! Mình là Minh.", "早上好！我是明。␞सुप्रभात! मैं मिन्ह हूँ।␞Selamat pagi! Aku Minh."),
-    line("Emma", "Hi, Minh! My name is Emma.", "", "Chào Minh! Tên mình là Emma.", "你好，明！我叫艾玛。␞हाय, मिन्ह! मेरा नाम एम्मा है।␞Hai, Minh! Namaku Emma."),
-    line("Minh", "Nice to meet you, Emma.", "", "Rất vui được gặp bạn, Emma.", "很高兴认识你，艾玛。␞तुमसे मिलकर खुशी हुई, एम्मा।␞Senang bertemu denganmu, Emma."),
-    line("Emma", "Nice to meet you too.", "", "Mình cũng rất vui được gặp bạn.", "我也很高兴认识你。␞मुझे भी तुमसे मिलकर खुशी हुई।␞Senang bertemu denganmu juga."),
-    line("Minh", "Are you a new student?", "", "Bạn là học sinh mới à?", "你是新同学吗？␞क्या तुम नई छात्रा हो?␞Apakah kamu murid baru?"),
-    line("Emma", "Yes, I am. I'm from London.", "", "Ừ, đúng rồi. Mình đến từ London.", "是的。我来自伦敦。␞हाँ। मैं लंदन से हूँ।␞Ya. Aku dari London."),
-    line("Minh", "This is my friend Lan. She is very nice.", "", "Đây là bạn mình, Lan. Bạn ấy dễ thương lắm.", "这是我的朋友兰。她人很好。␞यह मेरी दोस्त लान है। वह बहुत अच्छी है।␞Ini temanku Lan. Dia baik sekali."),
-    line("Emma", "Hello, Lan! Thank you, Minh.", "", "Chào Lan! Cảm ơn Minh nhé.", "你好，兰！谢谢你，明。␞नमस्ते, लान! धन्यवाद, मिन्ह।␞Halo, Lan! Terima kasih, Minh.")
+    line("Linh", "Good morning! Are you new here?", "", "Chào buổi sáng! Bạn mới đến đây à?", "早上好！你是新来的吗？␞सुप्रभात! क्या तुम यहाँ नए हो?␞Selamat pagi! Kamu baru di sini?"),
+    line("Oliver", "Yes, I am. My name is Oliver.", "", "Ừ, đúng rồi. Tên mình là Oliver.", "是的。我叫奥利弗。␞हाँ। मेरा नाम ओलिवर है।␞Ya. Namaku Oliver."),
+    line("Linh", "Hello, Oliver! I'm Linh. Welcome to our school.", "", "Chào Oliver! Mình là Linh. Chào mừng bạn đến trường tụi mình.", "你好，奥利弗！我是玲。欢迎来到我们学校。␞नमस्ते, ओलिवर! मैं लिन्ह हूँ। हमारे स्कूल में तुम्हारा स्वागत है।␞Halo, Oliver! Aku Linh. Selamat datang di sekolah kami."),
+    line("Oliver", "Thank you, Linh. Nice to meet you.", "", "Cảm ơn Linh. Rất vui được gặp bạn.", "谢谢你，玲。很高兴认识你。␞धन्यवाद, लिन्ह। तुमसे मिलकर खुशी हुई।␞Terima kasih, Linh. Senang bertemu denganmu."),
+    line("Ayo", "Hi, Linh! Who is your friend?", "", "Chào Linh! Bạn của cậu là ai thế?", "嗨，玲！你的朋友是谁？␞हाय, लिन्ह! तुम्हारा दोस्त कौन है?␞Hai, Linh! Siapa temanmu?"),
+    line("Linh", "Ayo, this is Oliver. He is from London.", "", "Ayo, đây là Oliver. Bạn ấy đến từ London.", "阿约，这是奥利弗。他来自伦敦。␞अयो, यह ओलिवर है। वह लंदन से है।␞Ayo, ini Oliver. Dia dari London."),
+    line("Ayo", "Nice to meet you, Oliver. We are classmates!", "", "Rất vui được gặp bạn, Oliver. Tụi mình là bạn cùng lớp đó!", "很高兴认识你，奥利弗。我们是同班同学！␞तुमसे मिलकर खुशी हुई, ओलिवर। हम सहपाठी हैं!␞Senang bertemu denganmu, Oliver. Kita teman sekelas!"),
+    line("Oliver", "Thank you! Now I have two friends.", "", "Cảm ơn nhé! Giờ mình có hai người bạn rồi.", "谢谢！现在我有两个朋友了。␞धन्यवाद! अब मेरे दो दोस्त हैं।␞Terima kasih! Sekarang aku punya dua teman.")
   ],
   chips: [
     chip("I'm …", { vi: "Tôi là …", th: "我是……␞मैं … हूँ␞Saya …" }, 0),
@@ -25,10 +25,10 @@ export const EN_PACKS: Record<string, StudioPack> = {
     chip("This is …", { vi: "Đây là …", th: "这是……␞यह … है␞Ini …" }, 3)
   ],
   grammar: [
-    { hanzi: "I am Minh. You are Emma.", vi: "Tôi là Minh. Bạn là Emma.", th: "我是明。你是艾玛。␞मैं मिन्ह हूँ। तुम एम्मा हो।␞Saya Minh. Kamu Emma.", image: "" },
+    { hanzi: "I am Linh. You are Oliver.", vi: "Tôi là Linh. Bạn là Oliver.", th: "我是玲。你是奥利弗。␞मैं लिन्ह हूँ। तुम ओलिवर हो।␞Saya Linh. Kamu Oliver.", image: "" },
     { hanzi: "She is my friend.", vi: "Cô ấy là bạn tôi.", th: "她是我的朋友。␞वह मेरी दोस्त है।␞Dia temanku.", image: "" }
   ],
-  arrangeMid: { tokens: ["Minh", "name", "My", "is"], answer: "My name is Minh", pinyin: "", vi: "Tên tôi là Minh." },
+  arrangeMid: { tokens: ["Oliver", "name", "My", "is"], answer: "My name is Oliver", pinyin: "", vi: "Tên tôi là Oliver." },
   arrangeEnd: { tokens: ["friend", "is", "She", "my"], answer: "She is my friend", pinyin: "", vi: "Cô ấy là bạn tôi." },
   },
   "l1-02": {

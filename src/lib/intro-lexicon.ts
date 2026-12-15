@@ -1,5 +1,6 @@
 import { lookupChar } from "./char-dict";
 import { COURSE_GLOSS } from "./course-gloss";
+import { V2_LESSONS } from "./v2-lessons";
 import { EN_GLOSS } from "./en-gloss";
 
 export type IntroGloss = {
@@ -10,7 +11,7 @@ export type IntroGloss = {
   th: string;
   inSentence: string;
   usage: string;
-  examples: { hanzi: string; pinyin: string; vi: string }[];
+  examples: { hanzi: string; pinyin: string; vi: string; th?: string }[];
   /** English: grammar note in zh␞hi␞id (usage holds the Vietnamese note). */
   usageTh?: string;
   /** English: base form, e.g. "eat" for "eats". */
@@ -29,7 +30,24 @@ function fromCourse(hanzi: string): IntroGloss | null {
   return { hanzi, pinyin: row[0], pos: "từ", vi: row[1], th: row[2], inSentence: row[1], usage: "", examples: [] };
 }
 
-const KEYS = [...new Set([...BY_HANZI.keys(), ...Object.keys(COURSE_GLOSS)])].sort((a, b) => b.length - a.length);
+/** v2 lesson words carry their own part of speech and example (src/data/v2-lessons.json). English words use the English dictionary first. */
+const V2_GLOSS = new Map<string, IntroGloss>();
+for (const lesson of Object.values(V2_LESSONS)) {
+  for (const word of lesson.words) {
+    V2_GLOSS.set(word.hanzi, {
+      hanzi: word.hanzi,
+      pinyin: word.pinyin,
+      pos: word.pos,
+      vi: word.meaning.vi,
+      th: [word.meaning.zh, word.meaning.hi, word.meaning.id].join("\u241e"),
+      inSentence: word.meaning.vi,
+      usage: "",
+      examples: [{ hanzi: word.example.hanzi, pinyin: word.example.pinyin, vi: word.example.vi, th: word.example.th }],
+    });
+  }
+}
+
+const KEYS = [...new Set([...BY_HANZI.keys(), ...V2_GLOSS.keys(), ...Object.keys(COURSE_GLOSS)])].sort((a, b) => b.length - a.length);
 
 export function lookupIntro(hanzi: string) {
   return BY_HANZI.get(hanzi) ?? null;
@@ -51,8 +69,8 @@ export function lookupEnglish(word: string): IntroGloss | null {
 
 /** Lesson word first, then the per-character dictionary. */
 export function lookupGloss(hanzi: string) {
-  if (LATIN.test(hanzi)) return lookupEnglish(hanzi.trim());
-  return lookupIntro(hanzi) ?? fromCourse(hanzi) ?? lookupChar(hanzi);
+  if (LATIN.test(hanzi)) return lookupEnglish(hanzi.trim()) ?? V2_GLOSS.get(hanzi.trim().toLowerCase()) ?? null;
+  return lookupIntro(hanzi) ?? V2_GLOSS.get(hanzi) ?? fromCourse(hanzi) ?? lookupChar(hanzi);
 }
 
 /** English sentence -> words and the text between them; each word carries its gloss and the sentence. */

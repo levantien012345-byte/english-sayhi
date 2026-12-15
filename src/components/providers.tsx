@@ -414,7 +414,7 @@ export function Providers({ children }: { children: ReactNode }) {
     else if (chosen) document.documentElement.lang = chosen;
   }, [chosen]);
 
-  const stage = !SKIP_ONBOARDING && !chosen ? "language" : !profile ? "profile" : !SKIP_ONBOARDING && !reminders ? "reminder" : "app";
+  const stage = !profile ? "profile" : !SKIP_ONBOARDING && !reminders ? "reminder" : "app";
   const privacy = pathname === "/privacy" || pathname === "/privacy/";
 
   return (

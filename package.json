@@ -4,12 +4,14 @@
   "private": true,
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0 --port 43123",
-    "prebuild": "python3 scripts/course-en/build.py && python3 scripts/course-en/build-en-gloss.py && node scripts/write-clip-ids.mjs && python3 scripts/make-first-stills.py && node scripts/list-clips.mjs && node scripts/pack-baikhoa.mjs && node scripts/fetch-twemoji.mjs && node --import ./scripts/remote-course/register.mjs scripts/remote-course/build.mjs",
+    "prebuild": "python3 scripts/course-en/build.py && python3 scripts/course-en/build-en-gloss.py && node scripts/build-v2-audio.mjs && node scripts/write-clip-ids.mjs && python3 scripts/make-first-stills.py && node scripts/list-clips.mjs && node scripts/pack-baikhoa.mjs && node scripts/fetch-twemoji.mjs && node --import ./scripts/remote-course/register.mjs scripts/remote-course/build.mjs",
     "build": "next build",
     "postbuild": "node scripts/fix-shipstatic.mjs",
     "start": "next start --hostname 0.0.0.0 --port 43123",
     "lint": "eslint",
-    "test": "tsx --test src/lib/*.test.ts"
+    "test": "REVIEW_UNLOCK_ALL_OFF=1 tsx --test src/lib/*.test.ts && node scripts/check-v2-lessons.mjs",
+    "check:v2": "node scripts/check-v2-lessons.mjs && node scripts/check-v2-clips.mjs",
+    "audio:v2": "node scripts/build-v2-audio.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^9.1.0",

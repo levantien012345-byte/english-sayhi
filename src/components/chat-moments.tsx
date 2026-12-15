@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useText } from "@/i18n/locale";
 import { MOMENT_POSTS, partnerById } from "@/lib/chat-script";
 import { ScreenHeader } from "./providers";
-import { ChatFace } from "./chat-face";
+import { ChatFace, NotRealBadge } from "./chat-face";
 
 export function MomentsFeed() {
   const text = useText();
@@ -21,7 +21,7 @@ export function MomentsFeed() {
             <li key={post.id} className="card p-4">
               <div className="flex items-center gap-2">
                 <ChatFace face={partner.face} size={40} label={partner.name} />
-                <p className="font-extrabold">{partner.name}</p>
+                <p className="font-extrabold">{partner.name} <NotRealBadge /></p>
               </div>
               {post.pinyin ? <p className="mt-2 text-xs font-bold text-jade">{post.pinyin}</p> : null}
               <p className="hanzi mt-1 text-lg leading-8">{post.hanzi}</p>

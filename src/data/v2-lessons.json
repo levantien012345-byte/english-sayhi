@@ -1,0 +1,265 @@
+{
+ "l1-01": {
+  "id": "l1-01",
+  "version": 2,
+  "title": "Chào hỏi và làm quen",
+  "characters": [
+   {
+    "id": "linh",
+    "name": "Linh",
+    "voice": "en-US-AvaNeural",
+    "look": "Vietnamese girl ~16, long straight black hair in a low side ponytail with a small white flower clip, round friendly face, light lavender cardigan over a white blouse, navy pleated skirt, brown satchel"
+   },
+   {
+    "id": "oliver",
+    "name": "Oliver",
+    "voice": "en-GB-ThomasNeural",
+    "look": "British boy ~16, wavy light-brown hair with a side fringe, freckles, green eyes, dark-green school blazer over a white shirt, grey trousers, black rucksack on one shoulder"
+   },
+   {
+    "id": "ayo",
+    "name": "Ayo",
+    "voice": "en-US-AndrewNeural",
+    "look": "Nigerian boy ~16, short black twists, warm brown skin, big smile, bright orange hoodie, dark jeans, white sneakers"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Linh",
+    "hanzi": "Good morning! Are you new here?",
+    "pinyin": "",
+    "vi": "Chào buổi sáng! Bạn mới đến đây à?",
+    "zh": "早上好！你是新来的吗？",
+    "hi": "सुप्रभात! क्या तुम यहाँ नए हो?",
+    "id": "Selamat pagi! Kamu baru di sini?",
+    "th": "早上好！你是新来的吗？␞सुप्रभात! क्या तुम यहाँ नए हो?␞Selamat pagi! Kamu baru di sini?"
+   },
+   {
+    "speaker": "Oliver",
+    "hanzi": "Yes, I am. My name is Oliver.",
+    "pinyin": "",
+    "vi": "Ừ, đúng rồi. Tên mình là Oliver.",
+    "zh": "是的。我叫奥利弗。",
+    "hi": "हाँ। मेरा नाम ओलिवर है।",
+    "id": "Ya. Namaku Oliver.",
+    "th": "是的。我叫奥利弗。␞हाँ। मेरा नाम ओलिवर है।␞Ya. Namaku Oliver."
+   },
+   {
+    "speaker": "Linh",
+    "hanzi": "Hello, Oliver! I'm Linh. Welcome to our school.",
+    "pinyin": "",
+    "vi": "Chào Oliver! Mình là Linh. Chào mừng bạn đến trường tụi mình.",
+    "zh": "你好，奥利弗！我是玲。欢迎来到我们学校。",
+    "hi": "नमस्ते, ओलिवर! मैं लिन्ह हूँ। हमारे स्कूल में तुम्हारा स्वागत है।",
+    "id": "Halo, Oliver! Aku Linh. Selamat datang di sekolah kami.",
+    "th": "你好，奥利弗！我是玲。欢迎来到我们学校。␞नमस्ते, ओलिवर! मैं लिन्ह हूँ। हमारे स्कूल में तुम्हारा स्वागत है।␞Halo, Oliver! Aku Linh. Selamat datang di sekolah kami."
+   },
+   {
+    "speaker": "Oliver",
+    "hanzi": "Thank you, Linh. Nice to meet you.",
+    "pinyin": "",
+    "vi": "Cảm ơn Linh. Rất vui được gặp bạn.",
+    "zh": "谢谢你，玲。很高兴认识你。",
+    "hi": "धन्यवाद, लिन्ह। तुमसे मिलकर खुशी हुई।",
+    "id": "Terima kasih, Linh. Senang bertemu denganmu.",
+    "th": "谢谢你，玲。很高兴认识你。␞धन्यवाद, लिन्ह। तुमसे मिलकर खुशी हुई।␞Terima kasih, Linh. Senang bertemu denganmu."
+   },
+   {
+    "speaker": "Ayo",
+    "hanzi": "Hi, Linh! Who is your friend?",
+    "pinyin": "",
+    "vi": "Chào Linh! Bạn của cậu là ai thế?",
+    "zh": "嗨，玲！你的朋友是谁？",
+    "hi": "हाय, लिन्ह! तुम्हारा दोस्त कौन है?",
+    "id": "Hai, Linh! Siapa temanmu?",
+    "th": "嗨，玲！你的朋友是谁？␞हाय, लिन्ह! तुम्हारा दोस्त कौन है?␞Hai, Linh! Siapa temanmu?"
+   },
+   {
+    "speaker": "Linh",
+    "hanzi": "Ayo, this is Oliver. He is from London.",
+    "pinyin": "",
+    "vi": "Ayo, đây là Oliver. Bạn ấy đến từ London.",
+    "zh": "阿约，这是奥利弗。他来自伦敦。",
+    "hi": "अयो, यह ओलिवर है। वह लंदन से है।",
+    "id": "Ayo, ini Oliver. Dia dari London.",
+    "th": "阿约，这是奥利弗。他来自伦敦。␞अयो, यह ओलिवर है। वह लंदन से है।␞Ayo, ini Oliver. Dia dari London."
+   },
+   {
+    "speaker": "Ayo",
+    "hanzi": "Nice to meet you, Oliver. We are classmates!",
+    "pinyin": "",
+    "vi": "Rất vui được gặp bạn, Oliver. Tụi mình là bạn cùng lớp đó!",
+    "zh": "很高兴认识你，奥利弗。我们是同班同学！",
+    "hi": "तुमसे मिलकर खुशी हुई, ओलिवर। हम सहपाठी हैं!",
+    "id": "Senang bertemu denganmu, Oliver. Kita teman sekelas!",
+    "th": "很高兴认识你，奥利弗。我们是同班同学！␞तुमसे मिलकर खुशी हुई, ओलिवर। हम सहपाठी हैं!␞Senang bertemu denganmu, Oliver. Kita teman sekelas!"
+   },
+   {
+    "speaker": "Oliver",
+    "hanzi": "Thank you! Now I have two friends.",
+    "pinyin": "",
+    "vi": "Cảm ơn nhé! Giờ mình có hai người bạn rồi.",
+    "zh": "谢谢！现在我有两个朋友了。",
+    "hi": "धन्यवाद! अब मेरे दो दोस्त हैं।",
+    "id": "Terima kasih! Sekarang aku punya dua teman.",
+    "th": "谢谢！现在我有两个朋友了。␞धन्यवाद! अब मेरे दो दोस्त हैं।␞Terima kasih! Sekarang aku punya dua teman."
+   }
+  ],
+  "words": [
+   {
+    "hanzi": "morning",
+    "pinyin": "/ˈmɔːrnɪŋ/",
+    "pos": "danh từ",
+    "image": "1f305",
+    "emoji": "🌅",
+    "meaning": {
+     "vi": "buổi sáng",
+     "zh": "早上；上午",
+     "hi": "सुबह",
+     "id": "pagi"
+    },
+    "example": {
+     "hanzi": "I go to school in the morning.",
+     "pinyin": "",
+     "vi": "Tôi đi học vào buổi sáng.",
+     "zh": "我早上去上学。",
+     "hi": "मैं सुबह स्कूल जाता हूँ।",
+     "id": "Aku pergi ke sekolah pada pagi hari.",
+     "th": "我早上去上学。␞मैं सुबह स्कूल जाता हूँ।␞Aku pergi ke sekolah pada pagi hari."
+    }
+   },
+   {
+    "hanzi": "name",
+    "pinyin": "/neɪm/",
+    "pos": "danh từ",
+    "image": "1f4db",
+    "emoji": "📛",
+    "meaning": {
+     "vi": "tên",
+     "zh": "名字",
+     "hi": "नाम",
+     "id": "nama"
+    },
+    "example": {
+     "hanzi": "What is your name?",
+     "pinyin": "",
+     "vi": "Bạn tên là gì?",
+     "zh": "你叫什么名字？",
+     "hi": "तुम्हारा नाम क्या है?",
+     "id": "Siapa namamu?",
+     "th": "你叫什么名字？␞तुम्हारा नाम क्या है?␞Siapa namamu?"
+    }
+   },
+   {
+    "hanzi": "hello",
+    "pinyin": "/həˈloʊ/",
+    "pos": "thán từ",
+    "image": "1f44b",
+    "emoji": "👋",
+    "meaning": {
+     "vi": "xin chào",
+     "zh": "你好",
+     "hi": "नमस्ते",
+     "id": "halo"
+    },
+    "example": {
+     "hanzi": "Hello! How are you?",
+     "pinyin": "",
+     "vi": "Xin chào! Bạn khỏe không?",
+     "zh": "你好！你好吗？",
+     "hi": "नमस्ते! आप कैसे हैं?",
+     "id": "Halo! Apa kabar?",
+     "th": "你好！你好吗？␞नमस्ते! आप कैसे हैं?␞Halo! Apa kabar?"
+    }
+   },
+   {
+    "hanzi": "welcome",
+    "pinyin": "/ˈwelkəm/",
+    "pos": "thán từ",
+    "image": "1f917",
+    "emoji": "🤗",
+    "meaning": {
+     "vi": "chào mừng",
+     "zh": "欢迎",
+     "hi": "स्वागत है",
+     "id": "selamat datang"
+    },
+    "example": {
+     "hanzi": "Welcome to our school!",
+     "pinyin": "",
+     "vi": "Chào mừng bạn đến trường của chúng mình!",
+     "zh": "欢迎来到我们学校！",
+     "hi": "हमारे स्कूल में आपका स्वागत है!",
+     "id": "Selamat datang di sekolah kami!",
+     "th": "欢迎来到我们学校！␞हमारे स्कूल में आपका स्वागत है!␞Selamat datang di sekolah kami!"
+    }
+   },
+   {
+    "hanzi": "meet",
+    "pinyin": "/miːt/",
+    "pos": "động từ",
+    "image": "1f91d",
+    "emoji": "🤝",
+    "meaning": {
+     "vi": "gặp, làm quen",
+     "zh": "见面；认识",
+     "hi": "मिलना",
+     "id": "bertemu"
+    },
+    "example": {
+     "hanzi": "Nice to meet you.",
+     "pinyin": "",
+     "vi": "Rất vui được gặp bạn.",
+     "zh": "很高兴认识你。",
+     "hi": "आपसे मिलकर खुशी हुई।",
+     "id": "Senang bertemu denganmu.",
+     "th": "很高兴认识你。␞आपसे मिलकर खुशी हुई।␞Senang bertemu denganmu."
+    }
+   },
+   {
+    "hanzi": "friend",
+    "pinyin": "/frend/",
+    "pos": "danh từ",
+    "image": "1f9d1-200d-1f91d-200d-1f9d1",
+    "emoji": "🧑‍🤝‍🧑",
+    "meaning": {
+     "vi": "bạn, bạn bè",
+     "zh": "朋友",
+     "hi": "दोस्त",
+     "id": "teman"
+    },
+    "example": {
+     "hanzi": "This is my friend Oliver.",
+     "pinyin": "",
+     "vi": "Đây là bạn tôi, Oliver.",
+     "zh": "这是我的朋友奥利弗。",
+     "hi": "यह मेरा दोस्त ओलिवर है।",
+     "id": "Ini temanku Oliver.",
+     "th": "这是我的朋友奥利弗。␞यह मेरा दोस्त ओलिवर है।␞Ini temanku Oliver."
+    }
+   },
+   {
+    "hanzi": "classmate",
+    "pinyin": "/ˈklæsmeɪt/",
+    "pos": "danh từ",
+    "image": "1f392",
+    "emoji": "🎒",
+    "meaning": {
+     "vi": "bạn cùng lớp",
+     "zh": "同班同学",
+     "hi": "सहपाठी",
+     "id": "teman sekelas"
+    },
+    "example": {
+     "hanzi": "She is my classmate.",
+     "pinyin": "",
+     "vi": "Bạn ấy là bạn cùng lớp của tôi.",
+     "zh": "她是我的同班同学。",
+     "hi": "वह मेरी सहपाठी है।",
+     "id": "Dia teman sekelasku.",
+     "th": "她是我的同班同学。␞वह मेरी सहपाठी है।␞Dia teman sekelasku."
+    }
+   }
+  ]
+ }
+}

@@ -1,4 +1,8 @@
 import type { NextConfig } from "next";
+import { assertReviewSwitch } from "./scripts/review-unlock-guard.mjs";
+
+// v2 section 6: refuse to build main or a store build while REVIEW_UNLOCK_ALL is on.
+assertReviewSwitch();
 
 // GitHub Pages project site: NEXT_PUBLIC_BASE_PATH=/english-sayhi (empty everywhere else, incl. native builds).
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
