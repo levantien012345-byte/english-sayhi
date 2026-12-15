@@ -1,0 +1,43 @@
+1:"$Sreact.fragment"
+2:"/english-sayhi/_next/static/chunks/1l0ofv7wshli7.js"
+3:"/english-sayhi/_next/static/chunks/2n8-laisk1-m1.js"
+4:"/english-sayhi/_next/static/chunks/0xjngkvubmux0.js"
+5:"/english-sayhi/_next/static/chunks/3x98y453yn2nr.js"
+6:"/english-sayhi/_next/static/chunks/3_n104ps9qlj0.js"
+7:I[1661,["$2","$3","$4","$5","$6"],"Providers"]
+8:I[39756,["$2","$3","$4","$5","$6"],"default"]
+9:"/english-sayhi/_next/static/chunks/01cbuy-3-0ccy.js"
+a:I[58298,["$2","$3","$4","$5","$6","$9"],"default"]
+b:I[37457,["$2","$3","$4","$5","$6"],"default"]
+c:"/english-sayhi/_next/static/chunks/37p2-zyhua7oy.js"
+d:I[29306,["$2","$3","$4","$5","$6","$c"],"default"]
+e:I[59505,["$2","$3","$4","$5","$6"],"WordPopupHost"]
+10:"ClientSegmentRoot"
+11:I[92825,["$2","$3","$4","$5","$6"],"$10"]
+12:"/english-sayhi/_next/static/chunks/38-ruwgxlk2l0.js"
+13:I[56691,["$2","$3","$4","$5","$6","$12"],"default"]
+18:I[47257,["$2","$3","$4","$5","$6"],"ClientPageRoot"]
+19:"/english-sayhi/_next/static/chunks/1ca7s2eergnn0.js"
+1a:I[81060,["$2","$3","$4","$5","$6","$12","$19"],"default"]
+1d:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[97367,["$2","$3","$4","$5","$6"],"$20"]
+23:"MetadataBoundary"
+24:I[97367,["$2","$3","$4","$5","$6"],"$23"]
+26:I[68027,["$2","$3","$4","$5","$6"],"default",1]
+:HL["/english-sayhi/_next/static/chunks/2nrr6vpo25yyy.css","style"]
+:HC["/",""]
+16:X
+17:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L18",null,{"Component":"$1a","serverProvidedParams":{"searchParams":{},"params":"$f:0:1:d:r:props:children:1:props:serverProvidedParams:params","promises":["$@1b","$@1c"]}}],[["$","script","script-0",{"src":"/english-sayhi/_next/static/chunks/1ca7s2eergnn0.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":false,"v":null}}]]
+15:[["children",{"s":"phong","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$16"},"c":"$Q17"}]]
+f:[["children",{"s":"noi","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/english-sayhi/_next/static/chunks/38-ruwgxlk2l0.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"Component":"$13","slots":{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]},"serverProvidedParams":{"params":{},"promises":["$@14"]}}]]}],"p":false,"v":null},"c":"$Q15"}]]
+0:{"P":null,"c":["","noi","phong",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/english-sayhi/_next/static/chunks/2nrr6vpo25yyy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/english-sayhi/_next/static/chunks/1l0ofv7wshli7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/english-sayhi/_next/static/chunks/2n8-laisk1-m1.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/english-sayhi/_next/static/chunks/0xjngkvubmux0.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/english-sayhi/_next/static/chunks/3x98y453yn2nr.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/english-sayhi/_next/static/chunks/3_n104ps9qlj0.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"vi","className":"h-full antialiased","children":[["$","head",null,{"children":[["$","link",null,{"rel":"apple-touch-startup-image","href":"/english-sayhi/splash/iphone-6.7.png?v=icon-icon-5-bigben","media":"(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)"}],["$","link",null,{"rel":"apple-touch-startup-image","href":"/english-sayhi/splash/iphone-6.5.png?v=icon-icon-5-bigben","media":"(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3)"}]]}],["$","body",null,{"children":["$","$L7",null,{"children":[["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/english-sayhi/_next/static/chunks/01cbuy-3-0ccy.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Ld",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Le",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":"$L22"}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L25"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$26",[["$","link","0",{"rel":"stylesheet","href":"/english-sayhi/_next/static/chunks/2nrr6vpo25yyy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"RDf0n-tpo3MaLZ63C87Wh"}
+16:C
+14:"$f:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+1b:{}
+1c:"$f:0:1:d:r:props:children:1:props:serverProvidedParams:params"
+22:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#E23D2B"}]]
+27:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+1f:null
+25:[["$","title","0",{"children":"English SayHi — Học tiếng Anh"}],["$","meta","1",{"name":"description","content":"Học tiếng Anh mỗi ngày cho người mới bắt đầu: từ vựng, 2000 từ thông dụng, luyện nói."}],["$","meta","2",{"name":"application-name","content":"English SayHi"}],["$","link","3",{"rel":"manifest","href":"/english-sayhi/manifest.json","crossOrigin":"$undefined"}],["$","meta","4",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","meta","6",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"English SayHi"}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","link","9",{"rel":"icon","href":"/english-sayhi/favicon.ico?v=icon-icon-5-bigben","sizes":"48x48"}],["$","link","10",{"rel":"icon","href":"/english-sayhi/icons/icon-32.png?v=icon-icon-5-bigben","sizes":"32x32","type":"image/png"}],["$","link","11",{"rel":"icon","href":"/english-sayhi/icons/icon-192.png?v=icon-icon-5-bigben","sizes":"192x192","type":"image/png"}],["$","link","12",{"rel":"icon","href":"/english-sayhi/icons/icon-512.png?v=icon-icon-5-bigben","sizes":"512x512","type":"image/png"}],["$","link","13",{"rel":"apple-touch-icon","href":"/english-sayhi/icons/apple-touch-icon.png?v=icon-icon-5-bigben","sizes":"180x180"}],["$","$L27","14",{}]]
